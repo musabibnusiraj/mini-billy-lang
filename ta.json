@@ -2,7 +2,7 @@
   "version": 1,
   "language": "ta",
   "strings": {
-    "Catalog unavailable. Check your connection.": "???????? ?????????????. ???? ????????? ??????????????.",
+    "Catalog unavailable. Check your connection.": "பட்டியல் கிடைக்கவில்லை. இணைய இணைப்பைச் சரிபார்க்கவும்.",
     "Product catalog": "பொருள் பட்டியல்",
     "Choose a valid Mini Billy catalog JSON file.": "சரியான Mini Billy பட்டியல் JSON கோப்பைத் தேர்வுசெய்யவும்.",
     "Choose products or open a catalog JSON file.": "பொருட்களைத் தேர்ந்தெடுக்கவும் அல்லது பட்டியல் JSON கோப்பைத் திறக்கவும்.",

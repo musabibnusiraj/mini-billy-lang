@@ -2,7 +2,7 @@
   "version": 1,
   "language": "si",
   "strings": {
-    "Catalog unavailable. Check your connection.": "???????? ?????. ????????? ?????????? ??????? ?????.",
+    "Catalog unavailable. Check your connection.": "නාමාවලිය ලබා ගත නොහැක. අන්තර්ජාල සම්බන්ධතාවය පරීක්ෂා කරන්න.",
     "Product catalog": "භාණ්ඩ නාමාවලිය",
     "Choose a valid Mini Billy catalog JSON file.": "වලංගු Mini Billy නාමාවලි JSON ගොනුවක් තෝරන්න.",
     "Choose products or open a catalog JSON file.": "භාණ්ඩ තෝරන්න හෝ නාමාවලි JSON ගොනුවක් විවෘත කරන්න.",
