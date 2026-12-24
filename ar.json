@@ -1415,6 +1415,9 @@
     "Update language": "تحديث اللغة",
     "Available offline": "متاحة دون اتصال",
     "Downloading language…": "جارٍ تنزيل اللغة…",
-    "Download failed. Try again later.": "تعذر التنزيل. حاول لاحقًا."
+    "Download failed. Try again later.": "تعذر التنزيل. حاول لاحقًا.",
+    "Search languages": "البحث عن لغة",
+    "Show all languages": "عرض جميع اللغات",
+    "No matching language": "لا توجد لغة مطابقة"
   }
 }

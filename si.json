@@ -1445,6 +1445,9 @@
     "Update language": "භාෂාව යාවත්කාලීන කරන්න",
     "Available offline": "අන්තර්ජාලය නොමැතිව භාවිත කළ හැක",
     "Downloading language…": "භාෂාව බාගනිමින්…",
-    "Download failed. Try again later.": "බාගැනීම අසාර්ථකයි. පසුව නැවත උත්සාහ කරන්න."
+    "Download failed. Try again later.": "බාගැනීම අසාර්ථකයි. පසුව නැවත උත්සාහ කරන්න.",
+    "Search languages": "භාෂා සොයන්න",
+    "Show all languages": "සියලු භාෂා පෙන්වන්න",
+    "No matching language": "ගැළපෙන භාෂාවක් නැත"
   }
 }

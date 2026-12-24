@@ -1445,6 +1445,9 @@
     "Update language": "மொழியைப் புதுப்பி",
     "Available offline": "இணையமின்றி கிடைக்கும்",
     "Downloading language…": "மொழி பதிவிறக்கப்படுகிறது…",
-    "Download failed. Try again later.": "பதிவிறக்கம் தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்."
+    "Download failed. Try again later.": "பதிவிறக்கம் தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.",
+    "Search languages": "மொழிகளைத் தேடு",
+    "Show all languages": "அனைத்து மொழிகளையும் காட்டு",
+    "No matching language": "பொருந்தும் மொழி இல்லை"
   }
 }
