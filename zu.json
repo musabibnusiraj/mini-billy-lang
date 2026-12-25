@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Lokhu kususa i-akhawunti yakho nohlelo kusuka kule foni. Idatha yesitolo sakho ocingweni igcinwa.",
     "Delete account": "Susa i-akhawunti",
     "Send code": "Thumela ikhodi",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Sithumele i-imeyili ku-{email}. Ivule kule foni bese ucindezela okuthi Ngena ngemvume. Uma ibonisa ikhodi, yibhale ngezansi kunalokho.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Sithumele i-imeyili ku-{email}. Ivule kule foni bese ucindezela okuthi Sign in. Uma ibonisa ikhodi, yibhale ngezansi kunalokho.",
     "Verify": "Qinisekisa",
     "Use a different email": "Sebenzisa i-imeyili ehlukile",
     "Could not reach the server. Check your internet and try again.": "Ayikwazanga ukufinyelela iseva. Hlola i-inthanethi yakho bese uzama futhi.",

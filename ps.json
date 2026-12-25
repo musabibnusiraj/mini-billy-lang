@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "دا ستاسو حساب او پلان له دې تلیفون څخه لرې کوي. په تلیفون کې ستاسو د پلورنځي ډاټا ساتل کیږي.",
     "Delete account": "حساب ړنګ کړئ",
     "Send code": "کوډ ولېږئ",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "موږ {email} ته یو بریښنالیک واستاوه. په دې تلیفون کې یې پرانیزئ او ننوتنه وکړئ.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "موږ {email} ته یو بریښنالیک واستاوه. په دې تلیفون کې یې پرانیزئ او Sign in ټپ کړئ.",
     "Verify": "تایید کړئ",
     "Use a different email": "یو بل بریښنالیک وکاروئ",
     "Could not reach the server. Check your internet and try again.": "سرور ته نشي رسیدلی. خپل انټرنیټ وګورئ او بیا هڅه وکړئ.",

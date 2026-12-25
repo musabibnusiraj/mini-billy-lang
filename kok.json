@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "हाका लागून तुमचें खातें आनी प्लॅन ह्या फोनांतल्यान काडून उडयतात. फोनाचेर तुमचो दुकानाचो डेटा दवरतात.",
     "Delete account": "खातें काडून उडोवप",
     "Send code": "कोड धाडचो",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "आमी {email} कडेन ईमेल धाडलो.ह्या फोनाचेर उगडात आनी सायन इन टॅप करात, तातूंत कोड दाखयला जाल्यार ताचे बदला सकयल टाइप करात.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "आमी {email} कडेन ईमेल धाडलो.ह्या फोनाचेर उगडात आनी Sign in टॅप करात, तातूंत कोड दाखयला जाल्यार ताचे बदला सकयल टाइप करात.",
     "Verify": "सत्यापीत करात",
     "Use a different email": "वेगळो ईमेल वापरात",
     "Could not reach the server. Check your internet and try again.": "सर्वराक पावूंक शकलो ना. तुमचें इंटरनॅट तपासात आनी परतून यत्न करात.",

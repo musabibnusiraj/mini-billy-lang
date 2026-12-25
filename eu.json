@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Honek zure kontua eta plana kenduko ditu telefono honetatik. Telefonoko dendako datuak gordetzen dira.",
     "Delete account": "Ezabatu kontua",
     "Send code": "Bidali kodea",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Mezu elektroniko bat bidali dugu {email} zenbakira. Ireki telefono honetan eta sakatu Hasi saioa. Kode bat erakusten badu, idatzi behean.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Mezu elektroniko bat bidali dugu {email} helbidera. Ireki telefono honetan eta sakatu Sign in. Kode bat erakusten badu, idatzi behean.",
     "Verify": "Egiaztatu",
     "Use a different email": "Erabili beste posta elektroniko bat",
     "Could not reach the server. Check your internet and try again.": "Ezin izan da zerbitzarira iritsi. Egiaztatu Internet eta saiatu berriro.",

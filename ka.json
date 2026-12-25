@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "ეს წაშლის თქვენს ანგარიშს და გეგმას ამ ტელეფონიდან. თქვენი მაღაზიის მონაცემები ტელეფონზე ინახება.",
     "Delete account": "ანგარიშის წაშლა",
     "Send code": "კოდის გაგზავნა",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ჩვენ გამოვგზავნეთ ელ.წერილი ნომერზე {email}. გახსენით იგი ამ ტელეფონზე და შეეხეთ შესვლას. თუ ის აჩვენებს კოდს, ჩაწერეთ ის ქვემოთ.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ჩვენ გამოვგზავნეთ ელ.წერილი მისამართზე {email}. გახსენით იგი ამ ტელეფონზე და შეეხეთ Sign in-ს. თუ ის აჩვენებს კოდს, ჩაწერეთ ის ქვემოთ.",
     "Verify": "გადაამოწმეთ",
     "Use a different email": "გამოიყენეთ სხვა ელფოსტა",
     "Could not reach the server. Check your internet and try again.": "სერვერთან დაკავშირება ვერ მოხერხდა. შეამოწმეთ თქვენი ინტერნეტი და სცადეთ ხელახლა.",

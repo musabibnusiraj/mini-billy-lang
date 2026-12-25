@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "၎င်းက သင့်အကောင့်နှင့် အစီအစဉ်ကို ဤဖုန်းမှ ဖယ်ရှားသည်။ ဖုန်းရှိ သင့်ဆိုင်ဒေတာကို သိမ်းဆည်းထားသည်။",
     "Delete account": "အကောင့်ဖျက်ပါ။",
     "Send code": "ကုဒ်ပို့ပါ။",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} ထံ အီးမေးလ်တစ်စောင် ပို့ထားသည်။ ၎င်းကို ဤဖုန်းတွင်ဖွင့်ပြီး အကောင့်ဝင်ရန် နှိပ်ပါ။ ၎င်းတွင် ကုဒ်တစ်ခုပြပါက ၎င်းအစား အောက်တွင် ရိုက်ထည့်ပါ။",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} ထံ အီးမေးလ်တစ်စောင် ပို့ထားသည်။ ၎င်းကို ဤဖုန်းတွင်ဖွင့်ပြီး Sign in ကို နှိပ်ပါ။ ၎င်းတွင် ကုဒ်တစ်ခုပြပါက ၎င်းအစား အောက်တွင် ရိုက်ထည့်ပါ။",
     "Verify": "စိစစ်ပါ။",
     "Use a different email": "အခြားအီးမေးလ်ကိုသုံးပါ။",
     "Could not reach the server. Check your internet and try again.": "ဆာဗာသို့ မရောက်နိုင်ခဲ့ပါ။ သင့်အင်တာနက်ကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။",

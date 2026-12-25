@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Mae hyn yn tynnu'ch cyfrif a'ch cynllun o'r ffôn hwn. Cedwir data eich siop ar y ffôn.",
     "Delete account": "Dileu cyfrif",
     "Send code": "Anfon cod",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Anfonwyd e-bost at {email}. Agorwch ef ar y ffôn hwn a thapiwch Mewngofnodi. Os yw'n dangos cod, teipiwch ef isod yn lle hynny.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Anfonwyd e-bost at {email}. Agorwch ef ar y ffôn hwn a thapiwch Sign in. Os yw'n dangos cod, teipiwch ef isod yn lle hynny.",
     "Verify": "Gwirio",
     "Use a different email": "Defnyddiwch e-bost gwahanol",
     "Could not reach the server. Check your internet and try again.": "Methu cyrraedd y gweinydd. Gwiriwch eich rhyngrwyd a rhowch gynnig arall arni.",

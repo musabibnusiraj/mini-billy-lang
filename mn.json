@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Энэ нь таны бүртгэл болон төлөвлөгөөг энэ утаснаас устгана. Таны утсан дээрх дэлгүүрийн мэдээлэл хадгалагдана.",
     "Delete account": "Бүртгэл устгах",
     "Send code": "Код илгээх",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Бид {email} руу имэйл илгээсэн. Үүнийг энэ утсан дээрээ нээгээд Нэвтрэх гэснийг товшино уу. Хэрэв код гарч ирвэл доор бичнэ үү.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Бид {email} руу имэйл илгээсэн. Үүнийг энэ утсан дээрээ нээгээд Sign in гэснийг товшино уу. Хэрэв код гарч ирвэл доор бичнэ үү.",
     "Verify": "Баталгаажуулах",
     "Use a different email": "Өөр имэйл ашиглана уу",
     "Could not reach the server. Check your internet and try again.": "Серверт холбогдож чадсангүй. Интернетээ шалгаад дахин оролдоно уу.",

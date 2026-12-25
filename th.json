@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "การดำเนินการนี้จะนำบัญชีและแผนของคุณออกจากโทรศัพท์เครื่องนี้ ข้อมูลร้านค้าของคุณบนโทรศัพท์จะถูกเก็บไว้",
     "Delete account": "ลบบัญชี",
     "Send code": "ส่งรหัส",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "เราส่งอีเมลไปที่ {email} แล้ว เปิดในโทรศัพท์เครื่องนี้แล้วแตะลงชื่อเข้าใช้ หากแสดงรหัส ให้พิมพ์ด้านล่างแทน",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "เราส่งอีเมลไปที่ {email} แล้ว เปิดในโทรศัพท์เครื่องนี้แล้วแตะ Sign in หากแสดงรหัส ให้พิมพ์ด้านล่างแทน",
     "Verify": "ตรวจสอบ",
     "Use a different email": "ใช้อีเมลอื่น",
     "Could not reach the server. Check your internet and try again.": "ไม่สามารถเข้าถึงเซิร์ฟเวอร์ได้ ตรวจสอบอินเทอร์เน็ตของคุณแล้วลองอีกครั้ง",

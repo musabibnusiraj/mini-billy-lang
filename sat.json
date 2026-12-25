@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "ᱱᱚᱣᱟ ᱫᱚ ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱟᱨ ᱱᱚᱣᱟ ᱯᱷᱚᱱ ᱠᱷᱚᱱ ᱯᱞᱟᱱ ᱚᱪᱚᱜᱼᱟᱭ ᱾ ᱟᱢᱟᱜ ᱫᱚᱠᱟᱱ ᱨᱮᱭᱟᱜ ᱰᱟᱴᱟ ᱯᱷᱚᱱ ᱨᱮ ᱫᱚᱦᱚ ᱢᱮᱱᱟᱜᱼᱟ ᱾",
     "Delete account": "ᱮᱠᱟᱣᱩᱱᱴ ᱰᱤᱞᱤᱴ ᱢᱮ",
     "Send code": "ᱠᱚᱰ ᱵᱷᱮᱡᱟᱭ ᱢᱮ",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ᱟᱞᱮ {email} ᱨᱮ ᱤᱢᱮᱞ ᱞᱮ ᱠᱩᱞ ᱟᱠᱟᱫᱟ᱾ ᱱᱚᱣᱟ ᱯᱷᱚᱱ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ ᱟᱨ ᱥᱟᱭᱤᱱ ᱤᱱ ᱨᱮ ᱴᱮᱯ ᱢᱮ᱾ ᱡᱩᱫᱤ ᱱᱚᱣᱟ ᱨᱮ ᱠᱚᱰ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ, ᱮᱱᱠᱷᱟᱱ ᱞᱟᱛᱟᱨ ᱨᱮ ᱴᱟᱭᱤᱯ ᱢᱮ᱾",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ᱟᱞᱮ {email} ᱨᱮ ᱤᱢᱮᱞ ᱞᱮ ᱠᱩᱞ ᱟᱠᱟᱫᱟ᱾ ᱱᱚᱣᱟ ᱯᱷᱚᱱ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ ᱟᱨ Sign in ᱨᱮ ᱴᱮᱯ ᱢᱮ᱾ ᱡᱩᱫᱤ ᱱᱚᱣᱟ ᱨᱮ ᱠᱚᱰ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ, ᱮᱱᱠᱷᱟᱱ ᱞᱟᱛᱟᱨ ᱨᱮ ᱴᱟᱭᱤᱯ ᱢᱮ᱾",
     "Verify": "ᱯᱩᱥᱴᱟᱹᱣ ᱢᱮ",
     "Use a different email": "ᱮᱴᱟᱜ ᱤᱢᱮᱞ ᱵᱮᱵᱷᱟᱨ ᱢᱮ",
     "Could not reach the server. Check your internet and try again.": "ᱥᱮᱨᱵᱷᱟᱨ ᱴᱷᱮᱱ ᱵᱟᱝ ᱥᱮᱴᱮᱨ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ ᱾ ᱟᱢᱟᱜ ᱤᱱᱴᱟᱨᱱᱮᱴ ᱧᱮᱞ ᱢᱮ ᱟᱨ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ ᱾",

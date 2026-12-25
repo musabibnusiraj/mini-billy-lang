@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Això elimina el vostre compte i pla d'aquest telèfon. Les dades de la teva botiga al telèfon es conserven.",
     "Delete account": "Suprimeix el compte",
     "Send code": "Enviar codi",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Hem enviat un correu electrònic al {email}. Obriu-lo en aquest telèfon i toqueu Inicia sessió. Si mostra un codi, escriviu-lo a continuació.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Hem enviat un correu electrònic al {email}. Obriu-lo en aquest telèfon i toqueu Sign in. Si mostra un codi, escriviu-lo a continuació.",
     "Verify": "Verificar",
     "Use a different email": "Utilitzeu un correu electrònic diferent",
     "Could not reach the server. Check your internet and try again.": "No s'ha pogut arribar al servidor. Comproveu Internet i torneu-ho a provar.",

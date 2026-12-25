@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Ma tenei ka tango i to putea me te mahere mai i tenei waea. Kei te pupurihia o raraunga toa i runga i te waea.",
     "Delete account": "Muku pūkete",
     "Send code": "Tukua te waehere",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "I tukuna e matou he imeera ki {email}. Whakatuwheratia ki runga i tenei waea ka paato ki te Waitohu. Mena ka whakaatu he waehere, patohia ki raro.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "I tukuna e matou he imeera ki {email}. Whakatuwheratia ki runga i tenei waea ka paato ki te Sign in. Mena ka whakaatu he waehere, patohia ki raro.",
     "Verify": "Manatoko",
     "Use a different email": "Whakamahia he imeera rereke",
     "Could not reach the server. Check your internet and try again.": "Kāore i taea te toro atu ki te tūmau. Tirohia to ipurangi ka ngana ano.",

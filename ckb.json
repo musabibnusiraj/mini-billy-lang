@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "بەم شێوەیە ئەکاونت و پلانەکەت لەم مۆبایلە لادەبات. داتاکانی دوکانەکەت لە مۆبایلەکەدا دەهێڵرێتەوە.",
     "Delete account": "ئەکاونتەکە بسڕەوە",
     "Send code": "کۆد بنێرە",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ئێمە ئیمەیڵێکمان بۆ {email} نارد، لەم مۆبایلەدا بیکەرەوە و پەنجە بنێ بە چوونەژوورەوە، ئەگەر کۆدێکی پیشان دا، لەبری ئەوە لە خوارەوە بینووسە.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ئێمە ئیمەیڵێکمان بۆ {email} نارد، لەم مۆبایلەدا بیکەرەوە و پەنجە بنێ بە Sign in، ئەگەر کۆدێکی پیشان دا، لەبری ئەوە لە خوارەوە بینووسە.",
     "Verify": "پشتڕاستی بکەرەوە",
     "Use a different email": "ئیمەیڵێکی جیاواز بەکاربهێنە",
     "Could not reach the server. Check your internet and try again.": "نەتوانرا بگاتە سێرڤەرەکە. ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵبدەرەوە.",

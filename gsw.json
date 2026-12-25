@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Das entfernt dis Konto und din Plan vo däm Telefon. Dini Ladedate uf em Telefon bliibed erhalte.",
     "Delete account": "Konto lösche",
     "Send code": "Code schicke",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Mir händ dir es E-Mail a {email} gschickt. Öffne s uf däm Telefon und tipp uf Aamälde. Wänn en Code drin staht, gib en stattdesse unde ii.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Mir händ dir es E-Mail a {email} gschickt. Öffne s uf däm Telefon und tipp uf Sign in. Wänn en Code drin staht, gib en stattdesse unde ii.",
     "Verify": "Bestätige",
     "Use a different email": "En anderi E-Mail bruuche",
     "Could not reach the server. Check your internet and try again.": "De Server isch nöd erreichbar. Lueg dis Internet aa und probier es nomal.",

@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Ovo uklanja vaš račun i plan s ovog telefona. Vaši podaci o trgovini na telefonu se čuvaju.",
     "Delete account": "Izbriši račun",
     "Send code": "Pošalji kod",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Poslali smo e-poruku na {email}. Otvorite je na ovom telefonu i dodirnite Prijava. Ako se prikaže kod, upišite ga ispod.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Poslali smo e-poruku na {email}. Otvorite je na ovom telefonu i dodirnite Sign in. Ako se prikaže kod, upišite ga ispod.",
     "Verify": "Potvrdi",
     "Use a different email": "Koristite drugu e-poštu",
     "Could not reach the server. Check your internet and try again.": "Nije moguće doći do poslužitelja. Provjerite svoj internet i pokušajte ponovno.",

@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Dette fjerner din konto og plan fra denne telefon. Dine butiksdata på telefonen opbevares.",
     "Delete account": "Slet konto",
     "Send code": "Send kode",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Vi sendte en e-mail til {email}. Åbn den på denne telefon, og tryk på Log ind. Hvis den viser en kode, skal du indtaste den nedenfor i stedet.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Vi sendte en e-mail til {email}. Åbn den på denne telefon, og tryk på Sign in. Hvis den viser en kode, skal du indtaste den nedenfor i stedet.",
     "Verify": "Bekræft",
     "Use a different email": "Brug en anden e-mail",
     "Could not reach the server. Check your internet and try again.": "Kunne ikke nå serveren. Tjek dit internet, og prøv igen.",

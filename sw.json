@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Hii itaondoa akaunti na mpango wako kwenye simu hii. Data yako ya duka kwenye simu huhifadhiwa.",
     "Delete account": "Futa akaunti",
     "Send code": "Tuma msimbo",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Tulituma barua pepe kwa {email}. Ifungue kwenye simu hii na uguse Ingia. Iwapo inaonyesha msimbo, iandike hapa chini badala yake.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Tulituma barua pepe kwa {email}. Ifungue kwenye simu hii na uguse Sign in. Iwapo inaonyesha msimbo, iandike hapa chini badala yake.",
     "Verify": "Thibitisha",
     "Use a different email": "Tumia barua pepe tofauti",
     "Could not reach the server. Check your internet and try again.": "Haikuweza kufikia seva. Angalia intaneti yako na ujaribu tena.",

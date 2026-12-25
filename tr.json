@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Bu, hesabınızı ve planınızı bu telefondan kaldırır. Telefondaki mağaza verileriniz saklanır.",
     "Delete account": "Hesabı sil",
     "Send code": "Kodu gönder",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} adresine bir e-posta gönderdik. Bu telefonda açın ve Oturum aç'a dokunun. Bir kod gösteriliyorsa bunun yerine aşağıya yazın.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} adresine bir e-posta gönderdik. Bu telefonda açın ve Sign in'e dokunun. Bir kod gösteriliyorsa bunun yerine aşağıya yazın.",
     "Verify": "Doğrula",
     "Use a different email": "Farklı bir e-posta kullanın",
     "Could not reach the server. Check your internet and try again.": "Sunucuya ulaşılamadı. İnternetinizi kontrol edip tekrar deneyin.",

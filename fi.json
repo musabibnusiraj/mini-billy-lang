@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Tämä poistaa tilisi ja tilauksesi tästä puhelimesta. Kaupan tiedot puhelimessa säilytetään.",
     "Delete account": "Poista tili",
     "Send code": "Lähetä koodi",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Lähetimme sähköpostin numeroon {email}. Avaa se tällä puhelimella ja napauta Kirjaudu sisään. Jos siinä näkyy koodi, kirjoita se alle.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Lähetimme sähköpostin osoitteeseen {email}. Avaa se tällä puhelimella ja napauta Sign in. Jos siinä näkyy koodi, kirjoita se alle.",
     "Verify": "Vahvista",
     "Use a different email": "Käytä toista sähköpostia",
     "Could not reach the server. Check your internet and try again.": "Palvelimeen ei saada yhteyttä. Tarkista internetyhteys ja yritä uudelleen.",

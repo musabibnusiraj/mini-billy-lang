@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Bheir seo air falbh do chunntas agus plana bhon fhòn seo. Tha an dàta bùtha agad air a’ fòn air a chumail.",
     "Delete account": "Sguab às cunntas",
     "Send code": "Cuir còd",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Chuir sinn post-d gu {email}. Fosgail e air a' fòn seo agus tap air Clàraich a-steach. Ma sheallas e còd, dèan seòrsa gu h-ìosal na àite.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Chuir sinn post-d gu {email}. Fosgail e air a' fòn seo agus tap air Sign in. Ma sheallas e còd, dèan seòrsa gu h-ìosal na àite.",
     "Verify": "Dearbhaich",
     "Use a different email": "Cleachd post-d eile",
     "Could not reach the server. Check your internet and try again.": "Cha b' urrainn dhuinn am frithealaiche a ruighinn. Thoir sùil air an eadar-lìon agad agus feuch ris a-rithist.",

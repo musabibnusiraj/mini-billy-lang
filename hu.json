@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Ezzel eltávolítja fiókját és csomagját erről a telefonról. A telefonon tárolt bolti adatai megőrződnek.",
     "Delete account": "Fiók törlése",
     "Send code": "Kód küldése",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "E-mailt küldtünk a {email} számra. Nyissa meg ezen a telefonon, és koppintson a Bejelentkezés lehetőségre. Ha kód jelenik meg, írja be inkább alább.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "E-mailt küldtünk a(z) {email} címre. Nyissa meg ezen a telefonon, és koppintson a Sign in lehetőségre. Ha kód jelenik meg, írja be inkább alább.",
     "Verify": "Ellenőrizze",
     "Use a different email": "Használjon másik e-mailt",
     "Could not reach the server. Check your internet and try again.": "Nem sikerült elérni a szervert. Ellenőrizze az internetet, és próbálja újra.",

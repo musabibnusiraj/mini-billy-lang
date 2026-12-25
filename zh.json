@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "这将从该手机中删除您的账户和套餐。您手机上的商店数据将被保留。",
     "Delete account": "删除账户",
     "Send code": "发送代码",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "我们向 {email} 发送了一封电子邮件。在此手机上打开该电子邮件并点击“登录”。如果它显示代码，请在下面键入该代码。",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "我们向 {email} 发送了一封电子邮件。在此手机上打开该电子邮件并点击“Sign in”。如果它显示代码，请在下面键入该代码。",
     "Verify": "验证",
     "Use a different email": "使用不同的电子邮件",
     "Could not reach the server. Check your internet and try again.": "无法到达服务器。检查您的互联网并重试。",

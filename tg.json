@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Ин ҳисоби корбар ва тарифи шуморо аз ин телефон хориҷ мекунад. Маълумоти мағозаи шумо дар телефон нигоҳ дошта мешавад.",
     "Delete account": "Нест кардани ҳисоби корбар",
     "Send code": "Фиристодани код",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Мо ба {email} мактуб фиристодем. Онро дар ҳамин телефон кушоед ва «Ворид шудан»-ро пахш кунед. Агар дар он код бошад, онро дар поён ворид кунед.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Мо ба {email} мактуб фиристодем. Онро дар ҳамин телефон кушоед ва «Sign in»-ро пахш кунед. Агар дар он код бошад, онро дар поён ворид кунед.",
     "Verify": "Тасдиқ кардан",
     "Use a different email": "Истифодаи почтаи электронии дигар",
     "Could not reach the server. Check your internet and try again.": "Ба сервер пайваст шуда натавонист. Интернетро санҷед ва дубора кӯшиш кунед.",

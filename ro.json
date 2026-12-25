@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Acest lucru va elimina contul și planul de pe acest telefon. Datele dvs. de magazin de pe telefon sunt păstrate.",
     "Delete account": "Ștergeți contul",
     "Send code": "Trimite codul",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Am trimis un e-mail la {email}. Deschideți-l pe acest telefon și atingeți Conectați-vă. Dacă afișează un cod, introduceți-l mai jos.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Am trimis un e-mail la {email}. Deschideți-l pe acest telefon și atingeți Sign in. Dacă afișează un cod, introduceți-l mai jos.",
     "Verify": "Verificați",
     "Use a different email": "Utilizați un alt e-mail",
     "Could not reach the server. Check your internet and try again.": "Nu s-a putut ajunge la server. Verificați-vă internetul și încercați din nou.",

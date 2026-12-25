@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "بۇ ھېساباتىڭىزنى ئۆچۈرۈۋېتىدۇ ۋە بۇ تېلېفوندىن پىلانلايدۇ. دۇكاندىكى سانلىق مەلۇماتلىرىڭىز ساقلىنىدۇ.",
     "Delete account": "ھېساباتنى ئۆچۈرۈڭ",
     "Send code": "كود ئەۋەتىڭ",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "بىز {email} غا ئېلېكترونلۇق خەت ئەۋەتتۇق. ئۇنى بۇ تېلېفوندا ئېچىڭ ۋە كىرىڭ. ئەگەر كود كۆرسەتسە ، ئۇنىڭ ئورنىغا ئاستىغا كىرگۈزۈڭ.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "بىز {email} غا ئېلېكترونلۇق خەت ئەۋەتتۇق. ئۇنى بۇ تېلېفوندا ئېچىڭ ۋە Sign in نى چېكىڭ. ئەگەر كود كۆرسەتسە ، ئۇنىڭ ئورنىغا ئاستىغا كىرگۈزۈڭ.",
     "Verify": "دەلىللەڭ",
     "Use a different email": "باشقا ئېلېكترونلۇق خەت ئىشلىتىڭ",
     "Could not reach the server. Check your internet and try again.": "مۇلازىمېتىرغا يېتەلمىدى. ئىنتېرنېتنى تەكشۈرۈپ قايتا سىناڭ.",

@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "ഇത് ഈ ഫോണിൽ നിന്ന് നിങ്ങളുടെ അക്കൗണ്ടും പ്ലാനും നീക്കം ചെയ്യുന്നു. ഫോണിലെ നിങ്ങളുടെ ഷോപ്പ് ഡാറ്റ സൂക്ഷിച്ചിരിക്കുന്നു.",
     "Delete account": "അക്കൗണ്ട് ഇല്ലാതാക്കുക",
     "Send code": "കോഡ് അയയ്ക്കുക",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ഞങ്ങൾ {email} എന്ന നമ്പറിലേക്ക് ഒരു ഇമെയിൽ അയച്ചു. ഈ ഫോണിൽ അത് തുറന്ന് സൈൻ ഇൻ ടാപ്പ് ചെയ്യുക. അത് ഒരു കോഡ് കാണിക്കുകയാണെങ്കിൽ, പകരം അത് താഴെ ടൈപ്പ് ചെയ്യുക.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ഞങ്ങൾ {email} എന്ന വിലാസത്തിലേക്ക് ഒരു ഇമെയിൽ അയച്ചു. ഈ ഫോണിൽ അത് തുറന്ന് Sign in ടാപ്പ് ചെയ്യുക. അത് ഒരു കോഡ് കാണിക്കുകയാണെങ്കിൽ, പകരം അത് താഴെ ടൈപ്പ് ചെയ്യുക.",
     "Verify": "സ്ഥിരീകരിക്കുക",
     "Use a different email": "മറ്റൊരു ഇമെയിൽ ഉപയോഗിക്കുക",
     "Could not reach the server. Check your internet and try again.": "സെർവറിൽ എത്താൻ കഴിഞ്ഞില്ല. നിങ്ങളുടെ ഇൻ്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",

@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Սա կհեռացնի ձեր հաշիվը և պլանը այս հեռախոսից: Ձեր խանութի տվյալները հեռախոսում պահվում են:",
     "Delete account": "Ջնջել հաշիվը",
     "Send code": "Ուղարկեք կոդը",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Մենք նամակ ենք ուղարկել {email} համարին: Բացեք այն այս հեռախոսում և հպեք Մուտք գործեք: Եթե այն ցույց է տալիս կոդը, փոխարենը մուտքագրեք այն ստորև:",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Մենք նամակ ենք ուղարկել {email} հասցեին: Բացեք այն այս հեռախոսում և հպեք Sign in: Եթե այն ցույց է տալիս կոդը, փոխարենը մուտքագրեք այն ստորև:",
     "Verify": "Ստուգեք",
     "Use a different email": "Օգտագործեք այլ էլ",
     "Could not reach the server. Check your internet and try again.": "Չհաջողվեց հասնել սերվերին: Ստուգեք ձեր ինտերնետը և նորից փորձեք:",

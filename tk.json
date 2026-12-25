@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Bu hasabyňyzy we tarifiňizi bu telefondan aýyrýar. Telefondaky dükan maglumatlaryňyz saklanýar.",
     "Delete account": "Hasaby poz",
     "Send code": "Kod iber",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} salgysyna hat iberdik. Ony şu telefonda açyň we «Giriş» düwmesine basyň. Eger hatda kod bar bolsa, ony aşakda ýazyň.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} salgysyna hat iberdik. Ony şu telefonda açyň we «Sign in» düwmesine basyň. Eger hatda kod bar bolsa, ony aşakda ýazyň.",
     "Verify": "Tassykla",
     "Use a different email": "Başga e-poçta ulan",
     "Could not reach the server. Check your internet and try again.": "Serwere birigip bolmady. Internetiňizi barlaň we gaýtadan synanyşyň.",

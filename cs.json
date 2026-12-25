@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Tímto odeberete svůj účet a plán z tohoto telefonu. Data vašeho obchodu v telefonu zůstanou.",
     "Delete account": "Smazat účet",
     "Send code": "Odeslat kód",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Poslali jsme e-mail na číslo {email}. Otevřete jej v tomto telefonu a klepněte na Přihlásit se. Pokud se zobrazí kód, zadejte jej níže.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Poslali jsme e-mail na adresu {email}. Otevřete jej v tomto telefonu a klepněte na Sign in. Pokud se zobrazí kód, zadejte jej níže.",
     "Verify": "Ověřte",
     "Use a different email": "Použijte jiný e-mail",
     "Could not reach the server. Check your internet and try again.": "Nelze se spojit se serverem. Zkontrolujte internet a zkuste to znovu.",

@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "ይሄ የእርስዎን መለያ እና እቅድ ከዚህ ስልክ ያስወግዳል። በስልኩ ላይ ያለው የሱቅ ውሂብህ ተቀምጧል።",
     "Delete account": "መለያ ሰርዝ",
     "Send code": "ኮድ ላክ",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ወደ {email} ኢሜል ልከናል በዚህ ስልክ ይክፈቱት እና ግባ የሚለውን ይንኩ ኮድ ካሳየ ይልቁንስ ከታች ይተይቡ።",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ወደ {email} ኢሜል ልከናል በዚህ ስልክ ይክፈቱት እና Sign in የሚለውን ይንኩ ኮድ ካሳየ ይልቁንስ ከታች ይተይቡ።",
     "Verify": "አረጋግጥ",
     "Use a different email": "የተለየ ኢሜይል ተጠቀም",
     "Could not reach the server. Check your internet and try again.": "አገልጋዩን ማግኘት አልተቻለም። በይነመረብዎን ይፈትሹ እና እንደገና ይሞክሩ።",

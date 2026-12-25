@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Hisobingiz va rejangiz bu telefondan olib tashlanadi. Telefondagi do'kon ma'lumotlaringiz saqlanadi.",
     "Delete account": "Hisobni o'chirish",
     "Send code": "Kodni yuboring",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Biz {email} raqamiga xat yubordik. Uni shu telefonda oching va “Kirish” tugmasini bosing. Agar kod ko‘rsatilsa, uni pastga kiriting.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Biz {email} manziliga xat yubordik. Uni shu telefonda oching va “Sign in” tugmasini bosing. Agar kod ko‘rsatilsa, uni pastga kiriting.",
     "Verify": "Tasdiqlash",
     "Use a different email": "Boshqa elektron pochta manzilidan foydalaning",
     "Could not reach the server. Check your internet and try again.": "Serverga ulanib boʻlmadi. Internetingizni tekshiring va qayta urinib ko'ring.",

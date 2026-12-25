@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Thao tác này sẽ xóa tài khoản và gói của bạn khỏi điện thoại này. Dữ liệu cửa hàng của bạn trên điện thoại được lưu giữ.",
     "Delete account": "Xóa tài khoản",
     "Send code": "Gửi mã",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Chúng tôi đã gửi email tới {email}. Hãy mở email trên điện thoại này và nhấn vào Đăng nhập. Nếu nó hiển thị mã, hãy nhập mã đó vào bên dưới.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Chúng tôi đã gửi email tới {email}. Hãy mở email trên điện thoại này và nhấn vào Sign in. Nếu nó hiển thị mã, hãy nhập mã đó vào bên dưới.",
     "Verify": "Xác minh",
     "Use a different email": "Sử dụng một email khác",
     "Could not reach the server. Check your internet and try again.": "Không thể truy cập máy chủ. Hãy kiểm tra Internet của bạn và thử lại.",

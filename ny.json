@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Izi zimachotsa akaunti yanu ndi mapulani anu pafoni iyi. Zogulitsa zanu pafoni zimasungidwa.",
     "Delete account": "Chotsani akaunti",
     "Send code": "Tumizani kodi",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Tidatumiza imelo ku {email}. Tsegulani pa foni iyi ndikudina Lowani. Ngati ikuwonetsa khodi, lembani pansipa.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Tidatumiza imelo ku {email}. Tsegulani pa foni iyi ndikudina Sign in. Ngati ikuwonetsa khodi, lembani pansipa.",
     "Verify": "Tsimikizani",
     "Use a different email": "Gwiritsani ntchito imelo ina",
     "Could not reach the server. Check your internet and try again.": "Sitinathe kufika pa seva. Yang'anani pa intaneti yanu ndikuyesanso.",

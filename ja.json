@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "これにより、この端末からアカウントとプランが削除されます。端末上のショップデータは保持されます。",
     "Delete account": "アカウントを削除する",
     "Send code": "コードを送信する",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} に電子メールを送信しました。この端末で開き、[サインイン] をタップします。コードが表示されている場合は、代わりに下にコードを入力します。",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "{email} に電子メールを送信しました。この端末で開き、[Sign in] をタップします。コードが表示されている場合は、代わりに下にコードを入力します。",
     "Verify": "検証する",
     "Use a different email": "別のメールアドレスを使用する",
     "Could not reach the server. Check your internet and try again.": "サーバーに到達できませんでした。インターネットを確認して、もう一度試してください。",

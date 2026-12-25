@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Sena se tlosa akhaonto le moralo oa hau fonong ena. Lintlha tsa hau tsa lebenkele fonong li bolokiloe.",
     "Delete account": "Hlakola akhaonto",
     "Send code": "Romela khoutu",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Re rometse lengolo-tsoibila ho {email}. E bule fonong ena ebe o tlanya Kena. Haeba e hlahisa khoutu, e ngole mona ka tlase.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Re rometse lengolo-tsoibila ho {email}. E bule fonong ena ebe o tlanya Sign in. Haeba e hlahisa khoutu, e ngole mona ka tlase.",
     "Verify": "Netefatsa",
     "Use a different email": "Sebelisa lengolo-tsoibila le fapaneng",
     "Could not reach the server. Check your internet and try again.": "Ha e khone ho fihla ho seva. Sheba marang-rang a hau ebe u leka hape.",

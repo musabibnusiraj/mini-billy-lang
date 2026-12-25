@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Baineann sé seo do chuntas agus plean den ghuthán seo. Coinnítear do shonraí siopa ar an bhfón.",
     "Delete account": "Scrios cuntas",
     "Send code": "Seol cód",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Sheolamar ríomhphost chuig {email}. Oscail ar an bhfón seo é agus tapáil Sínigh isteach. Má thaispeánann sé cód, clóscríobh thíos é ina ionad sin.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Sheolamar ríomhphost chuig {email}. Oscail ar an bhfón seo é agus tapáil Sign in. Má thaispeánann sé cód, clóscríobh thíos é ina ionad sin.",
     "Verify": "Fíoraigh",
     "Use a different email": "Úsáid ríomhphost eile",
     "Could not reach the server. Check your internet and try again.": "Níorbh fhéidir an freastalaí a bhaint amach. Seiceáil do idirlíon agus bain triail eile as.",

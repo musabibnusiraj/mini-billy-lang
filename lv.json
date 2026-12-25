@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Tādējādi no šī tālruņa tiks noņemts jūsu konts un plāns. Jūsu veikala dati tālrunī tiek glabāti.",
     "Delete account": "Dzēst kontu",
     "Send code": "Nosūtiet kodu",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Mēs nosūtījām e-pasta ziņojumu uz numuru {email}. Atveriet to šajā tālrunī un pieskarieties pie Pierakstīties. Ja tiek parādīts kods, ierakstiet to tālāk.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Mēs nosūtījām e-pasta ziņojumu uz adresi {email}. Atveriet to šajā tālrunī un pieskarieties pie Sign in. Ja tiek parādīts kods, ierakstiet to tālāk.",
     "Verify": "Pārbaudīt",
     "Use a different email": "Izmantojiet citu e-pastu",
     "Could not reach the server. Check your internet and try again.": "Nevarēja sasniegt serveri. Pārbaudiet savu internetu un mēģiniet vēlreiz.",

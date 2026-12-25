@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "វាដកគណនី និងគម្រោងរបស់អ្នកចេញពីទូរសព្ទនេះ។ ទិន្នន័យហាងរបស់អ្នកនៅលើទូរសព្ទត្រូវបានរក្សាទុក។",
     "Delete account": "លុបគណនី",
     "Send code": "ផ្ញើលេខកូដ",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "យើង​បាន​ផ្ញើ​អ៊ីមែល​ទៅ {email}។ បើក​វា​នៅ​លើ​ទូរសព្ទ​នេះ ហើយ​ចុច​ចូល។ ប្រសិនបើ​វា​បង្ហាញ​កូដ សូម​វាយ​វា​ខាងក្រោម​ជំនួស​វិញ។",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "យើង​បាន​ផ្ញើ​អ៊ីមែល​ទៅ {email}។ បើក​វា​នៅ​លើ​ទូរសព្ទ​នេះ ហើយ​ចុច Sign in។ ប្រសិនបើ​វា​បង្ហាញ​កូដ សូម​វាយ​វា​ខាងក្រោម​ជំនួស​វិញ។",
     "Verify": "ផ្ទៀងផ្ទាត់",
     "Use a different email": "ប្រើអ៊ីមែលផ្សេង",
     "Could not reach the server. Check your internet and try again.": "មិនអាចទៅដល់ម៉ាស៊ីនមេបានទេ។ ពិនិត្យអ៊ីនធឺណិតរបស់អ្នក ហើយព្យាយាមម្តងទៀត។",

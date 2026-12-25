@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Αυτό καταργεί τον λογαριασμό και το πρόγραμμά σας από αυτό το τηλέφωνο. Τα δεδομένα του καταστήματος σας στο τηλέφωνο διατηρούνται.",
     "Delete account": "Διαγραφή λογαριασμού",
     "Send code": "Αποστολή κωδικού",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Στείλαμε ένα email στο {email}. Ανοίξτε το σε αυτό το τηλέφωνο και πατήστε Είσοδος. Εάν εμφανίζει κωδικό, πληκτρολογήστε τον παρακάτω.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Στείλαμε ένα email στο {email}. Ανοίξτε το σε αυτό το τηλέφωνο και πατήστε Sign in. Εάν εμφανίζει κωδικό, πληκτρολογήστε τον παρακάτω.",
     "Verify": "Επαλήθευση",
     "Use a different email": "Χρησιμοποιήστε διαφορετικό email",
     "Could not reach the server. Check your internet and try again.": "Δεν ήταν δυνατή η πρόσβαση στον διακομιστή. Ελέγξτε το διαδίκτυο και δοκιμάστε ξανά.",

@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Tai pašalins jūsų paskyrą ir planą iš šio telefono. Jūsų parduotuvės duomenys telefone saugomi.",
     "Delete account": "Ištrinti paskyrą",
     "Send code": "Siųsti kodą",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Išsiuntėme el. laišką numeriu {email}. Atidarykite jį šiame telefone ir bakstelėkite Prisijungti. Jei rodomas kodas, įveskite jį toliau.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Išsiuntėme el. laišką adresu {email}. Atidarykite jį šiame telefone ir bakstelėkite Sign in. Jei rodomas kodas, įveskite jį toliau.",
     "Verify": "Patvirtinti",
     "Use a different email": "Naudokite kitą el. pašto adresą",
     "Could not reach the server. Check your internet and try again.": "Nepavyko pasiekti serverio. Patikrinkite internetą ir bandykite dar kartą.",

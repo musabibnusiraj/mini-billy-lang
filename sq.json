@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Kjo heq llogarinë dhe planin tuaj nga ky telefon. Të dhënat e dyqanit tuaj në telefon ruhen.",
     "Delete account": "Fshi llogarinë",
     "Send code": "Dërgo kodin",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Ne dërguam një email në {email}. Hapeni atë në këtë telefon dhe trokitni lehtë mbi \"Identifikohu\". Nëse tregon një kod, shkruani më poshtë.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Ne dërguam një email në {email}. Hapeni atë në këtë telefon dhe trokitni lehtë mbi \"Sign in\". Nëse tregon një kod, shkruani më poshtë.",
     "Verify": "Verifiko",
     "Use a different email": "Përdorni një email tjetër",
     "Could not reach the server. Check your internet and try again.": "Nuk arrita dot te serveri. Kontrollo internetin dhe provo sërish.",

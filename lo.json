@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "ນີ້ຈະເປັນການລຶບບັນຊີ ແລະແຜນການຂອງທ່ານອອກຈາກໂທລະສັບໜ່ວຍນີ້. ຂໍ້ມູນຮ້ານຄ້າຂອງທ່ານໃນໂທລະສັບຖືກເກັບຮັກສາໄວ້.",
     "Delete account": "ລຶບບັນຊີ",
     "Send code": "ສົ່ງລະຫັດ",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ພວກເຮົາສົ່ງອີເມວໄປທີ່ {email}. ເປີດມັນຢູ່ໃນໂທລະສັບເຄື່ອງນີ້ ແລະແຕະລົງຊື່ເຂົ້າໃຊ້. ຖ້າມັນສະແດງລະຫັດ, ໃຫ້ພິມໃສ່ທາງລຸ່ມແທນ.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "ພວກເຮົາສົ່ງອີເມວໄປທີ່ {email}. ເປີດມັນຢູ່ໃນໂທລະສັບເຄື່ອງນີ້ ແລະແຕະ Sign in. ຖ້າມັນສະແດງລະຫັດ, ໃຫ້ພິມໃສ່ທາງລຸ່ມແທນ.",
     "Verify": "ຢືນຢັນ",
     "Use a different email": "ໃຊ້ອີເມວອື່ນ",
     "Could not reach the server. Check your internet and try again.": "ບໍ່ສາມາດເຂົ້າຫາເຊີບເວີໄດ້. ກວດເບິ່ງອິນເຕີເນັດຂອງເຈົ້າແລ້ວລອງອີກຄັ້ງ.",

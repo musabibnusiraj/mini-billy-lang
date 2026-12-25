@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Kayqa kay telefonomanta cuentaykita chaymanta planniykita hurqun. Telefonopi tiendaykipa datosninqa waqaychasqam kachkan.",
     "Delete account": "Cuenta chinkachiy",
     "Send code": "Código apachiy",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Huk correo electrónicota apachirqayku {email}. Kay telefonopi kichay hinaspa ñit'iy Yaykuy Sichus huk código rikuchin chayqa, uraypi qillqay chaypa rantinpi.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Huk correo electrónicota apachirqayku {email}. Kay telefonopi kichay hinaspa ñit'iy Sign in. Sichus huk código rikuchin chayqa, uraypi qillqay chaypa rantinpi.",
     "Verify": "Chiqapchay",
     "Use a different email": "Huk correo electrónico nisqawan yanapachikuy",
     "Could not reach the server. Check your internet and try again.": "Mana sirwiqman chayayta atirqanchu. Internetniykipi qhaway hinaspa hukmanta kallpachakuy.",

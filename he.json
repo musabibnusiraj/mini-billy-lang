@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "פעולה זו מסירה את החשבון והתוכנית שלך מהטלפון הזה. נתוני החנות שלך בטלפון נשמרים.",
     "Delete account": "מחק חשבון",
     "Send code": "שלח קוד",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "שלחנו אימייל ל-{email}. פתח אותו בטלפון הזה והקש על היכנס. אם הוא מציג קוד, הקלד אותו למטה במקום זאת.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "שלחנו אימייל ל-{email}. פתח אותו בטלפון הזה והקש על Sign in. אם הוא מציג קוד, הקלד אותו למטה במקום זאת.",
     "Verify": "אמת",
     "Use a different email": "השתמש באימייל אחר",
     "Could not reach the server. Check your internet and try again.": "לא ניתן היה להגיע לשרת. בדוק את האינטרנט שלך ונסה שוב.",

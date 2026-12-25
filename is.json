@@ -909,7 +909,7 @@
     "This removes your account and plan from this phone. Your shop data on the phone is kept.": "Þetta fjarlægir reikninginn þinn og áskrift úr þessum síma. Verslunargögnin þín í símanum eru geymd.",
     "Delete account": "Eyða reikningi",
     "Send code": "Sendu kóða",
-    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Við sendum tölvupóst á {email}. Opnaðu hann í þessum síma og pikkaðu á Skráðu þig inn. Ef hann sýnir kóða skaltu slá hann inn hér að neðan í staðinn.",
+    "We sent an email to {email}. Open it on this phone and tap Sign in. If it shows a code, type it below instead.": "Við sendum tölvupóst á {email}. Opnaðu hann í þessum síma og pikkaðu á Sign in. Ef hann sýnir kóða skaltu slá hann inn hér að neðan í staðinn.",
     "Verify": "Staðfestu",
     "Use a different email": "Notaðu annan tölvupóst",
     "Could not reach the server. Check your internet and try again.": "Ekki tókst að ná í þjóninn. Athugaðu internetið þitt og reyndu aftur.",
