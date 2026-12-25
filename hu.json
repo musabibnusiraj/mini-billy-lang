@@ -1675,6 +1675,20 @@
     "Western Sahara": "Nyugat-Szahara",
     "Yemen": "Jemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "A Free Trial csomag összesen {n} terméket tartalmaz. A törölt termékek is számítanak. Váltson nagyobb csomagra, ha többet szeretne.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "A Free Trial csomag összesen {n} eladást tartalmaz. Az értékesítés folytatásához váltson nagyobb csomagra.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "A Free Trial csomag legfeljebb {n} termékfotót engedélyez. Váltson nagyobb csomagra, ha többet szeretne.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "A Free Trial csomag egyszerre {n} félretett eladást engedélyez. Váltson nagyobb csomagra, ha többet szeretne.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "A Free Trial csomag legfeljebb {n} rendezetlen adóssággal rendelkező ügyfelet engedélyez. Váltson nagyobb csomagra, ha többet szeretne.",
+    "The Free Trial includes {p} products and {s} sales in all.": "A Free Trial csomag {p} terméket és összesen {s} értékesítést tartalmaz.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Jelentkezzen be újra, hogy megtartsa felhőcsomagját. Addig a Free Trial előfizetési korlátok érvényesek. Adatai biztonságban vannak.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Csatlakozzon az internethez a felhőcsomag megtartásához. Addig a Free Trial csomag korlátai érvényesek. Adatai biztonságban vannak.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} eladás és {p} termék maradt",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Jelentkezzen be a Google-lal vagy e-mail címével termékek hozzáadásához és értékesítéséhez. Ez ingyenes; a Free Trial csomag {p} terméket és {s} értékesítést tartalmaz.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Minden csomaghoz bejelentkezett fiók kell, a Free Trial csomaghoz is. Így a csomagja és annak korlátai Önnel maradnak.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Az adatai csak ezen a telefonon vannak. Biztonsági mentés nélkül elvesznek, ha törli az alkalmazás adatait, eltávolítja az alkalmazást vagy elveszíti a telefont.",
+    "See all features": "Összes funkció megtekintése",
+    "Not included": "Nem tartalmazza"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "Δυτική Σαχάρα",
     "Yemen": "Υεμένη",
     "Zambia": "Ζάμπια",
-    "Zimbabwe": "Ζιμπάμπουε"
+    "Zimbabwe": "Ζιμπάμπουε",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Το πρόγραμμα Free Trial περιλαμβάνει {n} προϊόντα συνολικά. Τα προϊόντα που διαγράφετε εξακολουθούν να μετρούν. Κάντε αναβάθμιση για να προσθέσετε περισσότερα.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Το πρόγραμμα Free Trial περιλαμβάνει {n} πωλήσεις συνολικά. Αναβάθμιση για να συνεχίσετε να πουλάτε.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Το πρόγραμμα Free Trial επιτρέπει έως και {n} φωτογραφίες προϊόντων. Κάντε αναβάθμιση για να προσθέσετε περισσότερα.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Το πρόγραμμα Free Trial επιτρέπει {n} πώληση σε αναμονή κάθε φορά. Κάντε αναβάθμιση για περισσότερες.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Το πρόγραμμα Free Trial επιτρέπει έως και {n} πελάτες με ανοιχτές οφειλές. Κάντε αναβάθμιση για να προσθέσετε περισσότερα.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Το πρόγραμμα Free Trial περιλαμβάνει {p} προϊόντα και {s} πωλήσεις συνολικά.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Συνδεθείτε ξανά για να διατηρήσετε το πρόγραμμα cloud. Μέχρι τότε έχετε τα όρια προγράμματος Free Trial. Τα δεδομένα σας είναι ασφαλή.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Συνδεθείτε στο διαδίκτυο για να διατηρήσετε το πρόγραμμά σας στο cloud. Μέχρι τότε έχετε τα όρια προγράμματος Free Trial. Τα δεδομένα σας είναι ασφαλή.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: απομένουν {s} πωλήσεις και {p} προϊόντα",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Συνδεθείτε με το Google ή το email σας για να προσθέσετε προϊόντα και να πουλήσετε. Είναι δωρεάν· το πρόγραμμα Free Trial περιλαμβάνει {p} προϊόντα και {s} πωλήσεις.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Κάθε πρόγραμμα χρειάζεται συνδεδεμένο λογαριασμό, και το Free Trial. Έτσι το πρόγραμμα και τα όριά του σας ακολουθούν.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Τα δεδομένα σας βρίσκονται μόνο σε αυτό το τηλέφωνο. Χωρίς αντίγραφο ασφαλείας θα τα χάσετε αν διαγράψετε τα δεδομένα της εφαρμογής, την απεγκαταστήσετε ή χάσετε το τηλέφωνο.",
+    "See all features": "Δείτε όλες τις λειτουργίες",
+    "Not included": "Δεν περιλαμβάνεται"
   }
 }

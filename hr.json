@@ -1675,6 +1675,20 @@
     "Western Sahara": "Zapadna Sahara",
     "Yemen": "Jemen",
     "Zambia": "Zambija",
-    "Zimbabwe": "Zimbabve"
+    "Zimbabwe": "Zimbabve",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Plan Free Trial uključuje ukupno {n} proizvoda. Proizvodi koje izbrišete i dalje se računaju. Nadogradite da dodate više.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Plan Free Trial uključuje ukupno {n} prodaju. Nadogradite da biste nastavili s prodajom.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Plan Free Trial omogućuje do {n} fotografija proizvoda. Nadogradite da dodate više.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Plan Free Trial omogućuje {n} prodaju na čekanju odjednom. Nadogradite da ih imate više.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Plan Free Trial omogućuje do {n} korisnika s otvorenim dugovima. Nadogradite da dodate više.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Plan Free Trial uključuje {p} proizvoda i ukupno {s} prodaje.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Prijavite se ponovno kako biste zadržali svoj plan za oblak. Do tada imate ograničenja plana Free Trial. Vaši podaci su sigurni.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Povežite se s internetom kako biste zadržali svoj plan u oblaku. Do tada imate ograničenja plana Free Trial. Vaši podaci su sigurni.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: preostalo {s} prodaja i {p} proizvoda",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Prijavite se s Googleom ili svojom e-poštom za dodavanje proizvoda i prodaju. Besplatno je; plan Free Trial uključuje {p} proizvoda i {s} prodaje.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Za svaki plan potreban je prijavljeni račun, i za Free Trial. Tako vaš plan i njegova ograničenja ostaju s vama.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Vaši su podaci samo na ovom telefonu. Bez sigurnosne kopije izgubit ćete ih ako izbrišete podatke aplikacije, deinstalirate aplikaciju ili izgubite telefon.",
+    "See all features": "Pogledajte sve značajke",
+    "Not included": "Nije uključeno"
   }
 }

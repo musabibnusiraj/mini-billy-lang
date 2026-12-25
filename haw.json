@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara Komohana",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Aia ka papahana Free Trial i nā huahana {n} a pau. Ke helu nei nā huahana āu e holoi ai. Hoʻonui e hoʻohui hou aku.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Loaʻa i ka papahana Free Trial nā kūʻai {n} i nā mea āpau. Hoʻonui i ke kūʻai aku.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Hāʻawi ka papahana Free Trial i nā kiʻi huahana {n}. Hoʻonui e hoʻohui hou aku.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Hāʻawi ka hoʻolālā Free Trial i ka {n} kūʻai paʻa i ka manawa. Hoʻonui i ka paka hou aku.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Hāʻawi ka papahana Free Trial i nā mea kūʻai aku {n} me nā aie hāmama. Hoʻonui e hoʻohui hou aku.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Aia ka papahana Free Trial i nā huahana {p} a me nā kūʻai {s} i nā mea āpau.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "E ʻeʻe hou e mālama i kāu hoʻolālā kapua. Aia iā ʻoe nā palena hoʻolālā Free Trial. Ua palekana kāu ʻikepili.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Hoʻohui i ka pūnaewele e mālama i kāu hoʻolālā kapua. Aia iā ʻoe nā palena hoʻolālā Free Trial. Ua palekana kāu ʻikepili.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} kūʻai a me {p} huahana i koe",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "E ʻeʻe me Google a i ʻole kāu leka uila e hoʻohui i nā huahana a kūʻai aku. He manuahi; ʻO ka papahana Free Trial nā huahana {p} a me nā kūʻai {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Pono kēlā me kēia hoʻolālā i kahi moʻokāki i kau inoa ʻia, Free Trial pū kekahi. Mālama ia i kāu hoʻolālā a me kona mau palena me ʻoe.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Aia kāu ʻikepili ma kēia kelepona wale nō. Me ka ʻole o ke kope hoʻihoʻi, e nalowale ia inā holoi ʻoe i ka ʻikepili o ka polokalamu, wehe i ka polokalamu a i ʻole nalowale ke kelepona.",
+    "See all features": "E ʻike i nā hiʻohiʻona āpau",
+    "Not included": "ʻAʻole i hoʻokomo ʻia"
   }
 }

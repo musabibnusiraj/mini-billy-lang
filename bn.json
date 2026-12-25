@@ -1675,6 +1675,20 @@
     "Western Sahara": "পশ্চিম সাহারা",
     "Yemen": "ইয়েমেন",
     "Zambia": "জাম্বিয়া",
-    "Zimbabwe": "জিম্বাবোয়ে"
+    "Zimbabwe": "জিম্বাবোয়ে",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial প্ল্যানে মোট {n}টি পণ্য রাখা যায়। মুছে ফেলা পণ্যও গোনা হয়। আরও যোগ করতে আপগ্রেড করুন।",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial প্ল্যানে মোট {n}টি বিক্রয় করা যায়। বিক্রি চালিয়ে যেতে আপগ্রেড করুন।",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial প্ল্যানে {n}টি পর্যন্ত পণ্যের ছবি রাখা যায়। আরও যোগ করতে আপগ্রেড করুন।",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial প্ল্যানে একবারে {n}টি বিক্রয় স্থগিত রাখা যায়। আরও রাখতে আপগ্রেড করুন।",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial প্ল্যানে বকেয়া আছে এমন {n} জন পর্যন্ত গ্রাহক রাখা যায়। আরও যোগ করতে আপগ্রেড করুন।",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial প্ল্যানে মোট {p}টি পণ্য ও {s}টি বিক্রয় অন্তর্ভুক্ত।",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "আপনার ক্লাউড প্ল্যান রাখতে আবার সাইন ইন করুন। ততক্ষণ পর্যন্ত আপনার Free Trial প্ল্যানের সীমা রয়েছে। আপনার ডেটা নিরাপদ।",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "আপনার ক্লাউড প্ল্যান রাখতে ইন্টারনেটে কানেক্ট করুন। ততক্ষণ পর্যন্ত আপনার Free Trial প্ল্যানের সীমা রয়েছে। আপনার ডেটা নিরাপদ।",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s}টি বিক্রয় ও {p}টি পণ্য বাকি আছে",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "পণ্য যোগ ও বিক্রি করতে Google বা আপনার ইমেল দিয়ে সাইন ইন করুন। এটি বিনামূল্যে; Free Trial প্ল্যানে {p}টি পণ্য ও {s}টি বিক্রয় অন্তর্ভুক্ত।",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "প্রতিটি প্ল্যানের জন্য সাইন ইন করা অ্যাকাউন্ট লাগে, Free Trial প্ল্যানেও। এতে আপনার প্ল্যান ও তার সীমা আপনার সাথে থাকে।",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "আপনার ডেটা শুধু এই ফোনে আছে। ব্যাকআপ না থাকলে অ্যাপের ডেটা মুছলে, অ্যাপ আনইনস্টল করলে বা ফোন হারালে আপনি তা হারাবেন।",
+    "See all features": "সব ফিচার দেখুন",
+    "Not included": "অন্তর্ভুক্ত নয়"
   }
 }

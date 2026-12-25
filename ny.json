@@ -1675,6 +1675,20 @@
     "Western Sahara": "Western Sahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Dongosolo la Free Trial limaphatikizapo zinthu {n} zonse. Zinthu zomwe mumachotsa zimawerengedwa. Sinthani kuti muwonjezere zina.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Dongosolo la Free Trial limaphatikizapo malonda a {n} onse. Sinthani kuti mupitirize kugulitsa.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Dongosolo la Free Trial limalola mpaka zithunzi za {n}. Sinthani kuti muwonjezere zina.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Dongosolo la Free Trial limalola malonda {n} oyikidwa pambali nthawi imodzi. Sinthani dongosolo kuti muyike ambiri pambali.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Dongosolo la Free Trial limalola makasitomala a {n} omwe ali ndi ngongole zotseguka. Sinthani kuti muwonjezere zina.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Dongosolo la Free Trial limaphatikizapo zinthu {p} ndi zogulitsa {s} zonse.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Lowaninso kuti musunge dongosolo lanu lamtambo. Mpaka pamenepo muli ndi malire a pulani ya Free Trial. Deta yanu ndi yotetezeka.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Lumikizani pa intaneti kuti musunge dongosolo lanu lamtambo. Mpaka pamenepo muli ndi malire a pulani ya Free Trial. Deta yanu ndi yotetezeka.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: Zogulitsa {s} ndi zinthu {p} zatsala",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Lowani ndi Google kapena imelo yanu kuti muwonjezere malonda ndikugulitsa. Ndi mfulu; Dongosolo la Free Trial limaphatikizapo zinthu {p} ndi malonda {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Dongosolo lililonse limafunikira akaunti yolowera, ngakhale ya Free Trial. Imasunga dongosolo lanu ndi malire ake ndi inu.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Deta yanu ili pa foni ino yokha. Popanda zosunga zobwezeretsera, mudzaitaya ngati mufufuta deta ya pulogalamu, kuchotsa pulogalamu kapena kutaya foni.",
+    "See all features": "Onani zonse zomwe zilipo",
+    "Not included": "Sizikuphatikizidwa"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "Westelijke Sahara",
     "Yemen": "Jemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Het Free Trial-abonnement omvat in totaal {n} producten. Producten die u verwijdert, tellen nog steeds mee. Upgrade om meer toe te voegen.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Het Free Trial-abonnement omvat in totaal {n} verkopen. Upgrade om te blijven verkopen.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Met het Free Trial-abonnement zijn maximaal {n} productfoto's mogelijk. Upgrade om meer toe te voegen.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Met het Free Trial-abonnement kunt u {n} verkoop tegelijk parkeren. Upgrade om er meer te parkeren.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Met het Free Trial-abonnement zijn maximaal {n} klanten met openstaande schulden mogelijk. Upgrade om meer toe te voegen.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Het Free Trial-abonnement omvat in totaal {p} producten en {s} verkopen.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Meld u opnieuw aan om uw cloudabonnement te behouden. Tot die tijd gelden de Free Trial-abonnementslimieten. Uw gegevens zijn veilig.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Maak verbinding met internet om uw cloudabonnement te behouden. Tot die tijd gelden de Free Trial-abonnementslimieten. Uw gegevens zijn veilig.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} verkopen en {p} producten over",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Log in met Google of uw e-mailadres om producten toe te voegen en te verkopen. Het is gratis; het Free Trial-abonnement omvat {p} producten en {s} verkopen.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Voor elk abonnement is een ingelogd account nodig, ook voor Free Trial. Zo blijven uw abonnement en de limieten ervan bij u.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Uw gegevens staan alleen op deze telefoon. Zonder back-up raakt u ze kwijt als u de app-gegevens wist, de app verwijdert of de telefoon verliest.",
+    "See all features": "Bekijk alle functies",
+    "Not included": "Niet inbegrepen"
   }
 }

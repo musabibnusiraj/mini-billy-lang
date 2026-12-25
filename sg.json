@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara ti Mbongo",
     "Yemen": "Yëmêni",
     "Zambia": "Zambïi",
-    "Zimbabwe": "Zimbäbwe"
+    "Zimbabwe": "Zimbäbwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Plan ti Free Trial ni ayeke na aproduit {n} na yâ ni kue. Aproduit so mo supprimé ni angbâ ti diko wungo ni. Upgrade ti zia ambeni ye na ndo ni.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Plan ti Free Trial ni ayeke na a-offrande {n} na yâ ni kue. Upgrade ti ngbâ ti vo ye.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Plan ti Free Trial ni amû lege ti mû afoto ti produit {n}. Upgrade ti zia ambeni ye na ndo ni.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Plan ti Free Trial amû lege na azo {n} ti parké na mbeni ngoi. A-upgrade ti parc mingi.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Plan ti Free Trial ni amû lege na aclient {n} so ayeke na bon ti zi. Upgrade ti zia ambeni ye na ndo ni.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Plan ti Free Trial ni ayeke na abongo {p} nga na abongo {s} so a vo ni kue.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Zia iri ti mo encore ti bata plan ti mo ti cloud. Juska na ngoi ni so, e yeke na limite ti plan ti Free Trial. Asango ti e ayeke nzoni.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Zia internet ti bata plan ti mo ti cloud. Juska na ngoi ni so, e yeke na limite ti plan ti Free Trial. Asango ti e ayeke nzoni.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ti vongo ye na {p} ti produit so angbâ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Zia iri ti mo na yâ ti Google wala na lege ti e-mail ti mo ti zia ambeni ye na ndo ni nga ti kä ni. A yeke senge senge; na plan ti Free Trial ni, a yeke wara aproduit {p} nga na aproduit {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Plan oko oko kue ayeke na bezoin ti mbeni compte so a sû iri ti mo dä, Free Trial nga. A yeke bata plan ti mo nga na akatikati ti lo na mo.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "A-data ti mo ayeke gi na yâ ti téléphone so. Tongana backup ayeke pëpe, mo yeke girisa ni tongana mo zi a-data ti app ni, mo zi app ni wala mo girisa téléphone ni.",
+    "See all features": "Bâ aye kue",
+    "Not included": "A yeke na yâ ni pëpe"
   }
 }

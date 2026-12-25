@@ -1675,6 +1675,20 @@
     "Western Sahara": "لويديځ صحارا",
     "Yemen": "یمن",
     "Zambia": "زیمبیا",
-    "Zimbabwe": "زیمبابوی"
+    "Zimbabwe": "زیمبابوی",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "په Free Trial پلان کې ټول {n} محصولات شامل دي. هغه محصولات چې تاسو یې حذف کړئ لاهم حساب کوي. د نورو اضافه کولو لپاره لوړ کړئ.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "په Free Trial پلان کې ټول {n} پلور شامل دي. د پلور ساتلو لپاره لوړ کړئ.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial پلان تر {n} محصول عکسونو ته اجازه ورکوي. د نورو اضافه کولو لپاره لوړ کړئ.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial پلان په یو وخت کې د {n} پلور ځنډولو ته اجازه ورکوي. د نورو ځنډولو لپاره پلان لوړ کړئ.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial پلان د خلاص پورونو سره تر {n} پیرودونکو ته اجازه ورکوي. د نورو اضافه کولو لپاره لوړ کړئ.",
+    "The Free Trial includes {p} products and {s} sales in all.": "په Free Trial پلان کې ټول {p} محصولات او {s} پلور شامل دي.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "د خپل کلاوډ پلان ساتلو لپاره بیا ننوتل. تر هغه وخته پورې تاسو د Free Trial پلان محدودیتونه لرئ. ستاسو معلومات خوندي دي.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "د خپل کلاوډ پلان ساتلو لپاره انټرنیټ سره وصل شئ. تر هغه وخته پورې تاسو د Free Trial پلان محدودیتونه لرئ. ستاسو معلومات خوندي دي.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} پلور او {p} محصولات پاتې دي",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "د محصولاتو اضافه کولو او پلورلو لپاره د ګوګل یا خپل بریښنالیک سره لاسلیک وکړئ. دا وړیا ده؛ په Free Trial پلان کې {p} محصولات او {s} پلور شامل دي.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "هر پلان یو لاسلیک شوي حساب ته اړتیا لري، Free Trial هم. دا ستاسو پلان او حدود ستاسو سره ساتي.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ستاسو معلومات یوازې په دې تلیفون کې دي. له بیک اپ پرته، که د اپلیکیشن معلومات پاک کړئ، اپلیکیشن لرې کړئ یا تلیفون ورک کړئ، معلومات به له لاسه ورکړئ.",
+    "See all features": "ټولې ځانګړنې وګورئ",
+    "Not included": "شامل نه دی"
   }
 }

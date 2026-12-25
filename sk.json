@@ -1675,6 +1675,20 @@
     "Western Sahara": "Západná Sahara",
     "Yemen": "Jemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Plán Free Trial zahŕňa celkovo {n} produktov. Produkty, ktoré odstránite, sa stále počítajú. Prejdite na vyšší plán a pridajte ďalšie.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Plán Free Trial zahŕňa celkovo {n} predajov. Ak chcete pokračovať v predaji, prejdite na vyšší plán.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Plán Free Trial umožňuje až {n} fotografií produktov. Prejdite na vyšší plán a pridajte ďalšie.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Plán Free Trial umožňuje {n} odložený predaj naraz. Ak chcete odložiť viac, prejdite na vyšší plán.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Plán Free Trial umožňuje až {n} zákazníkov s neuhradenými dlhmi. Prejdite na vyšší plán a pridajte ďalších.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Plán Free Trial zahŕňa celkovo {p} produktov a {s} predajov.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Ak si chcete ponechať svoj cloudový plán, znova sa prihláste. Dovtedy máte limity plánu Free Trial. Vaše údaje sú v bezpečí.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Pripojte sa k internetu a ponechajte si svoj cloudový plán. Dovtedy máte limity plánu Free Trial. Vaše údaje sú v bezpečí.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: zostáva {s} predajov a {p} produktov",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ak chcete pridať produkty a predávať, prihláste sa pomocou účtu Google alebo svojho e-mailu. Je to zadarmo; plán Free Trial zahŕňa {p} produktov a {s} predajov.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Každý plán potrebuje prihlásený účet, aj Free Trial. Váš plán a jeho limity tak zostanú s vami.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Vaše údaje sú len v tomto telefóne. Bez zálohy o ne prídete, ak vymažete údaje aplikácie, odinštalujete ju alebo stratíte telefón.",
+    "See all features": "Zobraziť všetky funkcie",
+    "Not included": "Nie je zahrnuté"
   }
 }

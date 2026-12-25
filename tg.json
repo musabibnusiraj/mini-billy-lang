@@ -1675,6 +1675,20 @@
     "Western Sahara": "Саҳрои Ғарбӣ",
     "Yemen": "Яман",
     "Zambia": "Замбия",
-    "Zimbabwe": "Зимбабве"
+    "Zimbabwe": "Зимбабве",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Тарифи Free Trial дар маҷмӯъ {n} маҳсулотро дар бар мегирад. Маҳсулоти нестшуда низ ҳисоб мешаванд. Барои илова кардани бештар тарифро такмил диҳед.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Тарифи Free Trial дар маҷмӯъ {n} фурӯшро дар бар мегирад. Барои идомаи фурӯш тарифро такмил диҳед.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Тарифи Free Trial то {n} акси маҳсулотро иҷозат медиҳад. Барои илова кардани бештар тарифро такмил диҳед.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Тарифи Free Trial дар як вақт {n} фурӯши мавқуфро иҷозат медиҳад. Барои мавқуф гузоштани бештар тарифро такмил диҳед.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Тарифи Free Trial то {n} мизоҷи қарздорро иҷозат медиҳад. Барои илова кардани бештар тарифро такмил диҳед.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Тарифи Free Trial дар маҷмӯъ {p} маҳсулот ва {s} фурӯшро дар бар мегирад.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Барои нигоҳ доштани тарифи абрии худ дубора ворид шавед. То он вақт маҳдудиятҳои тарифи Free Trial амал мекунанд. Маълумоти шумо дар амон аст.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Барои нигоҳ доштани тарифи абрии худ ба интернет пайваст шавед. То он вақт маҳдудиятҳои тарифи Free Trial амал мекунанд. Маълумоти шумо дар амон аст.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} фурӯш ва {p} маҳсулот монд",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Барои илова кардани маҳсулот ва фурӯш бо Google ё почтаи электронии худ ворид шавед. Ин ройгон аст; тарифи Free Trial {p} маҳсулот ва {s} фурӯшро дар бар мегирад.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Ҳар тариф, аз ҷумла Free Trial, ҳисоби корбари воридшударо талаб мекунад. Он тариф ва маҳдудиятҳои онро бо шумо нигоҳ медорад.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Маълумоти шумо танҳо дар ҳамин телефон аст. Бе нусхаи эҳтиётӣ, агар маълумоти барномаро тоза кунед, барномаро нест кунед ё телефонро гум кунед, онро аз даст медиҳед.",
+    "See all features": "Дидани ҳамаи имконот",
+    "Not included": "Дохил нест"
   }
 }

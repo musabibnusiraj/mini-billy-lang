@@ -1675,6 +1675,20 @@
     "Western Sahara": "Kanlurang Sahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Kasama sa Free Trial na plano ang kabuuang {n} produkto. Binibilang pa rin ang mga produktong tinanggal mo. Mag-upgrade para magdagdag pa.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Kasama sa Free Trial na plano ang kabuuang {n} benta. Mag-upgrade para magpatuloy sa pagbebenta.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Pinapayagan ng Free Trial na plano ang hanggang {n} larawan ng produkto. Mag-upgrade para magdagdag pa.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Pinapayagan ng Free Trial na plano ang {n} nakatabing benta sa isang pagkakataon. Mag-upgrade para makapagtabi ng higit pa.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Pinapayagan ng Free Trial na plano ang hanggang {n} customer na may hindi pa bayad na utang. Mag-upgrade para magdagdag pa.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Kasama sa Free Trial na plano ang kabuuang {p} produkto at {s} benta.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Mag-sign in muli upang panatilihin ang iyong cloud plan. Hanggang sa panahong iyon, mayroon kang mga limitasyon sa Free Trial na plano. Ligtas ang iyong data.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Kumonekta sa internet para panatilihin ang iyong cloud plan. Hanggang sa panahong iyon, mayroon kang mga limitasyon sa Free Trial na plano. Ligtas ang iyong data.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} benta at {p} produkto ang natitira",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Mag-sign in gamit ang Google o ang iyong email para magdagdag ng mga produkto at magbenta. Libre ito; kasama sa Free Trial na plano ang {p} produkto at {s} benta.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Kailangan ng naka-sign in na account sa bawat plano, pati sa Free Trial. Sa ganitong paraan, kasama mo palagi ang iyong plano at mga limitasyon nito.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Nasa teleponong ito lang ang data mo. Kung walang backup, mawawala ito kapag binura mo ang data ng app, in-uninstall ang app o nawala ang telepono.",
+    "See all features": "Tingnan ang lahat ng feature",
+    "Not included": "Hindi kasama"
   }
 }

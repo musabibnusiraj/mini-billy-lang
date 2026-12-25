@@ -1675,6 +1675,20 @@
     "Western Sahara": "Hahāra ki te Tonga",
     "Yemen": "Īmene",
     "Zambia": "Tāmipia",
-    "Zimbabwe": "Timuwawe"
+    "Zimbabwe": "Timuwawe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Kei roto i te mahere Free Trial nga hua {n} katoa. Kei te tatau tonu nga hua ka mukua e koe. Whakapai ake hei taapiri atu.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Kei roto i te mahere Free Trial {n} hoko katoa. Whakapai ake ki te hoko tonu.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Ko te Mahere Free Trial ka taea te {n} whakaahua hua. Whakapai ake hei taapiri atu.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Ka taea e te Mahere Free Trial {n} te hoko tārewa i te wā kotahi. Whakapai ake kia nui ake ngā hoko tārewa.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Ko te Mahere Free Trial ka taea ki te {n} nga kaihoko me nga nama tuwhera. Whakapai ake hei taapiri atu.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Kei roto i te mahere Free Trial nga hua {p} me nga hoko {s} katoa.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Waitohu ano ki te pupuri i to mahere kapua. Kia tae ra ano kei a koe nga rohe Mahere Free Trial. He haumaru to raraunga.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Hono atu ki te ipurangi kia mau tonu to mahere kapua. Kia tae ra ano kei a koe nga rohe Mahere Free Trial. He haumaru to raraunga.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} hoko me te {p} hua i toe",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Waitohu ki a Google, ki to imeera ranei hei taapiri hua me te hoko. He kore utu; Kei roto i te mahere Free Trial nga hua {p} me nga hoko {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Ko ia mahere me whai putea kua hainatia, me te Free Trial hoki. Ka mau tonu to mahere me ona rohe ki a koe.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Kei tēnei waea anake ō raraunga. Ki te kore he pūrua, ka ngaro ina ūkuia ngā raraunga o te taupānga, ina tangohia te taupānga, ina ngaro rānei te waea.",
+    "See all features": "Tirohia ngā āhuatanga katoa",
+    "Not included": "Kāore i roto"
   }
 }

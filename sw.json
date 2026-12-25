@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara Magharibi",
     "Yemen": "Yemeni",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Mpango wa Free Trial unajumuisha bidhaa {n} kwa jumla. Bidhaa unazofuta bado zinahesabiwa. Boresha ili kuongeza zaidi.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Mpango wa Free Trial unajumuisha mauzo {n} kwa jumla. Boresha ili uendelee kuuza.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Mpango wa Free Trial unaruhusu hadi picha {n} za bidhaa. Boresha ili kuongeza zaidi.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Mpango wa Free Trial unaruhusu mauzo {n} yaliyowekwa kando kwa wakati mmoja. Boresha ili kuweka kando zaidi.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Mpango wa Free Trial unaruhusu hadi wateja {n} wenye madeni ambayo hayajalipwa. Boresha ili kuongeza zaidi.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Mpango wa Free Trial unajumuisha bidhaa {p} na mauzo {s} kwa jumla.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Ingia tena ili kuweka mpango wako wa wingu. Hadi wakati huo una vikomo vya mpango wa Free Trial. Data yako iko salama.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Unganisha kwenye intaneti ili uhifadhi mpango wako wa wingu. Hadi wakati huo una vikomo vya mpango wa Free Trial. Data yako iko salama.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: mauzo {s} na bidhaa {p} zimesalia",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ingia kwa kutumia Google au barua pepe yako ili kuongeza bidhaa na kuuza. Ni bure; mpango wa Free Trial unajumuisha bidhaa {p} na mauzo {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Kila mpango unahitaji akaunti uliyoingia, hata mpango wa Free Trial. Hivyo mpango wako na mipaka yake hubaki nawe.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Data yako iko kwenye simu hii tu. Bila nakala rudufu, utaipoteza ukifuta data ya programu, ukiondoa programu au ukipoteza simu.",
+    "See all features": "Tazama vipengele vyote",
+    "Not included": "Haijajumuishwa"
   }
 }

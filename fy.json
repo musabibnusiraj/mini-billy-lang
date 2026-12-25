@@ -1675,6 +1675,20 @@
     "Western Sahara": "Westelijke Sahara",
     "Yemen": "Jemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "It Free Trial plan omfettet yn totaal {n} produkten. Produkten dy't jo wiskje telle noch. Upgrade om mear ta te foegjen.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "It Free Trial plan omfettet yn totaal {n} ferkeapen. Upgrade om troch te gean ferkeapjen.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "It Free Trial plan lit maksimaal {n} produktfoto's ta. Upgrade om mear ta te foegjen.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "It Free Trial plan lit {n} parkearre ferkeap tagelyk ta. Upgrade om mear te parkearjen.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "It Free Trial plan lit maksimaal {n} klanten mei iepen skulden ta. Upgrade om mear ta te foegjen.",
+    "The Free Trial includes {p} products and {s} sales in all.": "It Free Trial plan omfettet yn totaal {p} produkten en {s} ferkeap.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Meld jo opnij oan om jo wolkplan te hâlden. Oant dan hawwe jo de grinzen fan it Free Trial plan. Jo gegevens binne feilich.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Ferbine mei it ynternet om jo wolkplan te hâlden. Oant dan hawwe jo de grinzen fan it Free Trial plan. Jo gegevens binne feilich.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ferkeap en {p} produkten oer",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Meld jo oan mei Google of jo e-post om produkten ta te foegjen en te ferkeapjen. It is fergees; it Free Trial plan omfettet {p} produkten en {s} ferkeap.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Elk plan hat in oanmeld akkount nedich, ek it Free Trial. Sa bliuwe jo plan en syn grinzen by jo.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Jo gegevens steane allinnich op dizze tillefoan. Sûnder reservekopy binne jo se kwyt as jo de appgegevens wiskje, de app fuortsmite of de tillefoan ferlieze.",
+    "See all features": "Besjoch alle funksjes",
+    "Not included": "Net ynbegrepen"
   }
 }

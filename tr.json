@@ -1675,6 +1675,20 @@
     "Western Sahara": "Batı Sahra",
     "Yemen": "Yemen",
     "Zambia": "Zambiya",
-    "Zimbabwe": "Zimbabve"
+    "Zimbabwe": "Zimbabve",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial plan toplamda {n} ürün içerir. Sildiğiniz ürünler de sayılır. Daha fazlasını eklemek için planınızı yükseltin.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial plan toplamda {n} satış içerir. Satışa devam etmek için planınızı yükseltin.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial plan en fazla {n} ürün fotoğrafına izin verir. Daha fazlasını eklemek için planınızı yükseltin.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial plan aynı anda {n} bekletilen satışa izin verir. Daha fazlası için planınızı yükseltin.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial plan, açık borcu olan en fazla {n} müşteriye izin verir. Daha fazlasını eklemek için planınızı yükseltin.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial planda toplam {p} ürün ve {s} satış yer alıyor.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Bulut planınızı korumak için tekrar oturum açın. O zamana kadar Free Trial plan sınırlarına sahipsiniz. Verileriniz güvende.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Bulut planınızı korumak için internete bağlanın. O zamana kadar Free Trial plan sınırlarına sahipsiniz. Verileriniz güvende.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} satış ve {p} ürün kaldı",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ürün eklemek ve satmak için Google'la veya e-posta adresinizle oturum açın. Ücretsizdir; Free Trial planda {p} ürün ve {s} satış yer alıyor.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Free Trial dahil her plan için oturum açılmış bir hesap gerekir. Böylece planınız ve sınırları sizinle kalır.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Verileriniz yalnızca bu telefonda. Yedek yoksa uygulama verilerini temizlediğinizde, uygulamayı kaldırdığınızda veya telefonu kaybettiğinizde verilerinizi kaybedersiniz.",
+    "See all features": "Tüm özellikleri gör",
+    "Not included": "Dahil değil"
   }
 }

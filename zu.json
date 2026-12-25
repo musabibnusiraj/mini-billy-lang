@@ -1675,6 +1675,20 @@
     "Western Sahara": "i-Western Sahara",
     "Yemen": "i-Yemen",
     "Zambia": "i-Zambia",
-    "Zimbabwe": "iZimbabwe"
+    "Zimbabwe": "iZimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Uhlelo lwe-Free Trial luvumela imikhiqizo engu-{n} isiyonke. Esusiwe nayo iyabalwa. Thuthukisa uhlelo ukuze ungeze eminye.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Uhlelo lwe-Free Trial luvumela ukuthengisa okungu-{n} sekukonke. Thuthukisa uhlelo ukuze uqhubeke uthengisa.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Uhlelo lwe-Free Trial luvumela izithombe zomkhiqizo ezingafika kwezingu-{n}. Thuthukisa ukuze wengeze okwengeziwe.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Uhlelo lwe-Free Trial luvumela ukuthengisa okungu-{n} okubekwe eceleni ngesikhathi. Thuthukisa ukuze ubeke okwengeziwe eceleni.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Uhlelo lwe-Free Trial luvumela amakhasimende afika kwangu-{n} anezikweletu ezivulekile. Thuthukisa ukuze wengeze okwengeziwe.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Uhlelo lwe-Free Trial luvumela imikhiqizo engu-{p} nokuthengisa okungu-{s} sekukonke.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Ngena ngemvume futhi ukuze ugcine uhlelo lwakho lwamafu. Kuze kube yileso sikhathi unemikhawulo yohlelo lwe-Free Trial. Idatha yakho iphephile.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Xhuma ku-inthanethi ukuze ugcine uhlelo lwakho lwamafu. Kuze kube yileso sikhathi unemikhawulo yohlelo lwe-Free Trial. Idatha yakho iphephile.",
+    "Free Trial: {s} sales and {p} products left": "Ohlelweni lwe-Free Trial kusele ukuthengisa okungu-{s} nemikhiqizo engu-{p}",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ngena nge-Google noma nge-imeyili ukuze ungeze imikhiqizo futhi uthengise. Kumahhala. Uhlelo lwe-Free Trial luvumela imikhiqizo engu-{p} nokuthengisa okungu-{s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Zonke izinhlelo zidinga ukungena nge-akhawunti, ngisho nolwe-Free Trial. Lokhu kugcina uhlelo nemikhawulo yalo kuhambisana nawe.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Idatha yakho ikule foni kuphela. Ngaphandle kwesipele, uzolahlekelwa yiyo uma usula idatha yohlelo lokusebenza, ukhipha uhlelo lokusebenza noma ulahlekelwa ifoni.",
+    "See all features": "Buka zonke izici",
+    "Not included": "Akufakiwe"
   }
 }

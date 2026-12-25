@@ -1675,6 +1675,20 @@
     "Western Sahara": "서사하라",
     "Yemen": "예멘",
     "Zambia": "잠비아",
-    "Zimbabwe": "짐바브웨"
+    "Zimbabwe": "짐바브웨",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial 요금제에는 총 {n}개의 상품이 포함됩니다. 삭제한 상품도 계산에 포함됩니다. 더 추가하려면 업그레이드하세요.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial 요금제에는 총 {n}건의 판매가 포함됩니다. 계속 판매하려면 업그레이드하세요.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial 요금제에서는 상품 사진을 최대 {n}개까지 등록할 수 있습니다. 더 추가하려면 업그레이드하세요.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial 요금제에서는 판매를 한 번에 {n}건 보류할 수 있습니다. 더 많이 보류하려면 업그레이드하세요.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial 요금제에서는 미수금이 있는 고객을 최대 {n}명까지 등록할 수 있습니다. 더 추가하려면 업그레이드하세요.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial 요금제에는 총 {p}개의 상품과 {s}건의 판매가 포함됩니다.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "클라우드 요금제를 유지하려면 다시 로그인하세요. 그때까지는 Free Trial 요금제 한도가 적용됩니다. 귀하의 데이터는 안전합니다.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "클라우드 요금제를 유지하려면 인터넷에 연결하세요. 그때까지는 Free Trial 요금제 한도가 적용됩니다. 귀하의 데이터는 안전합니다.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: 판매 {s}건, 상품 {p}개 남음",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "상품을 추가하고 판매하려면 Google 또는 이메일로 로그인하세요. 무료입니다. Free Trial 요금제에는 상품 {p}개와 판매 {s}건이 포함됩니다.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Free Trial을 포함한 모든 요금제에는 로그인된 계정이 필요합니다. 그러면 요금제와 한도가 계정에 유지됩니다.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "데이터는 이 휴대전화에만 있습니다. 백업이 없으면 앱 데이터를 지우거나 앱을 삭제하거나 휴대전화를 잃어버릴 때 데이터를 잃게 됩니다.",
+    "See all features": "모든 기능 보기",
+    "Not included": "포함되지 않음"
   }
 }

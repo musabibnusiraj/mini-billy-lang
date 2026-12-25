@@ -1675,6 +1675,20 @@
     "Western Sahara": "ಪಶ್ಚಿಮ ಸಹಾರಾ",
     "Yemen": "ಯೆಮನ್",
     "Zambia": "ಜಾಂಬಿಯ",
-    "Zimbabwe": "ಜಿಂಬಾಬ್ವೆ"
+    "Zimbabwe": "ಜಿಂಬಾಬ್ವೆ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial ಯೋಜನೆಯು {n} ಉತ್ಪನ್ನಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ನೀವು ಅಳಿಸುವ ಉತ್ಪನ್ನಗಳು ಇನ್ನೂ ಎಣಿಕೆಯಾಗುತ್ತವೆ. ಇನ್ನಷ್ಟು ಸೇರಿಸಲು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial ಯೋಜನೆಯು ಒಟ್ಟಾರೆಯಾಗಿ {n} ಮಾರಾಟಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ಮಾರಾಟವನ್ನು ಮುಂದುವರಿಸಲು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial ಯೋಜನೆಯು {n} ಉತ್ಪನ್ನ ಫೋಟೋಗಳನ್ನು ಅನುಮತಿಸುತ್ತದೆ. ಇನ್ನಷ್ಟು ಸೇರಿಸಲು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial ಯೋಜನೆಯಲ್ಲಿ ಒಂದು ಸಮಯದಲ್ಲಿ {n} ಮಾರಾಟವನ್ನು ಹೋಲ್ಡ್ ಮಾಡಬಹುದು. ಹೆಚ್ಚು ಹೋಲ್ಡ್ ಮಾಡಲು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial ಯೋಜನೆಯು ತೆರೆದ ಸಾಲಗಳೊಂದಿಗೆ {n} ಗ್ರಾಹಕರಿಗೆ ಅವಕಾಶ ನೀಡುತ್ತದೆ. ಇನ್ನಷ್ಟು ಸೇರಿಸಲು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial ಯೋಜನೆಯು {p} ಉತ್ಪನ್ನಗಳು ಮತ್ತು {s} ಮಾರಾಟಗಳನ್ನು ಒಳಗೊಂಡಿದೆ.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ನಿಮ್ಮ ಕ್ಲೌಡ್ ಯೋಜನೆಯನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಮತ್ತೊಮ್ಮೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಅಲ್ಲಿಯವರೆಗೆ ನೀವು Free Trial ಯೋಜನೆ ಮಿತಿಗಳನ್ನು ಹೊಂದಿರುತ್ತೀರಿ. ನಿಮ್ಮ ಡೇಟಾ ಸುರಕ್ಷಿತವಾಗಿದೆ.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ನಿಮ್ಮ ಕ್ಲೌಡ್ ಯೋಜನೆಯನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಪಡಿಸಿ. ಅಲ್ಲಿಯವರೆಗೆ ನೀವು Free Trial ಯೋಜನೆ ಮಿತಿಗಳನ್ನು ಹೊಂದಿರುತ್ತೀರಿ. ನಿಮ್ಮ ಡೇಟಾ ಸುರಕ್ಷಿತವಾಗಿದೆ.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ಮಾರಾಟ ಮತ್ತು {p} ಉತ್ಪನ್ನಗಳು ಉಳಿದಿವೆ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ಉತ್ಪನ್ನಗಳನ್ನು ಸೇರಿಸಲು ಮತ್ತು ಮಾರಾಟ ಮಾಡಲು Google ಅಥವಾ ನಿಮ್ಮ ಇಮೇಲ್‌ನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಇದು ಉಚಿತವಾಗಿದೆ; Free Trial ಯೋಜನೆಯು {p} ಉತ್ಪನ್ನಗಳು ಮತ್ತು {s} ಮಾರಾಟಗಳನ್ನು ಒಳಗೊಂಡಿದೆ.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ಪ್ರತಿ ಯೋಜನೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿದ ಖಾತೆ ಬೇಕು, Free Trial ಯೋಜನೆಗೂ ಸಹ. ಹೀಗೆ ನಿಮ್ಮ ಯೋಜನೆ ಮತ್ತು ಅದರ ಮಿತಿಗಳು ನಿಮ್ಮೊಂದಿಗೆ ಇರುತ್ತವೆ.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ನಿಮ್ಮ ಡೇಟಾ ಈ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇದೆ. ಬ್ಯಾಕಪ್ ಇಲ್ಲದಿದ್ದರೆ, ಆ್ಯಪ್ ಡೇಟಾ ಅಳಿಸಿದರೆ, ಆ್ಯಪ್ ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದರೆ ಅಥವಾ ಫೋನ್ ಕಳೆದುಹೋದರೆ ಅದನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ.",
+    "See all features": "ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ನೋಡಿ",
+    "Not included": "ಒಳಗೊಂಡಿಲ್ಲ"
   }
 }

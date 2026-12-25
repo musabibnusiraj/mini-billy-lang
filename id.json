@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara Barat",
     "Yemen": "Yaman",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Paket Free Trial mencakup {n} produk secara keseluruhan. Produk yang Anda hapus tetap dihitung. Tingkatkan paket untuk menambahkan lebih banyak.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Paket Free Trial mencakup {n} penjualan secara keseluruhan. Tingkatkan paket untuk terus menjual.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Paket Free Trial memungkinkan hingga {n} foto produk. Tingkatkan paket untuk menambahkan lebih banyak.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Paket Free Trial memungkinkan {n} penjualan ditahan sekaligus. Tingkatkan paket untuk menahan lebih banyak.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Paket Free Trial memungkinkan hingga {n} pelanggan dengan hutang yang belum lunas. Tingkatkan paket untuk menambahkan lebih banyak.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Paket Free Trial mencakup {p} produk dan {s} penjualan secara keseluruhan.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Masuk lagi untuk mempertahankan paket cloud Anda. Sampai saat itu Anda memiliki batasan paket Free Trial. Data Anda aman.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Sambungkan ke internet untuk mempertahankan paket cloud Anda. Sampai saat itu Anda memiliki batasan paket Free Trial. Data Anda aman.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} penjualan dan {p} produk tersisa",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Masuk dengan Google atau email Anda untuk menambahkan produk dan menjual. Ini gratis; paket Free Trial mencakup {p} produk dan {s} penjualan.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Setiap paket memerlukan akun yang sudah masuk, termasuk Free Trial. Dengan begitu paket dan batasannya tetap bersama Anda.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Data Anda hanya ada di ponsel ini. Tanpa cadangan, data hilang jika Anda menghapus data aplikasi, mencopot aplikasi, atau kehilangan ponsel.",
+    "See all features": "Lihat semua fitur",
+    "Not included": "Tidak termasuk"
   }
 }

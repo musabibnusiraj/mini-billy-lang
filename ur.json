@@ -1675,6 +1675,20 @@
     "Western Sahara": "مغربی صحارا",
     "Yemen": "یمن",
     "Zambia": "زامبیا",
-    "Zimbabwe": "زمبابوے"
+    "Zimbabwe": "زمبابوے",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial پلان میں کل {n} مصنوعات شامل ہیں۔ حذف شدہ مصنوعات بھی شمار ہوتی ہیں۔ مزید شامل کرنے کے لیے اپ گریڈ کریں۔",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial پلان میں کل {n} سیلز شامل ہیں۔ فروخت جاری رکھنے کے لیے اپ گریڈ کریں۔",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial پلان مصنوعات کی {n} تصاویر تک کی اجازت دیتا ہے۔ مزید شامل کرنے کے لیے اپ گریڈ کریں۔",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial پلان میں ایک وقت میں {n} فروخت ہولڈ پر رکھی جا سکتی ہے۔ مزید کے لیے اپ گریڈ کریں۔",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial پلان بقایا ادھار والے {n} گاہکوں تک کی اجازت دیتا ہے۔ مزید شامل کرنے کے لیے اپ گریڈ کریں۔",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial پلان میں کل {p} پروڈکٹس اور {s} سیلز شامل ہیں۔",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "اپنے کلاؤڈ پلان کو برقرار رکھنے کے لیے دوبارہ سائن ان کریں۔ تب تک آپ کے پاس Free Trial پلان کی حدیں ہیں۔ آپ کا ڈیٹا محفوظ ہے۔",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "اپنے کلاؤڈ پلان کو برقرار رکھنے کے لیے انٹرنیٹ سے جڑیں۔ تب تک آپ کے پاس Free Trial پلان کی حدیں ہیں۔ آپ کا ڈیٹا محفوظ ہے۔",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} فروخت اور {p} مصنوعات باقی ہیں",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "پروڈکٹس شامل کرنے اور فروخت کرنے کے لیے Google یا اپنے ای میل کے ساتھ سائن ان کریں۔ یہ مفت ہے؛ Free Trial پلان میں {p} پروڈکٹس اور {s} سیلز شامل ہیں۔",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ہر پلان کے لیے سائن ان اکاؤنٹ ضروری ہے، Free Trial پلان کے لیے بھی۔ اس سے آپ کا پلان اور اس کی حدود آپ کے ساتھ رہتی ہیں۔",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "آپ کا ڈیٹا صرف اس فون پر ہے۔ بیک اپ کے بغیر، ایپ کا ڈیٹا صاف کرنے، ایپ ان انسٹال کرنے یا فون کھو جانے پر آپ اسے کھو دیں گے۔",
+    "See all features": "تمام خصوصیات دیکھیں",
+    "Not included": "شامل نہیں"
   }
 }

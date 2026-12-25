@@ -1675,6 +1675,20 @@
     "Western Sahara": "Vakarų Sachara",
     "Yemen": "Jemenas",
     "Zambia": "Zambija",
-    "Zimbabwe": "Zimbabvė"
+    "Zimbabwe": "Zimbabvė",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Planas Free Trial apima iš viso {n} produktų. Ištrinti produktai vis tiek skaičiuojami. Norėdami daugiau, pasirinkite didesnį planą.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Planas Free Trial apima iš viso {n} pardavimų. Norėdami toliau parduoti, pasirinkite didesnį planą.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Planas Free Trial leidžia iki {n} produktų nuotraukų. Norėdami daugiau, pasirinkite didesnį planą.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Planas Free Trial leidžia vienu metu turėti {n} atidėtą pardavimą. Norėdami daugiau, pasirinkite didesnį planą.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Planas Free Trial leidžia iki {n} klientų su neapmokėtomis skolomis. Norėdami daugiau, pasirinkite didesnį planą.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Planas Free Trial apima {p} produktą ir {s} pardavimus.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Prisijunkite dar kartą, kad išlaikytumėte debesies planą. Iki tol turite plano Free Trial apribojimus. Jūsų duomenys yra saugūs.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Prisijunkite prie interneto, kad išlaikytumėte debesies planą. Iki tol turite plano Free Trial apribojimus. Jūsų duomenys yra saugūs.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: liko pardavimų: {s}, produktų: {p}",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Prisijunkite naudodami „Google“ arba savo el. pašto adresą, kad galėtumėte pridėti produktų ir parduoti. Tai nemokama; Planas Free Trial apima {p} produktą ir {s} pardavimus.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Kiekvienam planui reikia prisijungti prie paskyros, taip pat ir Free Trial. Taip planas ir jo ribos lieka su jumis.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Jūsų duomenys yra tik šiame telefone. Be atsarginės kopijos jų neteksite, jei išvalysite programos duomenis, pašalinsite programą arba pamesite telefoną.",
+    "See all features": "Žiūrėti visas funkcijas",
+    "Not included": "Neįtraukta"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "Lääne-Sahara",
     "Yemen": "Jeemen",
     "Zambia": "Sambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial pakett sisaldab kokku {n} toodet. Kustutatud tooted lähevad samuti arvesse. Rohkema lisamiseks valige suurem pakett.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial pakett sisaldab kokku {n} müüki. Müümise jätkamiseks valige suurem pakett.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial pakett võimaldab kuni {n} tootefotot. Rohkema lisamiseks valige suurem pakett.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial pakett võimaldab korraga {n} ootel müüki. Rohkema jaoks valige suurem pakett.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial pakett võimaldab kuni {n} tasumata võlaga klienti. Rohkema lisamiseks valige suurem pakett.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial pakett sisaldab kokku {p} toodet ja {s} müüki.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Pilvepaketi säilitamiseks logige uuesti sisse. Kuni selle ajani on teil Free Trial paketi piirangud. Teie andmed on kaitstud.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Pilvepaketi säilitamiseks looge Interneti-ühendus. Kuni selle ajani on teil Free Trial paketi piirangud. Teie andmed on kaitstud.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} müüki ja {p} toodet alles",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Toodete lisamiseks ja müümiseks logige sisse Google'i või oma e-posti aadressiga. See on tasuta; Free Trial pakett sisaldab {p} toodet ja {s} müüki.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Iga pakett vajab sisselogitud kontot, ka Free Trial pakett. Nii jäävad pakett ja selle piirid teiega.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Teie andmed on ainult selles telefonis. Ilma varukoopiata kaotate need, kui kustutate rakenduse andmed, desinstallite rakenduse või kaotate telefoni.",
+    "See all features": "Vaata kõiki funktsioone",
+    "Not included": "Ei sisaldu"
   }
 }

@@ -1675,6 +1675,20 @@
     "pack": "عبوة",
     "pcs": "قطعة",
     "{n} left (alert at {alert})": "متبقٍ {n} (التنبيه عند {alert})",
-    "{n} products will be updated.": "سيتم تحديث {n} من المنتجات."
+    "{n} products will be updated.": "سيتم تحديث {n} من المنتجات.",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "تتضمن خطة Free Trial {n} منتجًا إجمالًا. المنتجات التي تحذفها تُحتسب أيضًا. قم بالترقية لإضافة المزيد.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "تتضمن خطة Free Trial {n} عملية بيع إجمالًا. قم بالترقية لمواصلة البيع.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "تسمح باقة Free Trial بما يصل إلى {n} من صور المنتجات. قم بالترقية لإضافة المزيد.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "تسمح باقة Free Trial بـ {n} من المبيعات المعلّقة في الوقت نفسه. قم بالترقية لتعليق المزيد.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "تسمح باقة Free Trial بما يصل إلى {n} من العملاء ذوي الديون المفتوحة. قم بالترقية لإضافة المزيد.",
+    "The Free Trial includes {p} products and {s} sales in all.": "تشمل خطة Free Trial ما مجموعه {p} منتجًا و{s} عملية بيع.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "سجّل الدخول مرة أخرى للاحتفاظ بباقتك السحابية. وإلى ذلك الحين تسري حدود باقة Free Trial. بياناتك في أمان.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "اتصل بالإنترنت للاحتفاظ بباقتك السحابية. وإلى ذلك الحين تسري حدود باقة Free Trial. بياناتك في أمان.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: متبقٍ {s} عملية بيع و{p} منتج",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "سجّل الدخول بحساب Google أو ببريدك الإلكتروني لإضافة المنتجات والبيع. إنه مجاني؛ تتضمن خطة Free Trial {p} منتجًا و{s} عملية بيع.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "تحتاج كل خطة إلى حساب مسجّل الدخول، بما فيها خطة Free Trial. يحفظ ذلك خطتك وحدودها معك.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "بياناتك موجودة على هذا الهاتف فقط. بدون نسخة احتياطية ستفقدها إذا مسحت بيانات التطبيق أو ألغيت تثبيته أو فقدت الهاتف.",
+    "See all features": "عرض كل الميزات",
+    "Not included": "غير مشمول"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "ᐱᖓᓐᓇᖓᓂ ᓴᕼᐋᕋ",
     "Yemen": "ᔨᐊᒥᓐ",
     "Zambia": "ᓵᒻᐱᐊ",
-    "Zimbabwe": "ᔨᒻᐸᐳᐃ"
+    "Zimbabwe": "ᔨᒻᐸᐳᐃ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial ᐸᕐᓇᐅᑎ ᐱᖃᓯᐅᔾᔨᔪᖅ {n}-ᓂᒃ ᓂᐅᕕᐊᒃᓴᓂᒃ ᑲᑎᓪᓗᒋᑦ. ᓂᐅᕕᐊᒃᓴᐃᑦ ᐲᔭᖅᑕᑎᑦ ᓱᓕ ᓈᓴᖅᑕᐅᕗᑦ. ᓄᑖᙳᕆᐊᕐᓗᒍ ᐃᓚᒋᐊᖅᓯᒃᑲᓐᓂᕈᒪᒍᕕᑦ.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial ᐸᕐᓇᐅᑎ ᐱᖃᓯᐅᔾᔨᔪᖅ {n}-ᓂᒃ ᓂᐅᕕᐊᒃᓴᓂᒃ ᑲᑎᓪᓗᒋᑦ. ᓄᑖᙳᕆᐊᕐᓗᒍ ᓂᐅᕐᕈᑎᖃᐃᓐᓇᖁᓪᓗᒍ.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial ᐸᕐᓇᐅᑎ ᐱᕕᖃᖅᑎᑦᑎᕗᖅ ᑎᑭᓪᓗᒍ {n} ᓂᐅᕕᐊᒃᓴᓄᑦ ᐊᔾᔨᙳᐊᓄᑦ. ᓄᑖᙳᕆᐊᕐᓗᒍ ᐃᓚᒋᐊᖅᓯᒃᑲᓐᓂᕈᒪᒍᕕᑦ.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial ᐸᕐᓇᐅᑎ ᐱᕕᖃᖅᑎᑦᑎᕗᖅ {n}-ᓂᒃ ᓄᖅᑲᖓᔪᓂᒃ ᓂᐅᕕᐊᒃᓴᖃᕈᓐᓇᕐᓂᕐᒥᒃ ᐊᑕᐅᑦᑎᒃᑯᑦ. ᓄᑖᙳᕆᐊᖅᑎᑦᑎᓂᖅ ᒥᕐᖑᐃᖅᓯᕐᕕᐅᒃᑲᓐᓂᖁᓪᓗᒍ.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial ᐸᕐᓇᐅᑎ ᐱᕕᖃᖅᑎᑦᑎᕗᖅ ᑎᑭᓪᓗᒍ {n}-ᓄᑦ ᓂᐅᕕᖅᐸᒃᑐᓄᑦ ᒪᑐᐃᖓᔪᓂᒃ ᐊᑭᓕᒃᓴᖃᖅᑐᓄᑦ. ᓄᑖᙳᕆᐊᕐᓗᒍ ᐃᓚᒋᐊᖅᓯᒃᑲᓐᓂᕈᒪᒍᕕᑦ.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial ᐸᕐᓇᐅᑎ ᐱᖃᓯᐅᔾᔨᔪᖅ {p}-ᓂᒃ ᓂᐅᕕᐊᒃᓴᓂᒃ ᐊᒻᒪᓗ {s}-ᓂᒃ ᓂᐅᕕᐊᒃᓴᓂᒃ ᑲᑎᓪᓗᒋᑦ.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ᐊᑎᓕᐅᒃᑲᓐᓂᕆᑦ ᖃᕆᑕᐅᔭᒃᑯᑦ ᐸᕐᓇᐅᑎᒋᔭᐃᑦ ᐱᓯᒪᐃᓐᓇᕐᓂᐊᕐᓗᒍ. ᑕᐃᒪᐃᓚᐅᙱᓐᓂᖓᓂ Free Trial ᐸᕐᓇᐅᑎᒥᒃ ᐃᓱᓕᕝᕕᖃᖅᐳᑎᑦ. ᑐᑭᓯᒋᐊᕈᑎᑎᑦ ᐊᑦᑕᓇᓐᖏᑦᑐᑦ.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ᖃᕆᑕᐅᔭᒃᑯᑦ ᑲᓱᖅᓯᒪᓗᑎᑦ ᐸᐸᑦᑎᓂᐊᕐᓗᑎᑦ ᖃᕆᑕᐅᔭᒃᑯᑦ ᐸᕐᓇᐅᑎᒋᔭᕐᓂᒃ. ᑕᐃᒪᐃᓚᐅᙱᓐᓂᖓᓂ Free Trial ᐸᕐᓇᐅᑎᒥᒃ ᐃᓱᓕᕝᕕᖃᖅᐳᑎᑦ. ᑐᑭᓯᒋᐊᕈᑎᑎᑦ ᐊᑦᑕᓇᓐᖏᑦᑐᑦ.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ᓂᐅᕕᐊᒃᓴᐃᑦ ᐊᒻᒪ {p} ᓂᐅᕕᐊᒃᓴᑦ ᐊᒥᐊᒃᑯᐃᑦ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ᐊᑎᓕᐅᕆᑦ Google-ᑯᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐃᕐᖐᓐᓈᖅᑕᐅᑎᒃᑯᑦ ᐃᓚᓯᓂᐊᕐᓗᑎᑦ ᓂᐅᕕᐊᒃᓴᓂᒃ ᓂᐅᕐᕈᑎᖃᕐᓗᑎᓪᓗ. ᐊᑭᖃᙱᑦᑐᖅ; Free Trial ᐸᕐᓇᐅᑎ ᐃᓚᖃᖅᐳᖅ {p}-ᓂᒃ ᓂᐅᕕᐊᒃᓴᓂᒃ ᐊᒻᒪ {s}-ᓂᒃ ᓂᐅᕕᐊᒃᓴᓂᒃ.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ᐸᕐᓇᐅᑎᓕᒫᑦ ᐊᑎᓕᐅᖅᓯᒪᔭᕆᐊᖃᖅᐳᑦ, Free Trial. ᐸᕐᓇᐅᑎᒋᔭᐃᑦ ᐊᒻᒪᓗ ᐃᓱᓕᕝᕕᖏᑦ ᐃᓕᓐᓃᑎᑕᐅᕙᑉᐳᑦ.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ᑎᑎᖅᑲᑎᑦ ᐅᕙᓂ ᐅᖃᓘᑎᒥ ᑭᓯᐊᓂ ᐃᓕᓯᒪᔪᑦ. ᐊᔾᔨᓕᐅᖅᓯᒪᙱᑉᐸᑕ ᐊᓯᐅᔨᓂᐊᖅᑕᑎᑦ ᐲᖅᑕᐅᒍᑎᒃ, app ᐲᖅᑕᐅᒍᓂ ᐅᕝᕙᓘᓐᓃᑦ ᐅᖃᓘᑎ ᐊᓯᐅᒍᓂ.",
+    "See all features": "ᑕᑯᓗᒋᑦ ᐃᓘᓐᓇᑎᒃ",
+    "Not included": "ᐃᓚᐅᙱᑦᑐᖅ"
   }
 }

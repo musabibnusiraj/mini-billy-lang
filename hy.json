@@ -1675,6 +1675,20 @@
     "Western Sahara": "Արևմտյան Սահարա",
     "Yemen": "Եմեն",
     "Zambia": "Զամբիա",
-    "Zimbabwe": "Զիմբաբվե"
+    "Zimbabwe": "Զիմբաբվե",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial պլանն ընդհանուր առմամբ ներառում է {n} ապրանք: Ձեր ջնջած ապրանքները դեռևս հաշվվում են: Թարմացրեք՝ ավելին ավելացնելու համար:",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial պլանը ներառում է ընդհանուր առմամբ {n} վաճառք: Թարմացրեք՝ վաճառելը շարունակելու համար:",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial պլանը թույլ է տալիս մինչև {n} ապրանքի լուսանկար: Թարմացրեք՝ ավելին ավելացնելու համար:",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial պլանը թույլ է տալիս միաժամանակ {n} հետաձգված վաճառք: Թարմացրեք՝ ավելին հետաձգելու համար:",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial պլանը թույլ է տալիս բաց պարտքերով մինչև {n} հաճախորդ: Թարմացրեք՝ ավելին ավելացնելու համար:",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial պլանը ներառում է {p} ապրանք և {s} վաճառք:",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Նորից մուտք գործեք՝ ձեր ամպային պլանը պահպանելու համար: Մինչ այդ դուք ունեք Free Trial պլանի սահմանաչափեր: Ձեր տվյալները ապահով են:",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Միացեք ինտերնետին՝ ձեր ամպային պլանը պահպանելու համար: Մինչ այդ դուք ունեք Free Trial պլանի սահմանաչափեր: Ձեր տվյալները ապահով են:",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: մնացել է {s} վաճառք և {p} ապրանք",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Մուտք գործեք Google-ով կամ ձեր էլ.փոստով՝ ապրանքներ ավելացնելու և վաճառելու համար: Այն անվճար է; Free Trial պլանը ներառում է {p} ապրանք և {s} վաճառք:",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Յուրաքանչյուր պլանի, նաև Free Trial-ի համար անհրաժեշտ է հաշիվ մուտք գործել: Այդպես ձեր պլանը և դրա սահմանները մնում են ձեզ հետ:",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Ձեր տվյալները միայն այս հեռախոսում են։ Առանց պահուստային պատճենի դրանք կկորցնեք, եթե մաքրեք հավելվածի տվյալները, հեռացնեք հավելվածը կամ կորցնեք հեռախոսը։",
+    "See all features": "Տեսնել բոլոր գործառույթները",
+    "Not included": "Ներառված չէ"
   }
 }

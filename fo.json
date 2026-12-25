@@ -1675,6 +1675,20 @@
     "Western Sahara": "Vestursahara",
     "Yemen": "Jemen",
     "Zambia": "Sambia",
-    "Zimbabwe": "Simbabvi"
+    "Zimbabwe": "Simbabvi",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial ætlanin fevnir um {n} vørur tilsamans. Vørur tú strikar telja enn. Dagfør fyri at leggja meira til.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial ætlanin fevnir um {n} sølur tilsamans. Dagfør fyri at halda fram at selja.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial ætlanin loyvir upp til {n} vørumyndum. Dagfør fyri at leggja meira til.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial ætlanin loyvir {n} sølu settari til viks í senn. Dagfør til at seta fleiri til viks.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial ætlanin loyvir upp til {n} kundum við opnari skuld. Dagfør fyri at leggja meira til.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial ætlanin fevnir um {p} vørur og {s} sølur tilsamans.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Rita inn aftur fyri at varðveita tína skýætlan. Inntil tá hevur tú Free Trial-ætlanarmørkini. Tínar dátur eru tryggar.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Set samband við internetið fyri at halda tína skýætlan. Inntil tá hevur tú Free Trial-ætlanarmørkini. Tínar dátur eru tryggar.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} sølur og {p} vørur eftir",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Rita inn við Google ella tínum telduposti fyri at leggja vørur til og selja. Tað er ókeypis; Free Trial ætlanin fevnir um {p} vørur og {s} sølur.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Hvør ætlan hevur brúk fyri einari innritaðari konto, Free Trial eisini. Tað heldur tína ætlan og mørkini hjá tær.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Tínar dátur eru bara á hesi telefonini. Uttan trygdaravrit missir tú tær, um tú strikar dáturnar hjá appini, tekur appina burtur ella missir telefonina.",
+    "See all features": "Síggj allar hentleikar",
+    "Not included": "Ikki íroknað"
   }
 }

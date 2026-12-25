@@ -1675,6 +1675,20 @@
     "Western Sahara": "ምዕራባዊ ሳህራ",
     "Yemen": "የመን",
     "Zambia": "ዛምቢያ",
-    "Zimbabwe": "ዚምቧቤ"
+    "Zimbabwe": "ዚምቧቤ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial እቅድ በአጠቃላይ {n} ምርቶችን ያካትታል። እርስዎ የሰረዟቸው ምርቶች አሁንም ይቆጠራሉ። ተጨማሪ ለመጨመር አሻሽል።",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial እቅድ በአጠቃላይ {n} ሽያጮችን ያካትታል። መሸጡን ለመቀጠል ያሻሽሉ።",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial ዕቅዱ እስከ {n} የምርት ፎቶዎችን ይፈቅዳል። ተጨማሪ ለመጨመር አሻሽል።",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial ዕቅዱ በአንድ ጊዜ {n} ሽያጭ ለማቆየት ይፈቅዳል። ተጨማሪ ለማቆየት ያሻሽሉ።",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial እቅድ እስከ {n} የሚደርሱ ደንበኞች ክፍት ዕዳ ያለባቸውን ይፈቅዳል። ተጨማሪ ለመጨመር አሻሽል።",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial ዕቅዱ {p} ምርቶችን እና {s} ሽያጮችን ያጠቃልላል።",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "የደመና እቅድዎን ለማቆየት እንደገና ይግቡ። እስከዚያ ድረስ Free Trial እቅድ ገደቦች አሎት። የእርስዎ ውሂብ ደህንነቱ የተጠበቀ ነው።",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "የደመና እቅድዎን ለማቆየት ከበይነመረቡ ጋር ይገናኙ። እስከዚያ ድረስ Free Trial እቅድ ገደቦች አሎት። የእርስዎ ውሂብ ደህንነቱ የተጠበቀ ነው።",
+    "Free Trial: {s} sales and {p} products left": "Free Trial፡ {s} ሽያጮች እና {p} ምርቶች ቀርተዋል።",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ምርቶችን ለመጨመር እና ለመሸጥ በGoogle ወይም በኢሜል ይግቡ። ነፃ ነው; Free Trial ዕቅዱ {p} ምርቶችን እና {s} ሽያጮችን ያጠቃልላል።",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "እያንዳንዱ እቅድ በመለያ የገባ መለያ ያስፈልገዋል፣ እንዲሁም Free Trial። እቅድዎን እና ወሰኖቹን ከእርስዎ ጋር ይጠብቃል.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ውሂብዎ በዚህ ስልክ ላይ ብቻ ነው። ምትኬ ከሌለዎት የመተግበሪያውን ውሂብ ካጸዱ፣ መተግበሪያውን ካራገፉ ወይም ስልኩ ከጠፋብዎ ውሂብዎን ያጣሉ።",
+    "See all features": "ሁሉንም ባህሪያት ይመልከቱ",
+    "Not included": "አልተካተተም"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "බටහිර සහරාව",
     "Yemen": "යේමනය",
     "Zambia": "සැම්බියාව",
-    "Zimbabwe": "සිම්බාබ්වේ"
+    "Zimbabwe": "සිම්බාබ්වේ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial සැලැස්මේ මුළු භාණ්ඩ {n}ක් දක්වා එක් කළ හැක. ඔබ මකන භාණ්ඩද ගණනට එක් වේ. තවත් එක් කිරීමට උත්ශ්‍රේණි කරන්න.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial සැලැස්මේ මුළු විකුණුම් {n}ක් දක්වා කළ හැක. දිගටම විකිණීමට උත්ශ්‍රේණි කරන්න.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial සැලැස්මේ භාණ්ඩ ඡායාරූප {n} දක්වා එක් කළ හැක. තවත් එක් කිරීමට උත්ශ්‍රේණි කරන්න.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial සැලැස්මේ එකවර පසුවට තැබිය හැක්කේ විකුණුම් {n}ක් පමණි. තවත් තැබීමට උත්ශ්‍රේණි කරන්න.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial සැලැස්මේ ණය ඇති පාරිභෝගිකයන් {n} දක්වා සිටිය හැක. තවත් එක් කිරීමට උත්ශ්‍රේණි කරන්න.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial සැලසුමට මුළු භාණ්ඩ {p}ක් සහ විකුණුම් {s}ක් ඇතුළත් වේ.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ඔබේ ක්ලවුඩ් සැලැස්ම තබා ගැනීමට නැවත පිවිසෙන්න. ඒ වන තෙක් Free Trial සැලැස්මේ සීමා අදාළ වේ. ඔබේ දත්ත ආරක්ෂිතයි.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ඔබේ ක්ලවුඩ් සැලැස්ම තබා ගැනීමට අන්තර්ජාලයට සම්බන්ධ වන්න. ඒ වන තෙක් Free Trial සැලැස්මේ සීමා අදාළ වේ. ඔබේ දත්ත ආරක්ෂිතයි.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: විකුණුම් {s}ක් සහ භාණ්ඩ {p}ක් ඉතිරියි",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "භාණ්ඩ එක් කිරීමට සහ විකිණීමට Google හෝ ඔබේ ඊමේල් මගින් පිවිසෙන්න. එය නොමිලේ; Free Trial සැලැස්මට භාණ්ඩ {p}ක් සහ විකුණුම් {s}ක් ඇතුළත් වේ.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Free Trial සැලැස්ම ඇතුළුව සෑම සැලැස්මකටම පිවිසි ගිණුමක් අවශ්‍යයි. එය ඔබේ සැලැස්ම සහ එහි සීමා ඔබ සමඟ තබා ගනී.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ඔබේ දත්ත ඇත්තේ මෙම දුරකථනයේ පමණයි. උපස්ථයක් නොමැතිව යෙදුමේ දත්ත මැකුවහොත්, යෙදුම ඉවත් කළහොත් හෝ දුරකථනය නැති වුවහොත් ඔබේ දත්ත අහිමි වේ.",
+    "See all features": "සියලු විශේෂාංග බලන්න",
+    "Not included": "ඇතුළත් නැත"
   }
 }

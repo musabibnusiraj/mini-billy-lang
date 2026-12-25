@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sara Ocidental",
     "Yemen": "Iémen",
     "Zambia": "Zâmbia",
-    "Zimbabwe": "Zimbabué"
+    "Zimbabwe": "Zimbabué",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "O plano Free Trial inclui {n} produtos no total. Os produtos que eliminar também contam. Mude para um plano superior para adicionar mais.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "O plano Free Trial inclui {n} vendas no total. Mude para um plano superior para continuar a vender.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "O plano Free Trial permite até {n} fotografias de produtos. Mude para um plano superior para adicionar mais.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "O plano Free Trial permite {n} venda em espera de cada vez. Mude para um plano superior para ter mais.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "O plano Free Trial permite até {n} clientes com dívidas em aberto. Mude para um plano superior para adicionar mais.",
+    "The Free Trial includes {p} products and {s} sales in all.": "O plano Free Trial inclui {p} produtos e {s} vendas no total.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Inicie sessão de novo para manter o seu plano com nuvem. Até lá, aplicam-se os limites do plano Free Trial. Os seus dados estão seguros.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Ligue-se à internet para manter o seu plano com nuvem. Até lá, aplicam-se os limites do plano Free Trial. Os seus dados estão seguros.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: restam {s} vendas e {p} produtos",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Inicie sessão com o Google ou com o seu e-mail para adicionar produtos e vender. É grátis; o plano Free Trial inclui {p} produtos e {s} vendas.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Todos os planos precisam de uma conta com sessão iniciada, incluindo o Free Trial. Assim, o seu plano e os limites acompanham-no.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Os seus dados estão apenas neste telemóvel. Sem uma cópia de segurança, perde-os se limpar os dados da aplicação, a desinstalar ou perder o telemóvel.",
+    "See all features": "Ver todas as funcionalidades",
+    "Not included": "Não incluído"
   }
 }

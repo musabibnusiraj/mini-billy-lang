@@ -1675,6 +1675,20 @@
     "Western Sahara": "पश्चिमी सहारा",
     "Yemen": "यमन",
     "Zambia": "जाम्बिया",
-    "Zimbabwe": "जिम्बाब्बे"
+    "Zimbabwe": "जिम्बाब्बे",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial प्लान मे कुल मिला कए {n} उत्पाद शामिल अछि। अहाँ जे उत्पाद मेटाबैत छी से एखनो गिनती मे अछि। आओर जोड़बाक लेल अपग्रेड करू.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial प्लान मे कुल मिला कए {n} बिक्री शामिल अछि। बेचैत रहबाक लेल अपग्रेड करू।",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial प्लान मे {n} उत्पाद फोटो तक क अनुमति अछि। आओर जोड़बाक लेल अपग्रेड करू.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial प्लान मे एक बेर मे {n} बिक्री होल्ड कएल जा सकैत अछि। बेसी होल्ड करबाक लेल अपग्रेड करू।",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial प्लान मे {n} ग्राहक तक कें खुला कर्ज कें अनुमति देल गेल छै. आओर जोड़बाक लेल अपग्रेड करू.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial प्लान मे कुल मिला कए {p} उत्पाद आ {s} बिक्री शामिल अछि।",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "अपन क्लाउड प्लान रखबाक लेल फेर स साइन इन करू। ता धरि अहाँक पास Free Trial प्लान के सीमा अछि। अहाँक डाटा सुरक्षित अछि।",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "अपन क्लाउड प्लान रखबाक लेल इंटरनेट सं कनेक्ट भ जाउ. ता धरि अहाँक पास Free Trial प्लान के सीमा अछि। अहाँक डाटा सुरक्षित अछि।",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} बिक्री आ {p} उत्पाद बचल अछि",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "उत्पाद जोड़य आ बेचय लेल गूगल या अपन ईमेल सं साइन इन करू. ई मुक्त अछि; Free Trial प्लान मे {p} उत्पाद आ {s} बिक्री शामिल अछि।",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "हर प्लान मे साइन इन खाता चाही, Free Trial सेहो। ई अहाँक योजना आ अपन सीमा अहाँक संग रखैत अछि ।",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "अहाँक डेटा केवल एहि फोन पर अछि। बैकअप बिना, ऐपक डेटा मेटेला पर, ऐप हटेला पर वा फोन हेरा गेला पर अहाँ ओकरा गमा देब।",
+    "See all features": "सभटा सुविधा देखू",
+    "Not included": "शामिल नहि"
   }
 }

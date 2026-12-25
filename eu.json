@@ -1675,6 +1675,20 @@
     "Western Sahara": "Mendebaldeko Sahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial planak {n} produktu biltzen ditu guztira. Ezabatzen dituzun produktuek oraindik ere balio dute. Berritu gehiago gehitzeko.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial planak {n} salmenta biltzen ditu guztira. Berritu saltzen jarraitzeko.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial planak produktuen argazki {n} arte ahalbidetzen ditu. Berritu gehiago gehitzeko.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial planak {n} salmenta zain izatea ahalbidetzen du aldi berean. Berritu gehiago izateko.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial planak zorrak irekita dituzten {n} bezerori ahalbidetzen die. Berritu gehiago gehitzeko.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial planak {p} produktu eta {s} salmenta biltzen ditu guztira.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Hasi saioa berriro hodeiko plana mantentzeko. Ordura arte Free Trial planaren mugak dituzu. Zure datuak seguru daude.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Konektatu Internetera zure hodeiko plana mantentzeko. Ordura arte Free Trial planaren mugak dituzu. Zure datuak seguru daude.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} salmenta eta {p} produktu geratzen dira",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Hasi saioa Google-rekin edo zure posta elektronikoarekin produktuak gehitzeko eta saltzeko. Doakoa da; Free Trial planak {p} produktu eta {s} salmenta biltzen ditu.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Plan bakoitzak saioa hasitako kontu bat behar du, Free Trial ere bai. Horrela, plana eta bere mugak zurekin geratzen dira.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Zure datuak telefono honetan bakarrik daude. Babeskopiarik gabe, galdu egingo dituzu aplikazioaren datuak garbitzen badituzu, aplikazioa desinstalatzen baduzu edo telefonoa galtzen baduzu.",
+    "See all features": "Ikusi eginbide guztiak",
+    "Not included": "Ez dago barne"
   }
 }

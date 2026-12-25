@@ -1675,6 +1675,20 @@
     "Western Sahara": "סהרה המערבית",
     "Yemen": "תימן",
     "Zambia": "זמביה",
-    "Zimbabwe": "זימבבואה"
+    "Zimbabwe": "זימבבואה",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "תוכנית Free Trial כוללת {n} מוצרים בסך הכל. מוצרים שאתה מוחק עדיין נחשבים. שדרג כדי להוסיף עוד.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "תוכנית Free Trial כוללת {n} מכירות בסך הכל. שדרג כדי להמשיך למכור.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "תוכנית Free Trial מאפשרת עד {n} תמונות מוצר. שדרג כדי להוסיף עוד.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "תוכנית Free Trial מאפשרת {n} מכירה מושהית בכל פעם. שדרג כדי להשהות יותר.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "תוכנית Free Trial מאפשרת עד {n} לקוחות עם חובות פתוחים. שדרג כדי להוסיף עוד.",
+    "The Free Trial includes {p} products and {s} sales in all.": "תוכנית Free Trial כוללת {p} מוצרים ו-{s} מכירות בסך הכל.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "היכנס שוב כדי לשמור על תוכנית הענן שלך. עד אז יש לך את מגבלות תוכנית Free Trial. הנתונים שלך בטוחים.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "התחבר לאינטרנט כדי לשמור על תוכנית הענן שלך. עד אז יש לך את מגבלות תוכנית Free Trial. הנתונים שלך בטוחים.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: נותרו {s} מכירות ו-{p} מוצרים",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "היכנס באמצעות Google או באמצעות הדוא\"ל שלך כדי להוסיף מוצרים ולמכור. זה בחינם; תוכנית Free Trial כוללת {p} מוצרים ו-{s} מכירות.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "כל תוכנית דורשת חשבון מחובר, גם Free Trial. כך התוכנית והמגבלות שלה נשארות איתך.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "הנתונים שלך נמצאים רק בטלפון הזה. ללא גיבוי, הם יאבדו אם נתוני האפליקציה יימחקו, האפליקציה תוסר או הטלפון יאבד.",
+    "See all features": "הצגת כל התכונות",
+    "Not included": "לא כלול"
   }
 }

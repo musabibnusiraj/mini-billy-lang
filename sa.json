@@ -1675,6 +1675,20 @@
     "Western Sahara": "पश्चिम सहारा",
     "Yemen": "यमन",
     "Zambia": "जाम्बिया",
-    "Zimbabwe": "जिम्बाब्वे"
+    "Zimbabwe": "जिम्बाब्वे",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial योजनायां सर्वेषु {n} उत्पादाः सन्ति । भवता विलोपिताः उत्पादाः अद्यापि गण्यन्ते । अधिकं योजयितुं उन्नयनं कुर्वन्तु।",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial योजनायां सर्वेषु {n} विक्रयः अन्तर्भवति । विक्रयणं कुर्वन् उन्नयनं कुर्वन्तु।",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial योजना {n} उत्पादस्य छायाचित्रं यावत् अनुमतिं ददाति। अधिकं योजयितुं उन्नयनं कुर्वन्तु।",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial योजना एकस्मिन् समये {n} स्थगितविक्रयम् अनुमन्यते। अधिकं स्थगयितुं उन्नयनं कुर्वन्तु।",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial योजनायां {n} ग्राहकाः यावत् मुक्तऋणाः सन्ति । अधिकं योजयितुं उन्नयनं कुर्वन्तु।",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial योजनायां {p} उत्पादाः, सर्वेषु {s} विक्रयः च अन्तर्भवति ।",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "स्वस्य मेघयोजनां स्थापयितुं पुनः प्रवेशं कुर्वन्तु। तावत्पर्यन्तं भवतः Free Trial योजना सीमाः सन्ति। भवतः दत्तांशः सुरक्षितः अस्ति।",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "स्वस्य मेघयोजनां स्थापयितुं अन्तर्जालसङ्गणकेन सह सम्बद्धं कुर्वन्तु। तावत्पर्यन्तं भवतः Free Trial योजना सीमाः सन्ति। भवतः दत्तांशः सुरक्षितः अस्ति।",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} विक्रयः {p} उत्पादाः च अवशिष्टाः",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "उत्पादं योजयितुं विक्रेतुं च Google अथवा स्वस्य ईमेल इत्यनेन सह प्रवेशं कुर्वन्तु। स्वतन्त्रम् अस्ति; Free Trial योजना इत्यस्मिन् {p} उत्पादाः {s} विक्रयः च अन्तर्भवति ।",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "प्रत्येकं योजनायाः कृते हस्ताक्षरित-खातेः आवश्यकता भवति, Free Trial अपि। भवतः योजनां तस्याः सीमां च भवतः समीपे एव स्थापयति।",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "भवतः दत्तांशः केवलम् अस्मिन् दूरभाषे अस्ति। प्रतिलिपिं विना, अनुप्रयोगस्य दत्तांशे मार्जिते, अनुप्रयोगे निष्कासिते अथवा दूरभाषे नष्टे सः नश्यति।",
+    "See all features": "सर्वाणि वैशिष्ट्यानि पश्यतु",
+    "Not included": "न समाविष्टम्"
   }
 }

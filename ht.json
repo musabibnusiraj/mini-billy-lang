@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara occidental",
     "Yemen": "Yémen",
     "Zambia": "Zambie",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Plan Free Trial la gen ladan {n} pwodwi nan tout. Pwodwi ou efase toujou konte. Upgrade pou ajoute plis.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Plan Free Trial la gen ladan {n} lavant nan tout. Upgrade pou kontinye vann.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Plan Free Trial la pèmèt jiska {n} foto pwodwi. Upgrade pou ajoute plis.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Plan Free Trial la pèmèt ou mete {n} vant sou kote alafwa. Pran yon pi gwo plan pou mete plis.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Plan Free Trial la pèmèt jiska {n} kliyan ki gen dèt ouvè. Upgrade pou ajoute plis.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Plan Free Trial la gen ladan {p} pwodwi ak {s} lavant antou.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Konekte ankò pou kenbe plan nwaj ou a. Jiska lè sa a ou gen limit plan Free Trial yo. Done w yo an sekirite.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Konekte sou entènèt la pou kenbe plan nwaj ou a. Jiska lè sa a ou gen limit plan Free Trial yo. Done w yo an sekirite.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} vant ak {p} pwodwi ki rete",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Konekte ak Google oswa imel ou pou ajoute pwodwi ak vann. Li gratis; plan Free Trial la gen ladan {p} pwodwi ak {s} lavant yo.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Chak plan bezwen yon kont ki konekte, Free Trial tou. Li kenbe plan ou ak limit li yo avèk ou.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Done ou yo sèlman sou telefòn sa a. San yon kopi sovgad, w ap pèdi yo si ou efase done aplikasyon an, dezenstale li oswa pèdi telefòn nan.",
+    "See all features": "Gade tout fonksyon yo",
+    "Not included": "Pa enkli"
   }
 }

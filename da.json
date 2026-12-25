@@ -1675,6 +1675,20 @@
     "Western Sahara": "Vestsahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial-planen inkluderer {n} produkter i alt. Produkter, du sletter, tæller stadig. Opgrader for at tilføje flere.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial-planen inkluderer {n} salg i alt. Opgrader for at fortsætte med at sælge.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial-planen tillader op til {n} produktbilleder. Opgrader for at tilføje flere.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial-planen tillader {n} parkeret salg ad gangen. Opgrader for at parkere flere.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial-planen tillader op til {n} kunder med åben gæld. Opgrader for at tilføje flere.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial-planen omfatter {p} produkter og {s} salg i alt.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Log ind igen for at beholde din cloud-plan. Indtil da har du grænserne for Free Trial-planen. Dine data er sikre.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Opret forbindelse til internettet for at beholde din cloud-plan. Indtil da har du grænserne for Free Trial-planen. Dine data er sikre.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} salg og {p} produkter tilbage",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Log ind med Google eller din e-mail for at tilføje produkter og sælge. Det er gratis; Free Trial-planen inkluderer {p} produkter og {s} salg.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Hver plan kræver en konto, du er logget ind på, også Free Trial. Så følger planen og dens grænser med dig.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Dine data er kun på denne telefon. Uden en sikkerhedskopi mister du dem, hvis du rydder appens data, afinstallerer appen eller mister telefonen.",
+    "See all features": "Se alle funktioner",
+    "Not included": "Ikke inkluderet"
   }
 }

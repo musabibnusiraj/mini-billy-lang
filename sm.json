@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara i Sisifo",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Ole Fuafuaga Free Trial e aofia ai {n} oloa uma. O oloa e te tapeina e taulia pea. Fa'aleleia e fa'aopoopo atili.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Ole Fuafuaga Free Trial e aofia ai le {n} fa'atau uma. Fa'aleleia e fa'atau atu pea.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Ole Fuafuaga Free Trial e mafai ona o'o atu ile {n} ata o oloa. Fa'aleleia e fa'aopoopo atili.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Ole Fuafuaga Free Trial e fa'atagaina {n} fa'atauga taofia ile taimi. Fa'aleleia e taofi atili ai.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "O le Fuafuaga Free Trial e mafai ai ona oʻo atu i le {n} tagata faʻatau ma aitalafu tatala. Fa'aleleia e fa'aopoopo atili.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Ole Fuafuaga Free Trial e aofia ai {p} oloa ma {s} faʻatau uma.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Toe saini i totonu e teu ai lau fuafuaga ao. Se'ia o'o i lena taimi, e iai lau fa'atapula'aina o le fuafuaga Free Trial. E saogalemu au fa'amatalaga.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Feso'ota'i ile initaneti e fa'atumauina lau fuafuaga ao. Se'ia o'o i lena taimi, e iai lau fa'atapula'aina o le fuafuaga Free Trial. E saogalemu au fa'amatalaga.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} fa'atau ma {p} oloa totoe",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Saini ile Google po'o lau imeli e fa'aopoopo ai oloa ma fa'atau atu. E leai se totogi; le Fuafuaga Free Trial e aofia ai {p} oloa ma {s} faʻatau.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "O fuafuaga uma e mana'omia se teuga tupe saini, e aofia ai ma le Free Trial. Na te tausia lau fuafuaga ma ona tapulaa ia te oe.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "O au fa'amatalaga o lo'o na'o i lenei telefoni. A leai se kopi fa'asao, e te leiloa pe a e tape fa'amatalaga o le app, aveese le app po'o leiloa le telefoni.",
+    "See all features": "Va'ai i vaega uma",
+    "Not included": "E le o aofia ai"
   }
 }

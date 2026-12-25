@@ -1675,6 +1675,20 @@
     "Western Sahara": "పడమటి సహారా",
     "Yemen": "యెమెన్",
     "Zambia": "జాంబియా",
-    "Zimbabwe": "జింబాబ్వే"
+    "Zimbabwe": "జింబాబ్వే",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial ప్లాన్‌లో మొత్తం {n} ఉత్పత్తులు ఉన్నాయి. మీరు తొలగించే ఉత్పత్తులు ఇప్పటికీ లెక్కించబడతాయి. మరిన్ని జోడించడానికి అప్‌గ్రేడ్ చేయండి.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial ప్లాన్‌లో మొత్తం {n} విక్రయాలు ఉన్నాయి. విక్రయాన్ని కొనసాగించడానికి అప్‌గ్రేడ్ చేయండి.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial ప్లాన్ గరిష్టంగా {n} ఉత్పత్తి ఫోటోలను అనుమతిస్తుంది. మరిన్ని జోడించడానికి అప్‌గ్రేడ్ చేయండి.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial ప్లాన్‌లో ఒకేసారి {n} అమ్మకాన్ని హోల్డ్‌లో ఉంచవచ్చు. మరిన్ని ఉంచడానికి అప్‌గ్రేడ్ చేయండి.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial ప్లాన్ ఓపెన్ డెట్‌లతో {n} మంది కస్టమర్‌లను అనుమతిస్తుంది. మరిన్ని జోడించడానికి అప్‌గ్రేడ్ చేయండి.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial ప్లాన్‌లో మొత్తం {p} ఉత్పత్తులు మరియు {s} విక్రయాలు ఉన్నాయి.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "మీ క్లౌడ్ ప్లాన్‌ని ఉంచుకోవడానికి మళ్లీ సైన్ ఇన్ చేయండి. అప్పటి వరకు మీకు Free Trial ప్లాన్ పరిమితులు ఉంటాయి. మీ డేటా సురక్షితంగా ఉంది.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "మీ క్లౌడ్ ప్లాన్‌ని ఉంచుకోవడానికి ఇంటర్నెట్‌కి కనెక్ట్ చేయండి. అప్పటి వరకు మీకు Free Trial ప్లాన్ పరిమితులు ఉంటాయి. మీ డేటా సురక్షితంగా ఉంది.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} అమ్మకాలు మరియు {p} ఉత్పత్తులు మిగిలి ఉన్నాయి",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ఉత్పత్తులను జోడించడానికి మరియు విక్రయించడానికి Google లేదా మీ ఇమెయిల్‌తో సైన్ ఇన్ చేయండి. ఇది ఉచితం; Free Trial ప్లాన్‌లో {p} ఉత్పత్తులు మరియు {s} విక్రయాలు ఉన్నాయి.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ప్రతి ప్లాన్‌కు సైన్ ఇన్ చేసిన ఖాతా అవసరం, Free Trial ప్లాన్‌కు కూడా. ఇలా మీ ప్లాన్ మరియు దాని పరిమితులు మీతోనే ఉంటాయి.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "మీ డేటా ఈ ఫోన్‌లో మాత్రమే ఉంది. బ్యాకప్ లేకపోతే, యాప్ డేటాను తొలగించినా, యాప్‌ను అన్‌ఇన్‌స్టాల్ చేసినా లేదా ఫోన్ పోయినా మీరు దాన్ని కోల్పోతారు.",
+    "See all features": "అన్ని ఫీచర్లను చూడండి",
+    "Not included": "చేర్చబడలేదు"
   }
 }

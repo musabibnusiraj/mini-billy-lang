@@ -1675,6 +1675,20 @@
     "Western Sahara": "Tây Sahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Gói Free Trial bao gồm tổng cộng {n} sản phẩm. Sản phẩm bạn xóa vẫn được tính. Nâng cấp để thêm nhiều hơn nữa.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Gói Free Trial bao gồm tổng cộng {n} đơn bán. Nâng cấp để tiếp tục bán hàng.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Gói Free Trial cho phép tối đa {n} ảnh sản phẩm. Nâng cấp để thêm nhiều hơn nữa.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Gói Free Trial cho phép tạm giữ {n} đơn cùng lúc. Nâng cấp để giữ nhiều hơn.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Gói Free Trial cho phép tối đa {n} khách hàng có khoản nợ chưa thanh toán. Nâng cấp để thêm nhiều hơn nữa.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Gói Free Trial bao gồm tổng cộng {p} sản phẩm và {s} đơn bán.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Đăng nhập lại để giữ gói đám mây của bạn. Cho đến lúc đó bạn có giới hạn gói Free Trial. Dữ liệu của bạn được an toàn.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Kết nối Internet để duy trì gói đám mây của bạn. Cho đến lúc đó bạn có giới hạn gói Free Trial. Dữ liệu của bạn được an toàn.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: còn lại {s} đơn bán và {p} sản phẩm",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Đăng nhập bằng Google hoặc email của bạn để thêm sản phẩm và bán hàng. Đăng nhập miễn phí; Gói Free Trial bao gồm {p} sản phẩm và {s} đơn bán.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Mọi gói đều cần tài khoản đã đăng nhập, kể cả Gói Free Trial. Nhờ vậy gói và giới hạn của gói luôn đi cùng bạn.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Dữ liệu của bạn chỉ có trên điện thoại này. Nếu không có bản sao lưu, bạn sẽ mất dữ liệu khi xóa dữ liệu ứng dụng, gỡ ứng dụng hoặc làm mất điện thoại.",
+    "See all features": "Xem tất cả tính năng",
+    "Not included": "Không bao gồm"
   }
 }

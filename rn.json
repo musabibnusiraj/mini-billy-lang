@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara y'uburengero",
     "Yemen": "Yemeni",
     "Zambia": "Zambiya",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Ico gikorwa ca Free Trial kirimwo ibintu {n} vyose hamwe. Ibintu usubiza biracari biharura. Uvugurure kugira ngo wongereko ibindi.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Ico gikorwa ca Free Trial kirimwo ugurisha {n} muri vyose. Upgrade kugira ngo ukomeze ugurisha.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Ico gikorwa ca Free Trial kiremeza amafoto y’ibicuruzwa ashika ku {n}. Uvugurure kugira ngo wongereko ibindi.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Umugambi wa Free Trial uremera ko {n} igurisha rishirwa ku ruhande icarimwe. Uvugurure kugira ngo ushire ku ruhande menshi.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Iryo tegeko rya Free Trial ryemerera abakiriya bashika {n} bafise imyenda yuguruye. Uvugurure kugira ngo wongereko ibindi.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Ico gikorwa ca Free Trial kirimwo ibintu {p} n’ugurisha {s} vyose hamwe.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Subira winjire kugira ngo ugume umugambi wawe wo mu gicu. Gushika aho ufise imipaka y’umugambi wa Free Trial. Amakuru yawe aratekanye.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Huza kuri internet kugira ngo ugume ufise umugambi wawe wo mu gicu. Gushika aho ufise imipaka y’umugambi wa Free Trial. Amakuru yawe aratekanye.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ugurisha n'ibicuruzwa {p} vyasigaye",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Injira ukoresheje Google canke email yawe kugira wongereko ibicuruzwa no kugurisha. Ni ubuntu; umugambi wa Free Trial urimwo ibintu {p} n’ugurisha {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Itegeko ryose rikeneye konti yinjiyemwo, Free Trial na bwo. Iraguha umugambi wawe n’imipaka yawo.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Amakuru yawe ari kuri iyi telefone gusa. Ata kopi yabitswe, urayatakaza ufuse amakuru ya porogaramu, ukuyeko porogaramu canke utakaje telefone.",
+    "See all features": "Raba ibiranga vyose",
+    "Not included": "Ntibirimwo"
   }
 }

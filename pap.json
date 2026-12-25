@@ -1675,6 +1675,20 @@
     "Western Sahara": "Western Sahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "E plan Free Trial ta inkluí {n} produkto na tur. Produktonan ku bo eliminá ta konta ainda. Upgrade pa agregá mas.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "E plan Free Trial ta inkluí {n} benta na tur. Upgrade pa sigui bende.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "E plan Free Trial ta permití te ku {n} potrèt di produkto. Upgrade pa agregá mas.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "E plan Free Trial ta permití {n} benta poné un banda pa biaha. Aktualisá pa pone mas un banda.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "E plan Free Trial ta permití te ku {n} kliente ku debenan habrí. Upgrade pa agregá mas.",
+    "The Free Trial includes {p} products and {s} sales in all.": "E plan Free Trial ta inkluí {p} produkto i {s} benta na tur.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Log in atrobe pa warda bo plan di nubia. Te e ora ei bo tin e límitenan di e plan Free Trial. Bo datonan ta sigur.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Konektá na internèt pa tene bo plan di nubia. Te e ora ei bo tin e límitenan di e plan Free Trial. Bo datonan ta sigur.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} benta i {p} produkto sobra",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Log in ku Google òf bo email pa agregá produktonan i bende. E ta grátis; e plan Free Trial ta inkluí {p} produkto i {s} benta.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Tur plan mester di un kuenta registrá, Free Trial tambe. E ta tene bo plan i su límitenan serka bo.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Bo datonan ta solamente riba e telefòn aki. Sin un backup, bo ta pèrdè nan si bo kita e datonan di e app, desinstalá e app òf pèrdè e telefòn.",
+    "See all features": "Mira tur funshon",
+    "Not included": "No inkluí"
   }
 }

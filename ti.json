@@ -1675,6 +1675,20 @@
     "Western Sahara": "ምዕራባዊ ሰሃራ",
     "Yemen": "የመን",
     "Zambia": "ዛምብያ",
-    "Zimbabwe": "ዚምባብዌ"
+    "Zimbabwe": "ዚምባብዌ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "እቲ Free Trial ትልሚ ብድምር {n} ፍርያት ዘጠቓልል እዩ። ትድምስሶም ፍርያት ክሳብ ሕጂ ይቑጸሩ። ተወሳኺ ንምውሳኽ ምዕባይ።",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "እቲ Free Trial ትልሚ ብድምር {n} መሸጣ ዘጠቓልል እዩ። ምሻጥ ንኽትቅጽል ምዕባይ።",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "እቲ Free Trial ትልሚ ክሳብ {n} ስእልታት ፍርያት የፍቅድ። ተወሳኺ ንምውሳኽ ምዕባይ።",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "እቲ Free Trial ትልሚ ኣብ ሓደ እዋን {n} መሸጣ ንግዚኡ ንምቕማጥ የፍቅድ። ዝያዳ ንምቕማጥ ኣመሓይሽ።",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "እቲ Free Trial ትልሚ ክሳብ {n} ዓማዊል ክፉት ዕዳ ዘለዎም የፍቅድ። ተወሳኺ ንምውሳኽ ምዕባይ።",
+    "The Free Trial includes {p} products and {s} sales in all.": "እቲ Free Trial ትልሚ {p} ፍርያትን ብድምር {s} መሸጣን ዘጠቓልል እዩ።",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ውጥን ደበናኻ ንምሕላው እንደገና እቶ። ክሳብ ሽዑ እቲ ናይ Free Trial ውጥን ገደብ ኣለካ። ዳታኻ ውሑስ እዩ።",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ፕላን ደበናኻ ንምሕላው ምስ ኢንተርነት ተራኸብ። ክሳብ ሽዑ እቲ ናይ Free Trial ውጥን ገደብ ኣለካ። ዳታኻ ውሑስ እዩ።",
+    "Free Trial: {s} sales and {p} products left": "Free Trial፡ {s} መሸጣን {p} ፍርያትን ተሪፉ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ፍርያት ንምውሳኽን ንምሻጥን ብጉግል ወይ ብኢመይልካ እቶ። ነጻ እዩ፤ እቲ Free Trial ትልሚ {p} ፍርያትን {s} መሸጣን ዘጠቓልል እዩ።",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ኩሉ ውጥን ዝተፈረመ ኣካውንት የድልዮ፣ Free Trial እውን። መደብካን ደረቱን ምሳኻ ይሕዞ።",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ዳታኹም ኣብዚ ስልኪ ጥራይ እዩ ዘሎ። ባክኣፕ እንተዘይብልኩም፣ ዳታ እቲ ኣፕ እንተጽሪግኩም፣ ነቲ ኣፕ እንተኣጥፊእኩም ወይ ስልኪ እንተጠፊኡኩም ዳታኹም ክጠፍእ እዩ።",
+    "See all features": "ኩሎም ባህርያት ርኣዩ",
+    "Not included": "ኣይተኻተተን"
   }
 }

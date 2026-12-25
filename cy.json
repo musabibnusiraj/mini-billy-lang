@@ -1675,6 +1675,20 @@
     "Western Sahara": "Gorllewin Sahara",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Mae'r cynllun Free Trial yn cynnwys {n} o gynhyrchion i gyd. Mae cynhyrchion rydych chi'n eu dileu yn dal i gyfrif. Uwchraddio i ychwanegu mwy.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Mae'r cynllun Free Trial yn cynnwys gwerthiannau {n} i gyd. Uwchraddio i barhau i werthu.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Mae'r cynllun Free Trial yn caniatáu hyd at {n} o luniau cynnyrch. Uwchraddio i ychwanegu mwy.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Mae'r cynllun Free Trial yn caniatáu oedi {n} gwerthiant ar y tro. Uwchraddiwch i oedi mwy.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Mae'r cynllun Free Trial yn caniatáu hyd at {n} o gwsmeriaid â dyledion agored. Uwchraddio i ychwanegu mwy.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Mae'r cynllun Free Trial yn cynnwys {p} o gynhyrchion a {s} o werthiannau i gyd.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Mewngofnodwch eto i gadw'ch cynllun cwmwl. Tan hynny mae gennych y terfynau cynllun Free Trial. Mae eich data yn ddiogel.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Cysylltwch â'r rhyngrwyd i gadw'ch cynllun cwmwl. Tan hynny mae gennych y terfynau cynllun Free Trial. Mae eich data yn ddiogel.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} o werthiannau a {p} o gynhyrchion ar ôl",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Mewngofnodwch gyda Google neu'ch e-bost i ychwanegu cynhyrchion a gwerthu. Mae'n rhad ac am ddim; mae'r cynllun Free Trial yn cynnwys {p} o gynhyrchion a {s} o werthiannau.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Mae angen cyfrif wedi'i lofnodi i mewn ar bob cynllun, Free Trial hefyd. Mae'n cadw'ch cynllun a'i derfynau gyda chi.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Dim ond ar y ffôn hwn y mae eich data. Heb gopi wrth gefn, byddwch yn ei golli os byddwch yn clirio data'r ap, yn dadosod yr ap neu'n colli'r ffôn.",
+    "See all features": "Gweld yr holl nodweddion",
+    "Not included": "Heb ei gynnwys"
   }
 }

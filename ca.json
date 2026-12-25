@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sàhara Occidental",
     "Yemen": "Iemen",
     "Zambia": "Zàmbia",
-    "Zimbabwe": "Zimbàbue"
+    "Zimbabwe": "Zimbàbue",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "El pla Free Trial inclou {n} productes en total. Els productes que suprimiu encara compten. Millora el pla per afegir-ne més.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "El pla Free Trial inclou {n} vendes en total. Millora el pla per seguir venent.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "El pla Free Trial permet fins a {n} fotos de productes. Millora el pla per afegir-ne més.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "El pla Free Trial permet {n} venda en espera alhora. Milloreu el pla per tenir-ne més.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "El pla Free Trial permet fins a {n} clients amb deutes oberts. Millora el pla per afegir-ne més.",
+    "The Free Trial includes {p} products and {s} sales in all.": "El pla Free Trial inclou {p} productes i {s} vendes en total.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Torna a iniciar la sessió per mantenir el teu pla de núvol. Fins aleshores teniu els límits del pla Free Trial. Les teves dades estan segures.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Connecteu-vos a Internet per mantenir el vostre pla de núvol. Fins aleshores teniu els límits del pla Free Trial. Les teves dades estan segures.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: queden {s} vendes i {p} productes",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Inicieu la sessió amb Google o amb el vostre correu electrònic per afegir productes i vendre'ls. És gratuït; el pla Free Trial inclou {p} productes i {s} vendes.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Tots els plans necessiten un compte amb la sessió iniciada, també el Free Trial. Així el pla i els seus límits t'acompanyen.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Les teves dades només són en aquest telèfon. Sense una còpia de seguretat, les perdràs si esborres les dades de l'aplicació, la desinstal·les o perds el telèfon.",
+    "See all features": "Mostra totes les funcions",
+    "Not included": "No inclòs"
   }
 }

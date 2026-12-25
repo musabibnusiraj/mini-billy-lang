@@ -1675,6 +1675,20 @@
     "Western Sahara": "西サハラ",
     "Yemen": "イエメン",
     "Zambia": "ザンビア",
-    "Zimbabwe": "ジンバブエ"
+    "Zimbabwe": "ジンバブエ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial プランには合計 {n} 点の商品が含まれます。削除した商品も数に含まれます。さらに追加するにはアップグレードしてください。",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial プランには合計 {n} 件の会計が含まれます。販売を続けるにはアップグレードしてください。",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial プランでは商品写真を {n} 枚まで登録できます。さらに追加するにはアップグレードしてください。",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial プランで保留できる会計は一度に {n} 件です。さらに保留するにはアップグレードしてください。",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial プランでは未収金のある顧客を {n} 人まで登録できます。さらに追加するにはアップグレードしてください。",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial プランには、合計 {p} 点の商品と {s} 件の会計が含まれます。",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "クラウド プランを維持するには、もう一度サインインします。それまでは Free Trial プランの制限があります。あなたのデータは安全です。",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "クラウド プランを維持するには、インターネットに接続します。それまでは Free Trial プランの制限があります。あなたのデータは安全です。",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: 残り {s} 件の会計と {p} 点の商品",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "商品を追加して販売するには、Google またはメールアドレスでサインインします。無料です。Free Trial プランには {p} 点の商品と {s} 件の会計が含まれます。",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Free Trial プランを含め、すべてのプランでサインインが必要です。プランとその上限がアカウントに保持されます。",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "データはこのスマートフォンにのみ保存されています。バックアップがない場合、アプリのデータを消去したり、アプリをアンインストールしたり、端末を紛失したりするとデータは失われます。",
+    "See all features": "すべての機能を見る",
+    "Not included": "含まれません"
   }
 }

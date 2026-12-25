@@ -1675,6 +1675,20 @@
     "Western Sahara": "西撒哈拉",
     "Yemen": "也門",
     "Zambia": "尚比亞",
-    "Zimbabwe": "辛巴威"
+    "Zimbabwe": "辛巴威",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial 計劃總共包括 {n} 個產品。你刪除嘅產品仍然有計。升級嚟加多啲。",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial 計劃總共包括{n}個銷售額。升級就可以繼續賣。",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial 計劃最多可以影到{n}張產品相片。升級嚟加多啲。",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial 計劃一次可以暫存{n}張單。升級就可以暫存更多。",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial 計劃最多可以畀{n}個有未清欠款嘅客戶。升級嚟加多啲。",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial 計劃總共包括 {p} 個產品同 {s} 個銷售。",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "再次登入就可以保留你嘅雲端計劃。喺嗰時之前，你有 Free Trial 計劃嘅限制。你嘅數據係安全嘅。",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "連接互聯網嚟保留你嘅雲端計劃。喺嗰時之前，你有 Free Trial 計劃嘅限制。你嘅數據係安全嘅。",
+    "Free Trial: {s} sales and {p} products left": "Free Trial：仲有 {s} 單銷售，產品剩餘 {p} 件",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "用 Google 或者你嘅電郵登入嚟加入產品同埋銷售。佢係免費嘅；Free Trial 計劃包括{p}個產品同{s}個銷售。",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "每個計劃都要登入帳戶，Free Trial 計劃都係。咁樣你嘅計劃同限額就會跟住你。",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "你嘅資料只係喺呢部手機入面。如果冇備份，清除應用程式資料、解除安裝或者唔見咗手機，資料就會冇晒。",
+    "See all features": "睇晒所有功能",
+    "Not included": "唔包括"
   }
 }

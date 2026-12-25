@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara Sepngi",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Ka plan ba Free Trial ka kynthup ia {n} tylli ki mar baroh. Ki mar kiba ngi delete ki dang khein. Upgrade ban pyndap shuh shuh.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Ka plan ba Free Trial ka kynthup ia {n} tylli ki jingdie baroh. Pynbha ban nang die.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Ka plan ba Free Trial ka ailad haduh {n} tylli ki dur jong ki mar. Upgrade ban pyndap shuh shuh.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Ka plan ba Free Trial ka ailad ban buh {n} tylli ka jingdie ha ka shisien. Pynbha ban buh kham bun.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Ka plan ba Free Trial ka ailad haduh {n} ngut ki nongthied kiba don ki ram ba plie. Upgrade ban pyndap shuh shuh.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Ka plan ba Free Trial ka kynthup ia {p} tylli ki mar bad {s} tylli ki jingdie baroh.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Sain biang ban buh ia ka plan cloud jong phi. Haduh kata ka por phi don ia ki jingpynbeit jong ka plan Free Trial. Ka data jong ngi ka long kaba shngain.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Connect ia ka internet ban buh ia ka plan cloud jong phi. Haduh kata ka por phi don ia ki jingpynbeit jong ka plan Free Trial. Ka data jong ngi ka long kaba shngain.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} tylli ki jingdie bad {p} tylli ki mar ba sah",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Sign in da ka Google lane ka email jong phi ban pyndap ia ki mar bad die. Ka long kaba laitluid; ka plan ba Free Trial ka kynthup ia {p} tylli ki mar bad {s} tylli ki jingdie.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Kawei pa kawei ka plan ka donkam ia ka account ba la pynrung, Free Trial ruh. Ka buh ia ka plan jong phi bad ki pud jong ka bad phi.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Ka data jong phi ka don tang ha kane ka phone. Khlem ka backup, phin duh ia ka lada phi pynkhuid ia ka data jong ka app, weng ia ka app lane duh ia ka phone.",
+    "See all features": "Peit ia ki feature baroh",
+    "Not included": "Ym kynthup"
   }
 }

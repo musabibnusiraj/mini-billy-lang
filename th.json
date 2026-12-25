@@ -1675,6 +1675,20 @@
     "Western Sahara": "ซาฮาราตะวันตก",
     "Yemen": "เยเมน",
     "Zambia": "แซมเบีย",
-    "Zimbabwe": "ซิมบับเว"
+    "Zimbabwe": "ซิมบับเว",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "แผน Free Trial มีสินค้าได้ทั้งหมด {n} รายการ สินค้าที่คุณลบยังคงนับรวมอยู่ อัปเกรดเพื่อเพิ่มอีก",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "แผน Free Trial มีการขายได้ทั้งหมด {n} รายการ อัปเกรดเพื่อขายต่อ",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "แผน Free Trial มีรูปสินค้าได้สูงสุด {n} รูป อัปเกรดเพื่อเพิ่มอีก",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "แผน Free Trial พักบิลได้ครั้งละ {n} บิล อัปเกรดเพื่อพักบิลเพิ่ม",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "แผน Free Trial มีลูกค้าที่มีหนี้ค้างชำระได้สูงสุด {n} ราย อัปเกรดเพื่อเพิ่มอีก",
+    "The Free Trial includes {p} products and {s} sales in all.": "แผน Free Trial มีสินค้า {p} รายการและการขาย {s} รายการทั้งหมด",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ลงชื่อเข้าใช้อีกครั้งเพื่อเก็บแผนระบบคลาวด์ของคุณ จนกว่าคุณจะมีข้อจำกัดของแผน Free Trial ข้อมูลของคุณปลอดภัย",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "เชื่อมต่ออินเทอร์เน็ตเพื่อคงแผนบริการคลาวด์ของคุณ จนกว่าคุณจะมีข้อจำกัดของแผน Free Trial ข้อมูลของคุณปลอดภัย",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: เหลือการขาย {s} รายการและสินค้า {p} รายการ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ลงชื่อเข้าใช้ด้วย Google หรืออีเมลของคุณเพื่อเพิ่มสินค้าและขาย ลงชื่อเข้าใช้ฟรี แผน Free Trial มีสินค้า {p} รายการและการขาย {s} รายการ",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ทุกแผนต้องมีบัญชีที่ลงชื่อเข้าใช้ รวมถึงแผน Free Trial ด้วย เพื่อให้แผนและขีดจำกัดของแผนอยู่กับคุณ",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ข้อมูลของคุณอยู่ในโทรศัพท์เครื่องนี้เท่านั้น หากไม่มีข้อมูลสำรอง ข้อมูลจะหายไปเมื่อคุณล้างข้อมูลแอป ถอนการติดตั้งแอป หรือทำโทรศัพท์หาย",
+    "See all features": "ดูฟีเจอร์ทั้งหมด",
+    "Not included": "ไม่รวม"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "西撒哈拉",
     "Yemen": "也门",
     "Zambia": "赞比亚",
-    "Zimbabwe": "津巴布韦"
+    "Zimbabwe": "津巴布韦",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial 套餐总共包含 {n} 个商品。您删除的商品仍会计入。升级即可添加更多。",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial 套餐总共包含 {n} 笔销售。升级即可继续销售。",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial 套餐最多允许 {n} 张商品照片。升级即可添加更多。",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial 套餐一次允许 {n} 个挂单。升级即可挂更多单。",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial 套餐最多允许 {n} 位有未结清欠款的客户。升级即可添加更多。",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial 套餐总共包含 {p} 个商品和 {s} 笔销售。",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "再次登录以保留您的云套餐。在此之前，您将享有 Free Trial 套餐的限制。您的数据是安全的。",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "连接到互联网以保留您的云套餐。在此之前，您将享有 Free Trial 套餐的限制。您的数据是安全的。",
+    "Free Trial: {s} sales and {p} products left": "Free Trial：剩余 {s} 笔销售和 {p} 个商品",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "使用 Google 或电子邮件登录，即可添加商品和销售。登录免费；Free Trial 套餐包含 {p} 个商品和 {s} 笔销售。",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "每个套餐都需要登录账户，Free Trial 套餐也一样。这样您的套餐及其限额会一直跟随您。",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "您的数据仅保存在这部手机上。如果没有备份，清除应用数据、卸载应用或丢失手机后，数据将会丢失。",
+    "See all features": "查看全部功能",
+    "Not included": "不包含"
   }
 }

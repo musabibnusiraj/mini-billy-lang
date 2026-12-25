@@ -1675,6 +1675,20 @@
     "Western Sahara": "अस्तंत सहारा",
     "Yemen": "येमेन",
     "Zambia": "झांबिया",
-    "Zimbabwe": "जिम्बाब्वे"
+    "Zimbabwe": "जिम्बाब्वे",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial प्लॅनांत सगळ्यांत चड {n} उत्पादनांचो आस्पाव आसा. तुमी काडून उडयल्लीं उत्पादनां अजूनय मेजतात. चड जोडपाक अपग्रेड करात.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial प्लॅनांत सगळ्यांत चड {n} विक्रीचो आस्पाव आसा. विकत रावपा खातीर अपग्रेड करात.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial येवजणेंत {n} उत्पादन फोटो मेरेन परवानगी दिल्या. चड जोडपाक अपग्रेड करात.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial प्लॅनांत एका वेळार {n} विक्री होल्ड करपाक मेळटा. चड होल्ड करपाक अपग्रेड करात.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial येवजणेंत उक्ते रिणां आशिल्ल्या {n} गिरायकांक परवानगी दिल्या. चड जोडपाक अपग्रेड करात.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial प्लॅनांत {p} उत्पाद आनी सगळ्यांत चड {s} विक्रीचो आस्पाव आसा.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "तुमचो मेघ येवजण दवरपा खातीर परतून सायन इन करात. तो मेरेन तुमचे कडेन Free Trial प्लॅन मर्यादा आसात. तुमचो डेटा सुरक्षीत आसा.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "तुमचो मेघ प्लॅन दवरपा खातीर इंटरनॅटाक जोडणी करात. तो मेरेन तुमचे कडेन Free Trial प्लॅन मर्यादा आसात. तुमचो डेटा सुरक्षीत आसा.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} विक्री आनी {p} उत्पाद उरल्यात",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "उत्पाद जोडपाक आनी विकपाक Google वा तुमच्या ईमेल वरवीं सायन इन करात. तो मुक्त आसा; Free Trial प्लॅनांत {p} उत्पाद आनी {s} विक्रीचो आस्पाव करता.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "दर एका प्लॅनाक सायन इन खातें जाय, Free Trial लेगीत. तुमची येवजण आनी तिची मर्यादा तुमचे कडेन दवरता.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "तुमचो डेटा फकत ह्या फोनाचेर आसा. बॅकअप नासल्यार, ऍपाचो डेटा पुसलो, ऍप काडून उडयलो वा फोन शेणलो जाल्यार तुमी तो वगडायतले.",
+    "See all features": "सगळीं वैशिश्ट्यां पळयात",
+    "Not included": "आस्पाव ना"
   }
 }

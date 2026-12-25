@@ -1675,6 +1675,20 @@
     "Western Sahara": "G‘arbiy Sahroi Kabir",
     "Yemen": "Yaman",
     "Zambia": "Zambiya",
-    "Zimbabwe": "Zimbabve"
+    "Zimbabwe": "Zimbabve",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial reja jami {n} ta mahsulotni o'z ichiga oladi. Siz o'chirib tashlagan mahsulotlar hali ham hisobga olinadi. Yana qoʻshish uchun yangilang.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial reja jami {n} ta savdoni o'z ichiga oladi. Sotishni davom ettirish uchun yangilang.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial reja {n} tagacha mahsulot fotosuratlariga ruxsat beradi. Yana qoʻshish uchun yangilang.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial reja bir vaqtning o'zida {n} ta kechiktirilgan sotuvga ruxsat beradi. Ko'proq uchun rejani yangilang.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial reja ochiq qarzlari bo'lgan {n} mijozga ruxsat beradi. Yana qoʻshish uchun yangilang.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial reja {p} ta mahsulot va jami {s} sotuvni o'z ichiga oladi.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Bulutli rejangizni saqlab qolish uchun qayta kiring. Ungacha sizda Free Trial tarif cheklovlari mavjud. Maʼlumotlaringiz xavfsiz.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Bulut rejangizni saqlab qolish uchun internetga ulaning. Ungacha sizda Free Trial tarif cheklovlari mavjud. Maʼlumotlaringiz xavfsiz.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ta savdo va {p} ta mahsulot qoldi",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Mahsulot qoʻshish va sotish uchun Google yoki elektron pochta orqali tizimga kiring. Bu bepul; Free Trial reja {p} ta mahsulot va {s} ta savdoni o'z ichiga oladi.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Har bir rejaga, Free Trial rejaga ham, hisobga kirish kerak. Shunda rejangiz va uning chegaralari siz bilan qoladi.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Ma'lumotlaringiz faqat shu telefonda. Zaxira nusxasi bo'lmasa, ilova ma'lumotlarini tozalasangiz, ilovani o'chirsangiz yoki telefonni yo'qotsangiz, ulardan mahrum bo'lasiz.",
+    "See all features": "Barcha imkoniyatlarni ko'rish",
+    "Not included": "Kiritilmagan"
   }
 }

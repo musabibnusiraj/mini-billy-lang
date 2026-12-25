@@ -1675,6 +1675,20 @@
     "Western Sahara": "سەحرای ڕۆژاوا",
     "Yemen": "یەمەن",
     "Zambia": "زامبیا",
-    "Zimbabwe": "زیمبابوی"
+    "Zimbabwe": "زیمبابوی",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "پلانی Free Trial بە گشتی {n} بەرهەم لەخۆدەگرێت. ئەو بەرهەمانەی کە دەیسڕیتەوە هێشتا ژمارەیان هەیە. بۆ زیادکردنی زیاتر بەرزبکەرەوە.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "پلانی Free Trial بە گشتی {n} فرۆشتن لەخۆدەگرێت. بەرزکردنەوە بۆ ئەوەی بەردەوام بیت لە فرۆشتن.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "پلانی Free Trial ڕێگە بە {n} وێنەی بەرهەم دەدات. بۆ زیادکردنی زیاتر بەرزبکەرەوە.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "پلانی Free Trial ڕێگە دەدات لە یەک کاتدا {n} فرۆشتن ڕابگریت. بۆ ڕاگرتنی زیاتر پلانەکەت بەرز بکەرەوە.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "پلانی Free Trial ڕێگە بە {n} کڕیار دەدات کە قەرزی کراوەیان هەیە. بۆ زیادکردنی زیاتر بەرزبکەرەوە.",
+    "The Free Trial includes {p} products and {s} sales in all.": "پلانی Free Trial {p} بەرهەم و {s} فرۆشتن بە گشتی لەخۆدەگرێت.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "دووبارە بچۆرەوە ژوورەوە بۆ ئەوەی پلانی هەورەکەت بپارێزیت. تا ئەو کاتە سنووری پلانی Free Trialت هەیە. داتاکانتان سەلامەتن.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "پەیوەندی بە ئینتەرنێتەوە بکە بۆ ئەوەی پلانی هەورەکەت بمێنێتەوە. تا ئەو کاتە سنووری پلانی Free Trialت هەیە. داتاکانتان سەلامەتن.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} فرۆشتن و {p} بەرهەم ماوە",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "بە گووگڵ یان ئیمەیڵەکەت بچۆرە ژوورەوە بۆ زیادکردنی بەرهەم و فرۆشتن. ئازادە؛ پلانی Free Trial {p} بەرهەم و {s} فرۆشتن لەخۆدەگرێت.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "هەموو پلانێک پێویستی بە ئەکاونتێکی واژۆکراو هەیە، Free Trial هەروەها. پلانەکەت و سنوورەکانی لەگەڵ خۆتدا دەهێڵێتەوە.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "داتاکانت تەنها لەم مۆبایلەدان. بەبێ پاڵپشت لەدەستیان دەدەیت ئەگەر داتای ئەپەکە بسڕیتەوە، ئەپەکە لاببەیت یان مۆبایلەکە ون بکەیت.",
+    "See all features": "هەموو تایبەتمەندییەکان ببینە",
+    "Not included": "لەخۆی ناگرێت"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "დასავლეთ საჰარა",
     "Yemen": "იემენი",
     "Zambia": "ზამბია",
-    "Zimbabwe": "ზიმბაბვე"
+    "Zimbabwe": "ზიმბაბვე",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial გეგმა მოიცავს {n} პროდუქტს. თქვენ მიერ წაშლილი პროდუქტები კვლავ ითვლიან. განაახლეთ მეტის დასამატებლად.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial გეგმა მოიცავს {n} გაყიდვას. განაახლეთ გაყიდვის გასაგრძელებლად.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial გეგმა საშუალებას აძლევს {n}-მდე პროდუქტის ფოტოს. განაახლეთ მეტის დასამატებლად.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial გეგმა ერთდროულად {n} გადადებულ გაყიდვას უშვებს. მეტისთვის განაახლეთ გეგმა.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial გეგმა საშუალებას აძლევს {n}-მდე მომხმარებელს ღია დავალიანებით. განაახლეთ მეტის დასამატებლად.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial გეგმა მოიცავს {p} პროდუქტს და {s} გაყიდვას.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ხელახლა შედით თქვენი ღრუბლოვანი გეგმის შესანარჩუნებლად. მანამდე თქვენ გაქვთ Free Trial გეგმის ლიმიტები. თქვენი მონაცემები უსაფრთხოა.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "დაუკავშირდით ინტერნეტს თქვენი ღრუბლოვანი გეგმის შესანარჩუნებლად. მანამდე თქვენ გაქვთ Free Trial გეგმის ლიმიტები. თქვენი მონაცემები უსაფრთხოა.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: დარჩა {s} გაყიდვა და {p} პროდუქტი",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "პროდუქტების დასამატებლად და გასაყიდად შედით Google-ით ან თქვენი ელფოსტით. უფასოა; Free Trial გეგმა მოიცავს {p} პროდუქტს და {s} გაყიდვას.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ყველა გეგმას, Free Trial-საც, სჭირდება ანგარიშში შესვლა. ასე გეგმა და მისი ლიმიტები თქვენთან რჩება.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "თქვენი მონაცემები მხოლოდ ამ ტელეფონშია. სარეზერვო ასლის გარეშე დაკარგავთ მათ, თუ აპის მონაცემებს გაასუფთავებთ, აპს წაშლით ან ტელეფონს დაკარგავთ.",
+    "See all features": "ყველა ფუნქციის ნახვა",
+    "Not included": "არ შედის"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "ހުޅަނގު ސަހަރާ އެވެ",
     "Yemen": "ޔަމަނެވެ",
     "Zambia": "ޒެމްބިއާ އެވެ",
-    "Zimbabwe": "ޒިމްބާބުވޭ އެވެ"
+    "Zimbabwe": "ޒިމްބާބުވޭ އެވެ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial ޕްލޭންގައި ޖުމްލަ {n} ޕްރޮޑަކްޓް ހިމެނެ އެވެ. ޑިލީޓް ކުރާ ޕްރޮޑަކްޓްތައް އަދިވެސް ގުނާނެއެވެ. އިތުރަށް އިތުރު ކުރުމަށް އަޕްގްރޭޑް ކުރާށެވެ.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial ޕްލޭންގައި ޖުމްލަ {n} ސޭލްސް ހިމެނެ އެވެ. ވިއްކަމުން ގެންދިއުމަށް އަޕްގްރޭޑް ކުރާށެވެ.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial ޕްލޭންގައި {n} ޕްރޮޑަކްޓް ފޮޓޯ ލިބޭނެ އެވެ. އިތުރަށް އިތުރު ކުރުމަށް އަޕްގްރޭޑް ކުރާށެވެ.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial ޕްލޭންގައި އެއްފަހަރާ {n} ސޭލް ހޯލްޑްކުރެވޭނެއެވެ. އިތުރަށް ހޯލްޑްކުރުމަށް އަޕްގްރޭޑް ކުރާށެވެ.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial ޕްލޭންގެ ދަށުން އޯޕަން ޑެޓްތަކާއެކު {n} ކަސްޓަމަރުންނަށް ފުރުސަތު ލިބެ އެވެ. އިތުރަށް އިތުރު ކުރުމަށް އަޕްގްރޭޑް ކުރާށެވެ.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial ޕްލޭންގައި ހިމެނެނީ {p} ޕްރޮޑަކްޓާއި ޖުމްލަ {s} ސޭލްސް އެވެ.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ކްލައުޑް ޕްލޭން ބެލެހެއްޓުމަށް އަނެއްކާވެސް ސައިން އިން ކުރާށެވެ. އޭގެ ކުރިން ތިބާގެ އަތުގައި އޮތީ Free Trial ޕްލޭންގެ ލިމިޓްތަކެވެ. ތިބާގެ ޑޭޓާ ރައްކާތެރި.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ކްލައުޑް ޕްލޭން ބެހެއްޓުމަށް އިންޓަނެޓާ ގުޅާށެވެ. އޭގެ ކުރިން ތިބާގެ އަތުގައި އޮތީ Free Trial ޕްލޭންގެ ލިމިޓްތަކެވެ. ތިބާގެ ޑޭޓާ ރައްކާތެރި.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} ސޭލްސް އަދި {p} ޕްރޮޑަކްޓް ބާކީ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ޕްރޮޑަކްޓްތައް އިތުރުކޮށް ވިއްކުމަށް ގޫގުލް ނުވަތަ އީމެއިލް މެދުވެރިކޮށް ސައިން އިން ކޮށްލާށެވެ. އެއީ ހިލޭ ލިބޭ އެއްޗެކެވެ؛ Free Trial ޕްލޭންގައި ހިމެނެނީ {p} ޕްރޮޑަކްޓާއި {s} ސޭލްސް އެވެ.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ކޮންމެ ޕްލޭނަކަށް ވެސް ބޭނުންވަނީ ސޮއިކޮށްފައިވާ އެކައުންޓެއް، Free Trial ވެސް. އެއީ ތިބާގެ ޕްލޭނާއި އޭގެ ޙައްދުތައް ތިބާއާއެކު ބެހެއްޓުމެވެ.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ތިޔަ ޑޭޓާ އޮންނަނީ ހަމައެކަނި މި ފޯނުގައެވެ. ބެކަޕެއް ނެތްނަމަ، އެޕްގެ ޑޭޓާ ފުހެލައިފިނަމަ، އެޕް އަންއިންސްޓޯލްކޮށްފިނަމަ ނުވަތަ ފޯނު ގެއްލިއްޖެނަމަ ޑޭޓާ ގެއްލޭނެއެވެ.",
+    "See all features": "ހުރިހާ ފީޗަރެއް ބައްލަވާ",
+    "Not included": "ހިމެނިފައެއް ނުވޭ"
   }
 }

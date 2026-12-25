@@ -1675,6 +1675,20 @@
     "Western Sahara": "Ìwọ̀òòrùn Sàhárà",
     "Yemen": "Yemeni",
     "Zambia": "Ṣamibia",
-    "Zimbabwe": "Ṣimibabe"
+    "Zimbabwe": "Ṣimibabe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Eto Free Trial naa pẹlu awọn ọja {n} ni gbogbo rẹ. Awọn ọja ti o paarẹ ṣi ka. Ṣe igbesoke lati ṣafikun diẹ sii.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Eto Free Trial naa pẹlu awọn tita {n} ni gbogbo rẹ. Igbesoke lati tẹsiwaju tita.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Eto Free Trial ngbanilaaye to awọn fọto ọja {n}. Ṣe igbesoke lati ṣafikun diẹ sii.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Ètò Free Trial gbà láàyè láti dá títà {n} dúró ní ẹ̀ẹ̀kan. Ṣe ìgbésókè láti dá púpọ̀ sí i dúró.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Eto Free Trial ngbanilaaye to awọn alabara {n} pẹlu awọn gbese ṣiṣi. Ṣe igbesoke lati ṣafikun diẹ sii.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Eto Free Trial naa pẹlu awọn ọja {p} ati awọn tita {s} ni gbogbo rẹ.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Wọle lẹẹkansi lati tọju ero awọsanma rẹ. Titi di igba naa o ni awọn opin ero Free Trial. Data rẹ jẹ ailewu.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Sopọ si intanẹẹti lati tọju ero awọsanma rẹ. Titi di igba naa o ni awọn opin ero Free Trial. Data rẹ jẹ ailewu.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} tita ati awọn ọja {p} osi",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Wọle pẹlu Google tabi imeeli rẹ lati ṣafikun awọn ọja ati ta. Ọfẹ ni; Eto Free Trial pẹlu awọn ọja {p} ati awọn tita {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Gbogbo ero nilo akọọlẹ ti o wọle, Free Trial paapaa. O tọju ero rẹ ati awọn opin rẹ pẹlu rẹ.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Dátà rẹ wà lórí fóònù yìí nìkan. Láìsí ẹ̀dà ìpamọ́, ìwọ yóò pàdánù rẹ̀ bí o bá pa dátà áàpù rẹ́, yọ áàpù kúrò tàbí sọ fóònù nù.",
+    "See all features": "Wo gbogbo ẹ̀yà",
+    "Not included": "Kò sí nínú rẹ̀"
   }
 }

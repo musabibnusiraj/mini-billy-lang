@@ -1675,6 +1675,20 @@
     "Western Sahara": "Westsahara",
     "Yemen": "Jemen",
     "Zambia": "Sambia",
-    "Zimbabwe": "Simbabwe"
+    "Zimbabwe": "Simbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Der Free Trial-Plan umfasst insgesamt {n} Produkte. Produkte, die Sie löschen, zählen weiterhin. Führen Sie ein Upgrade durch, um mehr hinzuzufügen.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Der Free Trial-Plan umfasst insgesamt {n} Verkäufe. Führen Sie ein Upgrade durch, um weiter zu verkaufen.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Der Free Trial-Plan erlaubt bis zu {n} Produktfotos. Führen Sie ein Upgrade durch, um mehr hinzuzufügen.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Der Free Trial-Plan erlaubt {n} geparkten Verkauf gleichzeitig. Führen Sie ein Upgrade durch, um mehr zu parken.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Der Free Trial-Plan erlaubt bis zu {n} Kunden mit offenen Schulden. Führen Sie ein Upgrade durch, um mehr hinzuzufügen.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Der Free Trial-Plan umfasst insgesamt {p} Produkte und {s} Verkäufe.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Melden Sie sich erneut an, um Ihren Cloud-Plan zu behalten. Bis dahin gelten die Limits für den Free Trial-Plan. Ihre Daten sind sicher.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Stellen Sie eine Verbindung zum Internet her, um Ihren Cloud-Plan beizubehalten. Bis dahin gelten die Limits für den Free Trial-Plan. Ihre Daten sind sicher.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} Verkäufe und {p} Produkte übrig",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Melden Sie sich mit Google oder Ihrer E-Mail-Adresse an, um Produkte hinzuzufügen und zu verkaufen. Es ist kostenlos; Der Free Trial-Plan umfasst {p} Produkte und {s} Verkäufe.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Für jeden Plan ist ein angemeldetes Konto erforderlich, auch für Free Trial. Es behält Ihren Plan und seine Grenzen bei sich.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Ihre Daten sind nur auf diesem Telefon. Ohne Backup verlieren Sie sie, wenn Sie die App-Daten löschen, die App deinstallieren oder das Telefon verlieren.",
+    "See all features": "Alle Funktionen ansehen",
+    "Not included": "Nicht enthalten"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "Günbatar Sahara",
     "Yemen": "Ýemen",
     "Zambia": "Zambiýa",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial tarif jemi {n} harydy öz içine alýar. Pozan harytlaryňyz hem hasaba alynýar. Has köp goşmak üçin tarifi ýokarlandyryň.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial tarif jemi {n} satuwy öz içine alýar. Satmagy dowam etmek üçin tarifi ýokarlandyryň.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial tarifde iň köp {n} haryt suraty bolup biler. Has köp goşmak üçin tarifi ýokarlandyryň.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial tarifde bir wagtda {n} satuwy saklap bolýar. Has köpüni saklamak üçin tarifi ýokarlandyryň.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial tarifde açyk bergisi bolan iň köp {n} müşderi bolup biler. Has köp goşmak üçin tarifi ýokarlandyryň.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial tarif jemi {p} harydy we {s} satuwy öz içine alýar.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Bulut tarifiňizi saklamak üçin gaýtadan giriň. Oňa çenli Free Trial tarifiň çäkleri hereket edýär. Maglumatlaryňyz howpsuz.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Bulut tarifiňizi saklamak üçin internete birikiň. Oňa çenli Free Trial tarifiň çäkleri hereket edýär. Maglumatlaryňyz howpsuz.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} satuw we {p} haryt galdy",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Haryt goşmak we satmak üçin Google ýa-da e-poçtaňyz bilen giriň. Bu mugt; Free Trial tarif {p} harydy we {s} satuwy öz içine alýar.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Her tarif, Free Trial hem, hasaba girmegi talap edýär. Ol tarifiňizi we onuň çäklerini siziň bilen saklaýar.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Maglumatlaryňyz diňe şu telefonda. Ätiýaçlyk nusgasy bolmasa, programmanyň maglumatlaryny arassalasaňyz, programmany aýyrsaňyz ýa-da telefony ýitirseňiz, olary ýitirersiňiz.",
+    "See all features": "Ähli mümkinçilikleri görüň",
+    "Not included": "Girmeýär"
   }
 }

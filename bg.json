@@ -1675,6 +1675,20 @@
     "Western Sahara": "Западна Сахара",
     "Yemen": "Йемен",
     "Zambia": "Замбия",
-    "Zimbabwe": "Зимбабве"
+    "Zimbabwe": "Зимбабве",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Планът Free Trial включва общо {n} продукта. Продуктите, които изтриете, все още се броят. Надстройте, за да добавите още.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Планът Free Trial включва общо {n} продажби. Надстройте, за да продължите да продавате.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Планът Free Trial позволява до {n} снимки на продукти. Надстройте, за да добавите още.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Планът Free Trial позволява {n} продажба на изчакване наведнъж. Надстройте, за да имате повече.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Планът Free Trial позволява до {n} клиенти с открити задължения. Надстройте, за да добавите още.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Планът Free Trial включва общо {p} продукта и {s} продажби.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Влезте отново, за да запазите своя облачен план. Дотогава имате ограничения на плана Free Trial. Вашите данни са в безопасност.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Свържете се с интернет, за да запазите своя облачен план. Дотогава имате ограничения на плана Free Trial. Вашите данни са в безопасност.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: остават {s} продажби и {p} продукта",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Влезте с Google или своя имейл, за да добавяте продукти и да продавате. Безплатно е; планът Free Trial включва {p} продукта и {s} продажби.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Всеки план изисква акаунт с влизане, дори Free Trial. Така планът и ограниченията му остават с вас.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Данните ви са само на този телефон. Без резервно копие ще ги загубите, ако изчистите данните на приложението, деинсталирате го или изгубите телефона.",
+    "See all features": "Вижте всички функции",
+    "Not included": "Не е включено"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "Rietumsahāra",
     "Yemen": "Jemena",
     "Zambia": "Zambija",
-    "Zimbabwe": "Zimbabve"
+    "Zimbabwe": "Zimbabve",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial plānā kopā ir iekļauti {n} produkti. Izdzēstie produkti joprojām tiek ieskaitīti. Lai pievienotu vairāk, izvēlieties lielāku plānu.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial plānā kopā ir iekļautas {n} pārdošanas. Lai turpinātu pārdot, izvēlieties lielāku plānu.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial plāns pieļauj līdz {n} produktu fotoattēliem. Lai pievienotu vairāk, izvēlieties lielāku plānu.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial plāns ļauj vienlaikus atlikt {n} pārdošanu. Lai atliktu vairāk, izvēlieties lielāku plānu.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial plāns pieļauj līdz {n} klientiem ar neapmaksātiem parādiem. Lai pievienotu vairāk, izvēlieties lielāku plānu.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial plānā ietilpst {p} produkts un {s} pārdojumi.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Pierakstieties vēlreiz, lai saglabātu mākoņa plānu. Līdz tam jums ir Free Trial plāna ierobežojumi. Jūsu dati ir drošībā.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Izveidojiet savienojumu ar internetu, lai saglabātu mākoņa plānu. Līdz tam jums ir Free Trial plāna ierobežojumi. Jūsu dati ir drošībā.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: atlikušas pārdošanas: {s}, produkti: {p}",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Pierakstieties ar Google vai savu e-pastu, lai pievienotu produktus un pārdotu. Tas ir bezmaksas; Free Trial plānā ir iekļauti {p} produkti un {s} pārdošanas apjomi.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Katram plānam ir nepieciešams konts, arī Free Trial plānam. Tā plāns un tā ierobežojumi paliek ar jums.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Jūsu dati ir tikai šajā tālrunī. Bez dublējuma jūs tos zaudēsiet, ja notīrīsiet lietotnes datus, atinstalēsiet lietotni vai pazaudēsiet tālruni.",
+    "See all features": "Skatīt visas funkcijas",
+    "Not included": "Nav iekļauts"
   }
 }

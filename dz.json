@@ -1675,6 +1675,20 @@
     "Western Sahara": "ནུབ་ཕྱོགས་ ས་ཧཱ་ར",
     "Yemen": "ཡེ་མེན",
     "Zambia": "ཛམ་བྷི་ཡ",
-    "Zimbabwe": "ཛིམ་བྷབ་ཝེ"
+    "Zimbabwe": "ཛིམ་བྷབ་ཝེ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial འཆར་གཞི་ནང་ ཐོན་སྐྱེད་ཆ་མཉམ་ {n} ཚུད་ཡོད། ཁྱོད་ཀྱིས་བཏོན་གཏང་མི་ཐོན་སྐྱེད་ཚུ་ད་ལྟོ་ཡང་རྩིས་རྐྱབ་ཨིན། ཁ་སྐོང་བརྐྱབ་ནི་ལུ་ཡར་བསྐྱེད་འབད།",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial འཆར་གཞི་ནང་ བསྡོམས་ཀྱིས་ {n} བཙོང་ཡོདཔ་ཨིན། བཙོང་བཞག་ནིའི་དོན་ལུ་ ཡར་འཕར་འབད།",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial འཆར་གཞི་འདི་གིས་ ཐོན་སྐྱེད་ཀྱི་པར་{n} ཚུན་ཚོད་ འབད་བཅུགཔ་ཨིན། ཁ་སྐོང་བརྐྱབ་ནི་ལུ་ཡར་བསྐྱེད་འབད།",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial འཆར་གཞི་འདི་གིས་ དུས་མཉམ་ལུ་ བཀག་བཞག་སྟེ་ཡོད་མི་ {n} བཙོང་བཅུགཔ་ཨིན། མང་སུ་བཞག་ནི་ལུ་ཡར་འཕར་འབད།",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial འཆར་གཞི་འདི་གིས་ བུ་ལོན་ཁ་ཕྱེ་སྟེ་ཡོད་མི་ ཚོང་མགྲོན་པ་{n} ཚུན་ཚོད་ འབད་བཅུགཔ་ཨིན། ཁ་སྐོང་བརྐྱབ་ནི་ལུ་ཡར་བསྐྱེད་འབད།",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial འཆར་གཞི་ནང་ ཐོན་སྐྱེད་{p} དང་ ཚོང་འབྲེལ་བསྡོམས་པས་{s} ཚུདཔ་ཨིན་པས།",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ཁྱོད་རའི་ཀླད་ཀོར་འཆར་གཞི་བཞག་ནིའི་དོན་ལུ་ ལོག་སྟེ་ནང་བསྐྱོད་འབད། དེ་ཚུན་ཚོད་ ཁྱོད་ལུ་ Free Trial འཆར་གཞི་གི་ཚད་གཞི་ཚུ་ཡོདཔ་ཨིན། ཁྱོད་ཀྱི་གནད་སྡུད་ཉེན་སྲུང་ཡོད།",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ཁྱོད་རའི་ཀླད་ཀོར་འཆར་གཞི་བཞག་ནིའི་དོན་ལུ་ ཡོངས་འབྲེལ་ལུ་མཐུད། དེ་ཚུན་ཚོད་ ཁྱོད་ལུ་ Free Trial འཆར་གཞི་གི་ཚད་གཞི་ཚུ་ཡོདཔ་ཨིན། ཁྱོད་ཀྱི་གནད་སྡུད་ཉེན་སྲུང་ཡོད།",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: ཚོང་འབབ་{s}དང་ཐོན་རྫས་{p}ལྷག་ཡོད།",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ཐོན་སྐྱེད་ཚུ་ཁ་སྐོང་བརྐྱབ་སྟེ་བཙོང་ནིའི་དོན་ལུ་ གུ་གཱལ་ཡང་ན་ ཁྱོད་རའི་གློག་འཕྲིན་ཐོག་ལས་ ནང་བསྐྱོད་འབད། འདི་རིན་མེད་ཨིན། Free Trial འཆར་གཞི་ནང་ ཐོན་སྐྱེད་{p} དང་ ཚོང་འབྲེལ་{s} ཚུདཔ་ཨིན།",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "འཆར་གཞི་ག་ར་ལུ་ ནང་བསྐྱོད་འབད་ཡོད་པའི་རྩིས་ཐོ་དགོཔ་ཨིན། ཁྱོད་ཀྱི་འཆར་གཞི་དང་དེ་གི་ཚད་གཞི་ཚུ་ཁྱོད་དང་གཅིག་ཁར་བཞགཔ་ཨིན།",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ཁྱོད་ཀྱི་གནས་སྡུད་འདི་ བརྒྱུད་འཕྲིན་འདི་ནང་རྐྱངམ་ཅིག་ཡོད། རྒྱབ་ཐག་མེད་པ་ཅིན་ གློག་རིམ་གྱི་གནས་སྡུད་བསལ་བ་ཡང་ན་ གློག་རིམ་བཏོན་གཏང་བ་ ཡང་ན་ བརྒྱུད་འཕྲིན་བརླག་པ་ཅིན་ གནས་སྡུད་བརླག་འོང་།",
+    "See all features": "ཁྱད་རྣམ་ཆ་མཉམ་བལྟ།",
+    "Not included": "གྲངས་སུ་མ་ཚུད།"
   }
 }

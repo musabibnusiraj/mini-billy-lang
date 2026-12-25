@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara Killiit",
     "Yemen": "Jemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Pilersaarummi Free Trial-imi katillugit nioqqutissat {n}-it ilaatinneqarput. Nioqqutissat piiartakkatit suli naatsorsorneqarput. Annertunerusumik ilanngussaqarnissamut nutarterigit.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Pilersaarummi Free Trial-imi katillugit {n}-inik tuniniaasoqarpoq. Upgrade-erlugu tuniniaaneq ingerlateqqinniarlugu.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Pilersaarummi Free Trial-imi nioqqutissanik assiliineq {n}-it tikillugit pisinnaavoq. Annertunerusumik ilanngussaqarnissamut nutarterigit.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Pilersaarummi Free Trial-imi ataasiaannarluni {n}-inik parkersimasunik tuniniaasoqarsinnaavoq. Annertunerusumik parkernissamut nutarterineq.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Pilersaarummi Free Trial-imi ataasiakkaat {n}-it tikillugit avammut akiitsoqarsinnaapput. Annertunerusumik ilanngussaqarnissamut nutarterigit.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Pilersaarummi Free Trial-imi nioqqutissat {p}-it aammalu katillugit tuniniaanerit {s}-it ilaatinneqarput.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Cloud-imi pilersaarutit pigiinnarniarlugu allatsigit. Taamaalilluni Free Trial plan-imi killissanik peqarpit. Datat isumannaatsuupput.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Cloud-imik pilersaarutit ingerlatiinnarniarlugu internetimut atassuteqarit. Taamaalilluni Free Trial plan-imi killissanik peqarpit. Datat isumannaatsuupput.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s}-inik tuniniaaneq aamma {p}-inik nioqqutissat sinnerupput",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Google imaluunniit emailikkut iserit nioqqutissanik ilanngussaqarnissamut tuniniaanissamullu. Taanna akeqanngilaq; pilersaarummi Free Trial-imi nioqqutissat {p}-it aamma tuniniaanerit {s}-it ilaatinneqarput.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Pilersaarutit tamarmik allattorsimaffimmik kontomik pisariaqartitsipput, aamma Free Trial. Pilersaarutit aamma killigititat ilinnut pigiinnarpai.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Paasissutissatit oqarasuaammi uani kisimi inissisimapput. Backup-eqanngikkuit, app-ip paasissutissai piiarukkit, app piiarukku imaluunniit oqarasuaat tammarukku annaassavatit.",
+    "See all features": "Sakkussat tamaasa takukkit",
+    "Not included": "Ilaanngilaq"
   }
 }

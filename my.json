@@ -1675,6 +1675,20 @@
     "Western Sahara": "အနောက် ဆာဟာရ",
     "Yemen": "ယီမင်",
     "Zambia": "ဇမ်ဘီယာ",
-    "Zimbabwe": "ဇင်ဘာဘွေ"
+    "Zimbabwe": "ဇင်ဘာဘွေ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial အစီအစဉ်တွင် ထုတ်ကုန်အားလုံးတွင် {n} ပါဝင်ပါသည်။ သင်ဖျက်လိုက်သော ထုတ်ကုန်များကို ရေတွက်နေဆဲဖြစ်သည်။ ထပ်ထည့်ရန် အဆင့်မြှင့်ပါ။",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial အစီအစဉ်တွင် ရောင်းအား {n} ပါဝင်ပါသည်။ ဆက်လက်ရောင်းချရန် အဆင့်မြှင့်ပါ။",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial အစီအစဉ်သည် ထုတ်ကုန်ဓာတ်ပုံ {n} ပုံအထိ ခွင့်ပြုသည်။ ထပ်ထည့်ရန် အဆင့်မြှင့်ပါ။",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial အစီအစဉ်တွင် တစ်ကြိမ်လျှင် အရောင်း {n} ခုကို ခေတ္တသိမ်းထားနိုင်သည်။ ပိုမိုသိမ်းထားရန် အဆင့်မြှင့်ပါ။",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial အစီအစဥ်သည် ဖောက်သည် {n} ဦးအထိ အကြွေးဖွင့်ထားသည်။ ထပ်ထည့်ရန် အဆင့်မြှင့်ပါ။",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial အစီအစဉ်တွင် ထုတ်ကုန် {p} နှင့် ရောင်းအား {s} ပါဝင်သည်။",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "သင်၏ cloud အစီအစဉ်ကို ထိန်းသိမ်းရန် ထပ်မံ၍ အကောင့်ဝင်ပါ။ ထိုအချိန်အထိ သင့်တွင် Free Trial အစီအစဉ် ကန့်သတ်ချက်များရှိသည်။ သင့်ဒေတာသည် လုံခြုံပါသည်။",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "သင်၏ cloud အစီအစဉ်ကို ထိန်းသိမ်းရန် အင်တာနက်သို့ ချိတ်ဆက်ပါ။ ထိုအချိန်အထိ သင့်တွင် Free Trial အစီအစဉ် ကန့်သတ်ချက်များရှိသည်။ သင့်ဒေတာသည် လုံခြုံပါသည်။",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} အရောင်းနှင့် {p} ထုတ်ကုန်များ ကျန်ပါသည်။",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ထုတ်ကုန်များကို ထည့်သွင်းရောင်းချရန် Google သို့မဟုတ် သင့်အီးမေးလ်ဖြင့် ဝင်ရောက်ပါ။ ၎င်းသည်အခမဲ့ဖြစ်သည်; Free Trial အစီအစဉ်တွင် ထုတ်ကုန် {p} နှင့် ရောင်းချမှု {s} ပါဝင်သည်။",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "အစီအစဉ်တိုင်းတွင် လက်မှတ်ထိုးဝင်ထားသည့်အကောင့်၊ Free Trial လည်း လိုအပ်ပါသည်။ ၎င်းသည် သင့်အစီအစဉ်နှင့် ၎င်း၏ကန့်သတ်ချက်များကို သင်နှင့်အတူ ထိန်းသိမ်းထားသည်။",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "သင့်ဒေတာသည် ဤဖုန်းတွင်သာ ရှိသည်။ အရန်သိမ်းထားခြင်း မရှိပါက အက်ပ်ဒေတာကို ရှင်းလင်းလျှင်၊ အက်ပ်ကို ဖြုတ်လျှင် သို့မဟုတ် ဖုန်းပျောက်လျှင် ဒေတာဆုံးရှုံးမည်။",
+    "See all features": "လုပ်ဆောင်ချက်အားလုံးကို ကြည့်ပါ",
+    "Not included": "မပါဝင်ပါ"
   }
 }

@@ -1675,6 +1675,20 @@
     "Western Sahara": "Заходняя Сахара",
     "Yemen": "Емен",
     "Zambia": "Замбія",
-    "Zimbabwe": "Зімбабвэ"
+    "Zimbabwe": "Зімбабвэ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "План Free Trial уключае ўсяго {n} тавараў. Выдаленыя тавары таксама лічацца. Перайдзіце на вышэйшы план, каб дадаць больш.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "План Free Trial уключае {n} продаж. Абнавіце, каб працягваць прадаваць.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "План Free Trial дазваляе да {n} фатаграфій тавараў. Перайдзіце на вышэйшы план, каб дадаць больш.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "План Free Trial дазваляе {n} адкладзены продаж адначасова. Абнавіце план, каб адкладаць больш.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "План Free Trial дазваляе да {n} кліентаў з непагашанымі даўгамі. Перайдзіце на вышэйшы план, каб дадаць больш.",
+    "The Free Trial includes {p} products and {s} sales in all.": "План Free Trial уключае {p} прадукт і {s} продажу.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Увайдзіце яшчэ раз, каб захаваць свой воблачны план. Да таго часу ў вас ёсць ліміты плана Free Trial. Вашы даныя ў бяспецы.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Падключыцеся да Інтэрнэту, каб захаваць свой воблачны план. Да таго часу ў вас ёсць ліміты плана Free Trial. Вашы даныя ў бяспецы.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: засталося продажаў: {s}, тавараў: {p}",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Каб дадаваць прадукты і прадаваць, увайдзіце ў Google або праз сваю электронную пошту. Гэта бясплатна; план Free Trial уключае {p} прадукт і {s} продажу.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Для кожнага плана патрэбны ўліковы запіс, для Free Trial таксама. Так ваш план і яго абмежаванні застаюцца з вамі.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Вашы даныя захоўваюцца толькі на гэтым тэлефоне. Без рэзервовай копіі вы страціце іх, калі ачысціце даныя праграмы, выдаліце праграму або згубіце тэлефон.",
+    "See all features": "Паглядзець усе функцыі",
+    "Not included": "Не ўключана"
   }
 }

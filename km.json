@@ -1675,6 +1675,20 @@
     "Western Sahara": "សាហារ៉ាខាងលិច",
     "Yemen": "យេម៉ែន",
     "Zambia": "សំប៊ី",
-    "Zimbabwe": "ស៊ីមបាវ៉េ"
+    "Zimbabwe": "ស៊ីមបាវ៉េ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "គម្រោង Free Trial រួមបញ្ចូលផលិតផល {n} ទាំងអស់។ ផលិតផលដែលអ្នកលុបនៅតែរាប់។ ដំឡើង​កំណែ​ដើម្បី​បន្ថែម​ទៀត។",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "ផែនការ Free Trial រួមបញ្ចូលទាំងការលក់ {n} ទាំងអស់។ ធ្វើឱ្យប្រសើរឡើងដើម្បីបន្តលក់។",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "គម្រោង Free Trial អនុញ្ញាតឱ្យមានរូបថតផលិតផលរហូតដល់ {n} ។ ដំឡើង​កំណែ​ដើម្បី​បន្ថែម​ទៀត។",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "គម្រោង Free Trial អនុញ្ញាតឱ្យផ្អាកការលក់ {n} ក្នុងពេលតែមួយ។ ដំឡើងគម្រោងដើម្បីផ្អាកបន្ថែមទៀត។",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "គម្រោង Free Trial អនុញ្ញាតឱ្យអតិថិជនរហូតដល់ {n} ដែលមានបំណុលបើកចំហ។ ដំឡើង​កំណែ​ដើម្បី​បន្ថែម​ទៀត។",
+    "The Free Trial includes {p} products and {s} sales in all.": "គម្រោង Free Trial រួមមានផលិតផល {p} និងការលក់ {s} ទាំងអស់។",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ចូលម្តងទៀតដើម្បីរក្សាគម្រោងពពករបស់អ្នក។ រហូតដល់ពេលនោះ អ្នកមានដែនកំណត់គម្រោង Free Trial។ ទិន្នន័យរបស់អ្នកមានសុវត្ថិភាព។",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ភ្ជាប់ទៅអ៊ីនធឺណិត ដើម្បីរក្សាគម្រោងពពករបស់អ្នក។ រហូតដល់ពេលនោះ អ្នកមានដែនកំណត់គម្រោង Free Trial។ ទិន្នន័យរបស់អ្នកមានសុវត្ថិភាព។",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: ការលក់ {s} និងផលិតផល {p} នៅសល់",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ចូលដោយប្រើ Google ឬអ៊ីមែលរបស់អ្នក ដើម្បីបន្ថែមផលិតផល និងលក់។ វាឥតគិតថ្លៃ; ផែនការ Free Trial រួមមានផលិតផល {p} និងការលក់ {s} ។",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "គម្រោងនីមួយៗត្រូវការគណនីដែលបានចូល Free Trial ផងដែរ។ វារក្សាផែនការរបស់អ្នក និងដែនកំណត់របស់វាជាមួយអ្នក។",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ទិន្នន័យរបស់អ្នកមានតែនៅក្នុងទូរសព្ទនេះប៉ុណ្ណោះ។ បើគ្មានការបម្រុងទុកទេ អ្នកនឹងបាត់បង់វា ប្រសិនបើអ្នកសម្អាតទិន្នន័យកម្មវិធី លុបកម្មវិធី ឬបាត់ទូរសព្ទ។",
+    "See all features": "មើលមុខងារទាំងអស់",
+    "Not included": "មិនរួមបញ្ចូល"
   }
 }

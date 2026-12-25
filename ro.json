@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sahara Occidentală",
     "Yemen": "Yemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Planul Free Trial include {n} produse în total. Produsele șterse se numără în continuare. Faceți upgrade pentru a adăuga mai multe.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Planul Free Trial include {n} vânzări în total. Faceți upgrade pentru a continua să vindeți.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Planul Free Trial permite până la {n} fotografii ale produselor. Faceți upgrade pentru a adăuga mai multe.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Planul Free Trial permite {n} vânzare în așteptare la un moment dat. Faceți upgrade pentru a avea mai multe.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Planul Free Trial permite până la {n} clienți cu datorii deschise. Faceți upgrade pentru a adăuga mai multe.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Planul Free Trial include {p} produse și {s} vânzări în total.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Conectați-vă din nou pentru a vă păstra planul cloud. Până atunci ai limitele planului Free Trial. Datele dvs. sunt în siguranță.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Conectați-vă la internet pentru a vă păstra planul cloud. Până atunci ai limitele planului Free Trial. Datele dvs. sunt în siguranță.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} vânzări și {p} produse rămase",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Conectați-vă cu Google sau cu e-mailul dvs. pentru a adăuga produse și a vinde. Este gratuit; planul Free Trial include {p} produse și {s} vânzări.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Orice plan are nevoie de un cont conectat, inclusiv planul Free Trial. Astfel, planul și limitele lui rămân mereu cu dvs.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Datele dvs. sunt doar pe acest telefon. Fără o copie de rezervă, le pierdeți dacă ștergeți datele aplicației, dezinstalați aplicația sau pierdeți telefonul.",
+    "See all features": "Vedeți toate funcțiile",
+    "Not included": "Nu este inclus"
   }
 }

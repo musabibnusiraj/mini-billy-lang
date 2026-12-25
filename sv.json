@@ -1675,6 +1675,20 @@
     "Western Sahara": "Västsahara",
     "Yemen": "Jemen",
     "Zambia": "Zambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial-planen inkluderar totalt {n} produkter. Produkter du tar bort räknas fortfarande. Uppgradera för att lägga till fler.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial-planen inkluderar totalt {n} försäljningar. Uppgradera för att fortsätta sälja.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial-planen tillåter upp till {n} produktfoton. Uppgradera för att lägga till fler.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial-planen tillåter {n} parkerad försäljning åt gången. Uppgradera för att parkera fler.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial-planen tillåter upp till {n} kunder med öppna skulder. Uppgradera för att lägga till fler.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial-planen inkluderar totalt {p} produkter och {s} försäljningar.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Logga in igen för att behålla din molnplan. Tills dess har du gränserna för Free Trial-planen. Din data är säker.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Anslut till internet för att behålla din molnplan. Tills dess har du gränserna för Free Trial-planen. Din data är säker.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} försäljningar och {p} produkter kvar",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Logga in med Google eller din e-post för att lägga till produkter och sälja. Det är gratis; Free Trial-planen inkluderar {p} produkter och {s} försäljningar.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Varje plan kräver ett inloggat konto, även Free Trial. Då följer planen och dess gränser med dig.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Dina data finns bara på den här telefonen. Utan säkerhetskopia förlorar du dem om du rensar appens data, avinstallerar appen eller tappar bort telefonen.",
+    "See all features": "Se alla funktioner",
+    "Not included": "Ingår inte"
   }
 }

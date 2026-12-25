@@ -1675,6 +1675,20 @@
     "Western Sahara": "Länsi-Sahara",
     "Yemen": "Jemen",
     "Zambia": "Sambia",
-    "Zimbabwe": "Zimbabwe"
+    "Zimbabwe": "Zimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial -tilaus sisältää yhteensä {n} tuotetta. Poistamasi tuotteet lasketaan edelleen mukaan. Laajenna tilausta lisätäksesi enemmän.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial -tilaus sisältää yhteensä {n} myyntiä. Laajenna tilausta jatkaaksesi myyntiä.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial -tilaus sallii jopa {n} tuotekuvaa. Laajenna tilausta lisätäksesi lisää.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial -tilaus sallii {n} odottavan myynnin kerralla. Laajenna tilausta, jos tarvitset niitä enemmän.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial -tilaus sallii enintään {n} asiakasta, joilla on maksamatonta velkaa. Laajenna tilausta lisätäksesi enemmän.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial -tilaus sisältää {p} tuotetta ja {s} myyntiä.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Kirjaudu uudelleen säilyttääksesi pilvitilauksesi. Siihen asti käytössä ovat Free Trial -tilauksen rajat. Tietosi ovat turvassa.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Yhdistä internetiin säilyttääksesi pilvitilauksesi. Siihen asti käytössä ovat Free Trial -tilauksen rajat. Tietosi ovat turvassa.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} myyntiä ja {p} tuotetta jäljellä",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Kirjaudu sisään Googlella tai sähköpostillasi lisätäksesi tuotteita ja myydäksesi. Se on ilmaista; Free Trial -tilaus sisältää {p} tuotetta ja {s} myyntiä.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Jokainen tilaus vaatii kirjautuneen tilin, myös Free Trial. Näin tilauksesi ja sen rajat pysyvät mukanasi.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Tietosi ovat vain tässä puhelimessa. Ilman varmuuskopiota menetät ne, jos tyhjennät sovelluksen tiedot, poistat sovelluksen tai kadotat puhelimen.",
+    "See all features": "Näytä kaikki ominaisuudet",
+    "Not included": "Ei sisälly"
   }
 }

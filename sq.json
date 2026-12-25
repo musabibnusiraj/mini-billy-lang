@@ -1675,6 +1675,20 @@
     "Western Sahara": "Saharaja Perëndimore",
     "Yemen": "Jemen",
     "Zambia": "Zambi",
-    "Zimbabwe": "Zimbabve"
+    "Zimbabwe": "Zimbabve",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Plani Free Trial përfshin {n} produkte në total. Produktet që fshini ende numërohen. Përmirëso për të shtuar më shumë.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Plani Free Trial përfshin {n} shitje në total. Përmirëso për të vazhduar shitjen.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Plani Free Trial lejon deri në {n} foto produkti. Përmirëso për të shtuar më shumë.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Plani Free Trial lejon {n} shitje në pritje në të njëjtën kohë. Përmirësojeni për të pasur më shumë.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Plani Free Trial lejon deri në {n} klientë me borxhe të hapura. Përmirëso për të shtuar më shumë.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Plani Free Trial përfshin {p} produkte dhe {s} shitje gjithsej.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Identifikohu përsëri për të mbajtur planin tënd në renë kompjuterike. Deri atëherë ju keni kufijtë e planit Free Trial. Të dhënat tuaja janë të sigurta.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Lidhu me internetin për të mbajtur planin tënd në renë kompjuterike. Deri atëherë ju keni kufijtë e planit Free Trial. Të dhënat tuaja janë të sigurta.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} shitje dhe {p} produkte të mbetura",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Hyni me Google ose me emailin tuaj për të shtuar produkte dhe për të shitur. është falas; plani Free Trial përfshin {p} produkte dhe {s} shitje.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Çdo plan kërkon një llogari të identifikuar, edhe plani Free Trial. Kështu plani dhe kufijtë e tij mbeten me ju.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Të dhënat tuaja janë vetëm në këtë telefon. Pa një kopje rezervë, i humbni nëse fshini të dhënat e aplikacionit, e çinstaloni aplikacionin ose humbni telefonin.",
+    "See all features": "Shihni të gjitha veçoritë",
+    "Not included": "Nuk përfshihet"
   }
 }

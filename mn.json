@@ -1675,6 +1675,20 @@
     "Western Sahara": "Баруун Сахар",
     "Yemen": "Йемен",
     "Zambia": "Замби",
-    "Zimbabwe": "Зимбабве"
+    "Zimbabwe": "Зимбабве",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Free Trial төлөвлөгөөнд нийт {n} бүтээгдэхүүн багтсан. Таны устгасан бүтээгдэхүүн тоологдсон хэвээр байна. Нэмэлт нэмэхийн тулд шинэчилнэ үү.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Free Trial төлөвлөгөөнд нийт {n} борлуулалт багтсан. Үргэлжлүүлэн борлуулахын тулд шинэчилнэ үү.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Free Trial багц нь {n} хүртэлх бүтээгдэхүүний зургийг авах боломжтой. Нэмэлт нэмэхийн тулд шинэчилнэ үү.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Free Trial төлөвлөгөөнд нэг дор {n} борлуулалт түр хадгалах боломжтой. Илүү олныг хадгалахын тулд шинэчилнэ үү.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Free Trial төлөвлөгөө нь нээлттэй өртэй {n} хэрэглэгчийг зөвшөөрдөг. Нэмэлт нэмэхийн тулд шинэчилнэ үү.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Free Trial төлөвлөгөөнд {p} бүтээгдэхүүн, нийт {s} борлуулалт багтсан.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Клоуд төлөвлөгөөгөө хадгалахын тулд дахин нэвтэрнэ үү. Тэр хүртэл та Free Trial багцын хязгаарлалттай. Таны өгөгдөл аюулгүй байна.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Клоуд төлөвлөгөөгөө хадгалахын тулд интернетэд холбогдоорой. Тэр хүртэл та Free Trial багцын хязгаарлалттай. Таны өгөгдөл аюулгүй байна.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} борлуулалт, {p} бүтээгдэхүүн үлдсэн",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Бүтээгдэхүүн нэмэх, борлуулахын тулд Google эсвэл имэйлээрээ нэвтэрнэ үү. Энэ нь үнэ төлбөргүй; Free Trial төлөвлөгөөнд {p} бүтээгдэхүүн, {s} борлуулалт багтсан.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Төлөвлөгөө бүрд, Free Trial-д нь ч, нэвтэрсэн бүртгэл шаардлагатай. Ингэснээр таны төлөвлөгөө болон түүний хязгаар тантай үлдэнэ.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Таны өгөгдөл зөвхөн энэ утсанд байна. Нөөц хуулбаргүй бол аппын өгөгдлийг цэвэрлэх, аппыг устгах эсвэл утсаа гээх үед өгөгдлөө алдана.",
+    "See all features": "Бүх боломжийг харах",
+    "Not included": "Ороогүй"
   }
 }

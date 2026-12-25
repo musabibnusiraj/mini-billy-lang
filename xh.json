@@ -1675,6 +1675,20 @@
     "Western Sahara": "EWestern Sahara",
     "Yemen": "EYemen",
     "Zambia": "EZambia",
-    "Zimbabwe": "EZimbabwe"
+    "Zimbabwe": "EZimbabwe",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Isicwangciso se-Free Trial siquka iimveliso ezingama-{n} kuzo zonke. Iimveliso ozicimayo zisabalwa. Phucula ukuze wongeze ngakumbi.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Isicwangciso se-Free Trial sibandakanya intengiso ye-{n} kuzo zonke. Phucula ukuze uqhubeke uthengisa.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Isicwangciso se-Free Trial sivumela ukuya kwiifoto zemveliso ye-{n}. Phucula ukuze wongeze ngakumbi.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Isicwangciso se-Free Trial sivumela iintengiso ezi-{n} ezibekwe ecaleni ngexesha. Phucula ukuze ubeke ngakumbi.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Isicwangciso se-Free Trial sivumela ukuya kuthi ga kwi-{n} abathengi abanamatyala avulekileyo. Phucula ukuze wongeze ngakumbi.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Isicwangciso se-Free Trial sibandakanya iimveliso ze-{p} kunye neentengiso ze-{s} kuzo zonke.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Sayina kwakhona ukugcina isicwangciso sakho selifu. Kude kube ngoko unemida yesicwangciso se-Free Trial. Idatha yakho ikhuselekile.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Qhagamshela kwi-intanethi ukugcina isicwangciso sakho selifu. Kude kube ngoko unemida yesicwangciso se-Free Trial. Idatha yakho ikhuselekile.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: Iintengiso ze-{s} kunye neemveliso ze-{p} ezishiyekileyo",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Sayina ngeGoogle okanye i-imeyile yakho ukuze wongeze iimveliso kwaye uthengise. Isimahla; isicwangciso se-Free Trial siquka iimveliso ze-{p} kunye neentengiso ze-{s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Isicwangciso ngasinye sidinga iakhawunti esayiniweyo, Free Trial nayo. Igcina isicwangciso sakho kunye nemida yakho kunye nawe.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Idatha yakho ikule fowuni kuphela. Ngaphandle kogcino, uya kulahlekelwa yiyo ukuba ucima idatha yeapp, ususa iapp okanye ulahlekelwa yifowuni.",
+    "See all features": "Jonga zonke iimpawu",
+    "Not included": "Ayiqukwanga"
   }
 }

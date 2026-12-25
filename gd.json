@@ -1675,6 +1675,20 @@
     "Western Sahara": "Sathara an Iar",
     "Yemen": "An Eaman",
     "Zambia": "Sàimbia",
-    "Zimbabwe": "An t-Sìombab"
+    "Zimbabwe": "An t-Sìombab",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "Tha am plana Free Trial a’ toirt a-steach toraidhean {n} uile gu lèir. Bidh bathar a sguabas tu às fhathast a’ cunntadh. Àrdaich gus barrachd a chuir ris.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "Tha am plana Free Trial a’ toirt a-steach reic {n} uile gu lèir. Ùrachadh gus cumail a’ reic.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "Tha am plana Free Trial a’ ceadachadh suas ri {n} dealbhan toraidh. Àrdaich gus barrachd a chuir ris.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "Leigidh am plana Free Trial leat {n} reic a chur gu aon taobh aig an aon àm. Àrdaich am plana gus barrachd a chur gu aon taobh.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "Tha am plana Free Trial a’ ceadachadh suas ri {n} neach-ceannach le fiachan fosgailte. Àrdaich gus barrachd a chuir ris.",
+    "The Free Trial includes {p} products and {s} sales in all.": "Tha am plana Free Trial a’ toirt a-steach {p} toradh agus {s} reic uile gu lèir.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Clàraich a-steach a-rithist gus am plana neòil agad a chumail. Gu ruige sin tha na crìochan plana Free Trial agad. Tha an dàta agad sàbhailte.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "Ceangail ris an eadar-lìn gus am plana neòil agad a chumail. Gu ruige sin tha na crìochan plana Free Trial agad. Tha an dàta agad sàbhailte.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: {s} reic agus {p} bathar air fhàgail",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Clàraich a-steach le Google no am post-d agad gus bathar a chuir ris agus a reic. Tha e saor; tha am plana Free Trial a’ toirt a-steach {p} toradh agus {s} reic.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Feumaidh a h-uile plana cunntas soidhnichte, Free Trial cuideachd. Bidh e a’ cumail do phlana agus a chrìochan leat.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Chan eil an dàta agad ach air an fhòn seo. Às aonais lethbhreac-glèidhidh, caillidh tu e ma ghlanas tu dàta na h-aplacaid, ma dhì-stàlaicheas tu an aplacaid no ma chailleas tu am fòn.",
+    "See all features": "Seall a h-uile gleus",
+    "Not included": "Chan eil seo ga ghabhail a-steach"
   }
 }

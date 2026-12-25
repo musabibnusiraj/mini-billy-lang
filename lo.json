@@ -1675,6 +1675,20 @@
     "Western Sahara": "ຊາຮາຣາຕາເວັນຕົກ",
     "Yemen": "ເຢເມນ",
     "Zambia": "ແຊມເບຍ",
-    "Zimbabwe": "ຊິມບັບເວ"
+    "Zimbabwe": "ຊິມບັບເວ",
+    "The Free Trial includes {n} products in all. Products you delete still count. Upgrade to add more.": "ແຜນການ Free Trial ປະກອບມີ {n} ຜະລິດຕະພັນໃນທັງຫມົດ. ຜະລິດຕະພັນທີ່ທ່ານລຶບຍັງນັບ. ອັບເກຣດເພື່ອເພີ່ມຕື່ມ.",
+    "The Free Trial includes {n} sales in all. Upgrade to keep selling.": "ແຜນການ Free Trial ປະກອບມີການຂາຍ {n} ໃນທັງຫມົດ. ຍົກລະດັບເພື່ອສືບຕໍ່ຂາຍ.",
+    "The Free Trial allows up to {n} product photos. Upgrade to add more.": "ແຜນການ Free Trial ອະນຸຍາດໃຫ້ເຖິງ {n} ຮູບຜະລິດຕະພັນ. ອັບເກຣດເພື່ອເພີ່ມຕື່ມ.",
+    "The Free Trial allows {n} parked sale at a time. Upgrade to park more.": "ແຜນ Free Trial ອະນຸຍາດໃຫ້ພັກການຂາຍໄດ້ {n} ລາຍການໃນເວລາດຽວ. ອັບເກຣດເພື່ອພັກໄດ້ຫຼາຍຂຶ້ນ.",
+    "The Free Trial allows up to {n} customers with open debts. Upgrade to add more.": "ແຜນການ Free Trial ອະນຸຍາດໃຫ້ເຖິງ {n} ລູກຄ້າທີ່ມີຫນີ້ສິນເປີດ. ອັບເກຣດເພື່ອເພີ່ມຕື່ມ.",
+    "The Free Trial includes {p} products and {s} sales in all.": "ແຜນການ Free Trial ປະກອບມີຜະລິດຕະພັນ {p} ແລະການຂາຍ {s} ທັງຫມົດ.",
+    "Sign in again to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ເຂົ້າສູ່ລະບົບອີກຄັ້ງເພື່ອຮັກສາແຜນຄລາວຂອງທ່ານ. ຈົນກ່ວານັ້ນ, ທ່ານມີຂອບເຂດຈໍາກັດແຜນການ Free Trial. ຂໍ້ມູນຂອງທ່ານປອດໄພ.",
+    "Connect to the internet to keep your cloud plan. Until then you have the Free Trial limits. Your data is safe.": "ເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອຮັກສາແຜນຄລາວຂອງທ່ານ. ຈົນກ່ວານັ້ນ, ທ່ານມີຂອບເຂດຈໍາກັດແຜນການ Free Trial. ຂໍ້ມູນຂອງທ່ານປອດໄພ.",
+    "Free Trial: {s} sales and {p} products left": "Free Trial: ຂາຍ {s} ແລະ {p} ຜະລິດຕະພັນຍັງເຫຼືອ",
+    "Sign in with Google or your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "ເຂົ້າສູ່ລະບົບດ້ວຍ Google ຫຼືອີເມວຂອງທ່ານເພື່ອເພີ່ມຜະລິດຕະພັນ ແລະຂາຍ. ມັນບໍ່ເສຍຄ່າ; ແຜນການ Free Trial ປະກອບມີຜະລິດຕະພັນ {p} ແລະການຂາຍ {s}.",
+    "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ທຸກໆແຜນຕ້ອງການບັນຊີທີ່ເຂົ້າສູ່ລະບົບ, Free Trial ຄືກັນ. ມັນຮັກສາແຜນການແລະຂໍ້ຈໍາກັດຂອງມັນໄວ້ກັບທ່ານ.",
+    "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ຂໍ້ມູນຂອງທ່ານມີຢູ່ໃນໂທລະສັບນີ້ເທົ່ານັ້ນ. ຖ້າບໍ່ມີການສຳຮອງ, ທ່ານຈະສູນເສຍມັນ ຖ້າທ່ານລຶບຂໍ້ມູນແອັບ, ຖອນການຕິດຕັ້ງແອັບ ຫຼື ເຮັດໂທລະສັບເສຍ.",
+    "See all features": "ເບິ່ງຄຸນສົມບັດທັງໝົດ",
+    "Not included": "ບໍ່ລວມ"
   }
 }
