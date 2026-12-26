@@ -1697,6 +1697,12 @@
     "Earrings": "Fülbevalók",
     "Bangles": "Karperecek",
     "Pendants": "Medálok",
-    "Silver": "Ezüst"
+    "Silver": "Ezüst",
+    "Always show camera": "Kamera megjelenítése mindig",
+    "Always hide camera": "Kamera elrejtése mindig",
+    "Camera when opening Sell": "Kamera az Eladás megnyitásakor",
+    "Play a sound after a sale": "Hang lejátszása eladás után",
+    "Vibrate after a sale": "Rezgés eladás után",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Nem biztos benne, melyik csomag illik a vállalkozásához? Segítünk összehasonlítani a funkciókat és a költségeket."
   }
 }

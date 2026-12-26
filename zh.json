@@ -1697,6 +1697,12 @@
     "Earrings": "耳环",
     "Bangles": "手镯",
     "Pendants": "吊坠",
-    "Silver": "银饰"
+    "Silver": "银饰",
+    "Always show camera": "始终显示相机",
+    "Always hide camera": "始终隐藏相机",
+    "Camera when opening Sell": "打开收银时的相机",
+    "Play a sound after a sale": "销售后播放声音",
+    "Vibrate after a sale": "销售后振动",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "不确定哪个方案适合您的生意？我们可以帮您比较功能和费用。"
   }
 }

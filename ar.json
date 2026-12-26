@@ -1697,6 +1697,12 @@
     "Earrings": "أقراط",
     "Bangles": "أساور",
     "Pendants": "دلايات",
-    "Silver": "فضة"
+    "Silver": "فضة",
+    "Always show camera": "إظهار الكاميرا دائماً",
+    "Always hide camera": "إخفاء الكاميرا دائماً",
+    "Camera when opening Sell": "الكاميرا عند فتح البيع",
+    "Play a sound after a sale": "تشغيل صوت بعد البيع",
+    "Vibrate after a sale": "اهتزاز بعد البيع",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "لست متأكداً من الخطة المناسبة لنشاطك التجاري؟ يمكننا مساعدتك في مقارنة الميزات والتكاليف."
   }
 }

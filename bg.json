@@ -1697,6 +1697,12 @@
     "Earrings": "Обеци",
     "Bangles": "Гривни",
     "Pendants": "Висулки",
-    "Silver": "Сребро"
+    "Silver": "Сребро",
+    "Always show camera": "Винаги показвай камерата",
+    "Always hide camera": "Винаги скривай камерата",
+    "Camera when opening Sell": "Камера при отваряне на Продажба",
+    "Play a sound after a sale": "Звук след продажба",
+    "Vibrate after a sale": "Вибриране след продажба",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Не сте сигурни кой план е подходящ за вашия бизнес? Можем да ви помогнем да сравните функциите и цените."
   }
 }

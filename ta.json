@@ -1697,6 +1697,12 @@
     "Earrings": "காதணிகள்",
     "Bangles": "வளையல்கள்",
     "Pendants": "பதக்கங்கள்",
-    "Silver": "வெள்ளி"
+    "Silver": "வெள்ளி",
+    "Always show camera": "கேமராவை எப்போதும் காட்டு",
+    "Always hide camera": "கேமராவை எப்போதும் மறை",
+    "Camera when opening Sell": "விற்பனை திறக்கும்போது கேமரா",
+    "Play a sound after a sale": "விற்பனைக்குப் பின் ஒலி",
+    "Vibrate after a sale": "விற்பனைக்குப் பின் அதிர்வு",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "உங்கள் வணிகத்திற்கு எந்தத் திட்டம் பொருந்தும் என்று உறுதியாகத் தெரியவில்லையா? அம்சங்களையும் செலவுகளையும் ஒப்பிட நாங்கள் உதவுவோம்."
   }
 }

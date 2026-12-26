@@ -1697,6 +1697,12 @@
     "Earrings": "Серьги",
     "Bangles": "Браслеты",
     "Pendants": "Подвески",
-    "Silver": "Серебро"
+    "Silver": "Серебро",
+    "Always show camera": "Всегда показывать камеру",
+    "Always hide camera": "Всегда скрывать камеру",
+    "Camera when opening Sell": "Камера при открытии продажи",
+    "Play a sound after a sale": "Воспроизводить звук после продажи",
+    "Vibrate after a sale": "Вибрация после продажи",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Не уверены, какой тариф подходит вашему бизнесу? Мы поможем сравнить возможности и стоимость."
   }
 }

@@ -1697,6 +1697,12 @@
     "Earrings": "Subang",
     "Bangles": "Gelang",
     "Pendants": "Loket",
-    "Silver": "Perak"
+    "Silver": "Perak",
+    "Always show camera": "Sentiasa tunjukkan kamera",
+    "Always hide camera": "Sentiasa sembunyikan kamera",
+    "Camera when opening Sell": "Kamera semasa membuka Jual",
+    "Play a sound after a sale": "Mainkan bunyi selepas jualan",
+    "Vibrate after a sale": "Bergetar selepas jualan",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Tidak pasti pelan mana yang sesuai untuk perniagaan anda? Kami boleh membantu anda membandingkan ciri dan kos."
   }
 }

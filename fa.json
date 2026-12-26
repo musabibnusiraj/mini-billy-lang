@@ -1697,6 +1697,12 @@
     "Earrings": "گوشواره",
     "Bangles": "النگو",
     "Pendants": "آویز",
-    "Silver": "نقره"
+    "Silver": "نقره",
+    "Always show camera": "همیشه دوربین را نشان بده",
+    "Always hide camera": "همیشه دوربین را مخفی کن",
+    "Camera when opening Sell": "دوربین هنگام باز کردن فروش",
+    "Play a sound after a sale": "پخش صدا پس از فروش",
+    "Vibrate after a sale": "لرزش پس از فروش",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "مطمئن نیستید کدام طرح برای کسب‌وکار شما مناسب است؟ می‌توانیم در مقایسه امکانات و هزینه‌ها به شما کمک کنیم."
   }
 }

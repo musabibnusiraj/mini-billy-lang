@@ -1697,6 +1697,12 @@
     "Earrings": "귀걸이",
     "Bangles": "뱅글",
     "Pendants": "펜던트",
-    "Silver": "은"
+    "Silver": "은",
+    "Always show camera": "카메라 항상 표시",
+    "Always hide camera": "카메라 항상 숨기기",
+    "Camera when opening Sell": "판매를 열 때 카메라",
+    "Play a sound after a sale": "판매 후 소리 재생",
+    "Vibrate after a sale": "판매 후 진동",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "어떤 요금제가 매장에 맞는지 잘 모르시겠나요? 기능과 비용을 비교하도록 도와드리겠습니다."
   }
 }

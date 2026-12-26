@@ -1697,6 +1697,12 @@
     "Earrings": "Завушніцы",
     "Bangles": "Бранзалеты",
     "Pendants": "Кулоны",
-    "Silver": "Срэбра"
+    "Silver": "Срэбра",
+    "Always show camera": "Заўсёды паказваць камеру",
+    "Always hide camera": "Заўсёды хаваць камеру",
+    "Camera when opening Sell": "Камера пры адкрыцці продажу",
+    "Play a sound after a sale": "Прайграваць гук пасля продажу",
+    "Vibrate after a sale": "Вібрацыя пасля продажу",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Не ўпэўнены, які план падыходзіць вашаму бізнесу? Мы дапаможам параўнаць магчымасці і кошт."
   }
 }

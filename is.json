@@ -1697,6 +1697,12 @@
     "Earrings": "Eyrnalokkar",
     "Bangles": "Armbönd",
     "Pendants": "Hengiskraut",
-    "Silver": "Silfur"
+    "Silver": "Silfur",
+    "Always show camera": "Sýna alltaf myndavél",
+    "Always hide camera": "Fela alltaf myndavél",
+    "Camera when opening Sell": "Myndavél þegar Selja er opnað",
+    "Play a sound after a sale": "Spila hljóð eftir sölu",
+    "Vibrate after a sale": "Titra eftir sölu",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ertu ekki viss um hvaða áskrift hentar fyrirtækinu þínu? Við getum hjálpað þér að bera saman eiginleika og kostnað."
   }
 }

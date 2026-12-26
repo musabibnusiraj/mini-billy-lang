@@ -1697,6 +1697,12 @@
     "Earrings": "နားကပ်များ",
     "Bangles": "လက်ကောက်များ",
     "Pendants": "လော့ကတ်များ",
-    "Silver": "ငွေထည်"
+    "Silver": "ငွေထည်",
+    "Always show camera": "ကင်မရာကို အမြဲပြပါ",
+    "Always hide camera": "ကင်မရာကို အမြဲဖျောက်ပါ",
+    "Camera when opening Sell": "ရောင်းရန် ဖွင့်သောအခါ ကင်မရာ",
+    "Play a sound after a sale": "ရောင်းပြီးနောက် အသံဖွင့်ပါ",
+    "Vibrate after a sale": "ရောင်းပြီးနောက် တုန်ခါပါ",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "သင့်လုပ်ငန်းအတွက် ဘယ်အစီအစဉ် သင့်တော်မှန်း မသေချာဘူးလား။ လုပ်ဆောင်ချက်များနှင့် ကုန်ကျစရိတ်များကို နှိုင်းယှဉ်ရာတွင် ကျွန်ုပ်တို့ ကူညီနိုင်ပါသည်။"
   }
 }

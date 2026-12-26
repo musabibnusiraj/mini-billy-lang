@@ -1697,6 +1697,12 @@
     "Earrings": "Auskarai",
     "Bangles": "Apyrankės",
     "Pendants": "Pakabukai",
-    "Silver": "Sidabras"
+    "Silver": "Sidabras",
+    "Always show camera": "Visada rodyti fotoaparatą",
+    "Always hide camera": "Visada slėpti fotoaparatą",
+    "Camera when opening Sell": "Fotoaparatas atidarius pardavimą",
+    "Play a sound after a sale": "Paleisti garsą po pardavimo",
+    "Vibrate after a sale": "Vibruoti po pardavimo",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Nežinote, kuris planas tinka jūsų verslui? Galime padėti palyginti funkcijas ir kainas."
   }
 }

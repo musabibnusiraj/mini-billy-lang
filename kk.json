@@ -1697,6 +1697,12 @@
     "Earrings": "Сырғалар",
     "Bangles": "Білезіктер",
     "Pendants": "Кулондар",
-    "Silver": "Күміс"
+    "Silver": "Күміс",
+    "Always show camera": "Камераны әрқашан көрсету",
+    "Always hide camera": "Камераны әрқашан жасыру",
+    "Camera when opening Sell": "Сату ашылғандағы камера",
+    "Play a sound after a sale": "Сатудан кейін дыбыс ойнату",
+    "Vibrate after a sale": "Сатудан кейін діріл",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Бизнесіңізге қай жоспар сәйкес келетінін білмейсіз бе? Мүмкіндіктер мен бағаларды салыстыруға көмектесе аламыз."
   }
 }

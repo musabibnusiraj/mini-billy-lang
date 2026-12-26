@@ -1697,6 +1697,12 @@
     "Earrings": "Siutinut pinnersaatit",
     "Bangles": "Tajat",
     "Pendants": "Ujamimmut nivinngartakkat",
-    "Silver": "Sølvi"
+    "Silver": "Sølvi",
+    "Always show camera": "Kamera takutittuaruk",
+    "Always hide camera": "Kamera toqqortuaruk",
+    "Camera when opening Sell": "Tuniniarneq ammarneqarpat kamera",
+    "Play a sound after a sale": "Tunisaqareernermi nipi atoruk",
+    "Vibrate after a sale": "Tunisaqareernermi vibrer",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Pilersaarut sorleq suliffinnut naleqqunnersoq nalornissutigaajuk? Atugassat akiilu assersuunnissaannut ikiorsinnaavatsigit."
   }
 }

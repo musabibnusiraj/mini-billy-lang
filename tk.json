@@ -1697,6 +1697,12 @@
     "Earrings": "Gulakhalkalar",
     "Bangles": "Bilezikler",
     "Pendants": "Kulonlar",
-    "Silver": "Kümüş"
+    "Silver": "Kümüş",
+    "Always show camera": "Kamerany hemişe görkez",
+    "Always hide camera": "Kamerany hemişe gizle",
+    "Camera when opening Sell": "Satuw açylanda kamera",
+    "Play a sound after a sale": "Satuwdan soň ses çykar",
+    "Vibrate after a sale": "Satuwdan soň titre",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Haýsy meýilnamanyň işiňize laýykdygyny bilmeýärsiňizmi? Mümkinçilikleri we çykdajylary deňeşdirmäge kömek edip bileris."
   }
 }

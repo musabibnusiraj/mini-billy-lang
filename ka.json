@@ -1697,6 +1697,12 @@
     "Earrings": "საყურეები",
     "Bangles": "სამაჯურები",
     "Pendants": "კულონები",
-    "Silver": "ვერცხლი"
+    "Silver": "ვერცხლი",
+    "Always show camera": "კამერის ყოველთვის ჩვენება",
+    "Always hide camera": "კამერის ყოველთვის დამალვა",
+    "Camera when opening Sell": "კამერა გაყიდვის გახსნისას",
+    "Play a sound after a sale": "ხმის დაკვრა გაყიდვის შემდეგ",
+    "Vibrate after a sale": "ვიბრაცია გაყიდვის შემდეგ",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "არ ხართ დარწმუნებული, რომელი გეგმა შეეფერება თქვენს ბიზნესს? დაგეხმარებით ფუნქციებისა და ფასების შედარებაში."
   }
 }

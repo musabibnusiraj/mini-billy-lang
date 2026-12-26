@@ -1697,6 +1697,12 @@
     "Earrings": "ต่างหู",
     "Bangles": "กำไล",
     "Pendants": "จี้",
-    "Silver": "เครื่องเงิน"
+    "Silver": "เครื่องเงิน",
+    "Always show camera": "แสดงกล้องเสมอ",
+    "Always hide camera": "ซ่อนกล้องเสมอ",
+    "Camera when opening Sell": "กล้องเมื่อเปิดหน้าขาย",
+    "Play a sound after a sale": "เล่นเสียงหลังการขาย",
+    "Vibrate after a sale": "สั่นหลังการขาย",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ไม่แน่ใจว่าแพ็กเกจไหนเหมาะกับธุรกิจของคุณ? เราช่วยคุณเปรียบเทียบฟีเจอร์และค่าใช้จ่ายได้"
   }
 }

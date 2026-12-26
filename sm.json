@@ -1697,6 +1697,12 @@
     "Earrings": "Tautaliga",
     "Bangles": "Taulima",
     "Pendants": "Tautau asoa",
-    "Silver": "Siliva"
+    "Silver": "Siliva",
+    "Always show camera": "Fa'aali pea le meapueata",
+    "Always hide camera": "Natia pea le meapueata",
+    "Camera when opening Sell": "Meapueata pe a tatala le Fa'atau atu",
+    "Play a sound after a sale": "Ta'alo se leo pe a uma se fa'atauga",
+    "Vibrate after a sale": "Tetete pe a uma se fa'atauga",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "E te le o mautinoa po o le a le fuafuaga e fetaui ma lau pisinisi? E mafai ona matou fesoasoani ia te oe e fa'atusatusa foliga ma tau."
   }
 }

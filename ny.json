@@ -1697,6 +1697,12 @@
     "Earrings": "Ndolo",
     "Bangles": "Zibangili",
     "Pendants": "Zolendewera za m'khosi",
-    "Silver": "Siliva"
+    "Silver": "Siliva",
+    "Always show camera": "Onetsani kamera nthawi zonse",
+    "Always hide camera": "Bisani kamera nthawi zonse",
+    "Camera when opening Sell": "Kamera potsegula Gulitsani",
+    "Play a sound after a sale": "Sewerani phokoso pambuyo pogulitsa",
+    "Vibrate after a sale": "Kunjenjemera pambuyo pogulitsa",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Simukudziwa kuti ndi pulani iti yoyenera bizinesi yanu? Titha kukuthandizani kufananiza zinthu ndi mitengo."
   }
 }

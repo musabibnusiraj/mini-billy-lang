@@ -1697,6 +1697,12 @@
     "Earrings": "غوږوالۍ",
     "Bangles": "بنګړي",
     "Pendants": "لاکټونه",
-    "Silver": "سپین زر"
+    "Silver": "سپین زر",
+    "Always show camera": "کیمره تل وښایئ",
+    "Always hide camera": "کیمره تل پټه کړئ",
+    "Camera when opening Sell": "د پلورلو پرانیستلو پر مهال کیمره",
+    "Play a sound after a sale": "له خرڅلاو وروسته غږ وکړئ",
+    "Vibrate after a sale": "له خرڅلاو وروسته وایبریټ",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ډاډه نه یاست چې کوم پلان ستاسو سوداګرۍ ته مناسب دی؟ موږ کولی شو د ځانګړتیاوو او لګښتونو په پرتله کولو کې مرسته وکړو."
   }
 }

@@ -1697,6 +1697,12 @@
     "Earrings": "Rinri warkukuna",
     "Bangles": "Maki watanakuna",
     "Pendants": "Warkunakuna",
-    "Silver": "Qullqi"
+    "Silver": "Qullqi",
+    "Always show camera": "Camarata sapa kuti rikuchiy",
+    "Always hide camera": "Camarata sapa kuti pakay",
+    "Camera when opening Sell": "Qhatuy kichasqa kaptin camara",
+    "Play a sound after a sale": "Venta ruwasqa kaptin uyariyta tocay",
+    "Vibrate after a sale": "Venta ruwasqa kaptin kuyuriy",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "¿Manachu yachanki mayqin plan negocioykipaq allin kasqanta? Yanapaykiku ruwanakunata chaninkunatawan tupachiyta."
   }
 }

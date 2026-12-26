@@ -1697,6 +1697,12 @@
     "Earrings": "Küpeler",
     "Bangles": "Bilezikler",
     "Pendants": "Kolye uçları",
-    "Silver": "Gümüş"
+    "Silver": "Gümüş",
+    "Always show camera": "Kamerayı her zaman göster",
+    "Always hide camera": "Kamerayı her zaman gizle",
+    "Camera when opening Sell": "Satış açılırken kamera",
+    "Play a sound after a sale": "Satıştan sonra ses çal",
+    "Vibrate after a sale": "Satıştan sonra titret",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Hangi planın işletmenize uygun olduğundan emin değil misiniz? Özellikleri ve maliyetleri karşılaştırmanıza yardımcı olabiliriz."
   }
 }

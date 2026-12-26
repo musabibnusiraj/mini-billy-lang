@@ -1697,6 +1697,12 @@
     "Earrings": "ຕຸ້ມຫູ",
     "Bangles": "ກຳໄລ",
     "Pendants": "ຈີ້",
-    "Silver": "ເງິນ"
+    "Silver": "ເງິນ",
+    "Always show camera": "ສະແດງກ້ອງຖ່າຍຮູບສະເໝີ",
+    "Always hide camera": "ເຊື່ອງກ້ອງຖ່າຍຮູບສະເໝີ",
+    "Camera when opening Sell": "ກ້ອງຖ່າຍຮູບເມື່ອເປີດການຂາຍ",
+    "Play a sound after a sale": "ຫຼິ້ນສຽງຫຼັງຈາກການຂາຍ",
+    "Vibrate after a sale": "ສັ່ນຫຼັງຈາກການຂາຍ",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ບໍ່ແນ່ໃຈວ່າແຜນໃດເໝາະກັບທຸລະກິດຂອງທ່ານ? ພວກເຮົາສາມາດຊ່ວຍທ່ານປຽບທຽບຄຸນສົມບັດ ແລະ ຄ່າໃຊ້ຈ່າຍ."
   }
 }

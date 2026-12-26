@@ -1697,6 +1697,12 @@
     "Earrings": "ކަންފަތު ގަހަނާ",
     "Bangles": "އުޅާ",
     "Pendants": "ޕެންޑަންޓް",
-    "Silver": "ރިހި"
+    "Silver": "ރިހި",
+    "Always show camera": "އަބަދުވެސް ކެމެރާ ދައްކާ",
+    "Always hide camera": "އަބަދުވެސް ކެމެރާ ފޮރުވާ",
+    "Camera when opening Sell": "ވިއްކުން ހުޅުވާއިރު ކެމެރާ",
+    "Play a sound after a sale": "ވިއްކުމަށްފަހު އަޑެއް ޖައްސާ",
+    "Vibrate after a sale": "ވިއްކުމަށްފަހު ވައިބްރޭޓް ކުރޭ",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ތިޔަ ވިޔަފާރިއާ ގުޅޭ ޕްލޭނަކީ ކޮބައިކަން ޔަޤީނެއް ނޫންތަ؟ ފީޗަރތަކާއި އަގުތައް އަޅާކިޔަން އަހަރެމެންނަށް އެހީވެދެވޭނެ."
   }
 }

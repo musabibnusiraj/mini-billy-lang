@@ -1697,6 +1697,12 @@
     "Earrings": "Belarritakoak",
     "Bangles": "Eskumuturrekoak",
     "Pendants": "Zintzilikarioak",
-    "Silver": "Zilarra"
+    "Silver": "Zilarra",
+    "Always show camera": "Erakutsi beti kamera",
+    "Always hide camera": "Ezkutatu beti kamera",
+    "Camera when opening Sell": "Kamera Saldu irekitzean",
+    "Play a sound after a sale": "Erreproduzitu soinu bat salmenta baten ondoren",
+    "Vibrate after a sale": "Bibratu salmenta baten ondoren",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ez dakizu zein plan datorkion ondo zure negozioari? Eginbideak eta kostuak alderatzen lagun diezazukegu."
   }
 }

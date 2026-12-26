@@ -1697,6 +1697,12 @@
     "Earrings": "কানের দুল",
     "Bangles": "চুড়ি",
     "Pendants": "লকেট",
-    "Silver": "রুপা"
+    "Silver": "রুপা",
+    "Always show camera": "সবসময় ক্যামেরা দেখান",
+    "Always hide camera": "সবসময় ক্যামেরা লুকান",
+    "Camera when opening Sell": "বিক্রি খোলার সময় ক্যামেরা",
+    "Play a sound after a sale": "বিক্রির পর শব্দ বাজান",
+    "Vibrate after a sale": "বিক্রির পর ভাইব্রেট করুন",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "আপনার ব্যবসার জন্য কোন প্ল্যানটি উপযুক্ত তা নিশ্চিত নন? আমরা ফিচার ও খরচ তুলনা করতে সাহায্য করতে পারি।"
   }
 }

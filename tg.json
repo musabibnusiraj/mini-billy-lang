@@ -1697,6 +1697,12 @@
     "Earrings": "Гӯшвораҳо",
     "Bangles": "Дастпонаҳо",
     "Pendants": "Овезаҳо",
-    "Silver": "Нуқра"
+    "Silver": "Нуқра",
+    "Always show camera": "Камераро ҳамеша нишон додан",
+    "Always hide camera": "Камераро ҳамеша пинҳон кардан",
+    "Camera when opening Sell": "Камера ҳангоми кушодани Фурӯш",
+    "Play a sound after a sale": "Пас аз фурӯш садо баровардан",
+    "Vibrate after a sale": "Пас аз фурӯш ларзидан",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Намедонед, ки кадом нақша ба тиҷорати шумо мувофиқ аст? Мо метавонем дар муқоисаи имкониятҳо ва хароҷот кӯмак кунем."
   }
 }

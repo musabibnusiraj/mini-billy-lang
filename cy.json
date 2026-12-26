@@ -1697,6 +1697,12 @@
     "Earrings": "Clustdlysau",
     "Bangles": "Breichledau",
     "Pendants": "Tlysau crog",
-    "Silver": "Arian"
+    "Silver": "Arian",
+    "Always show camera": "Dangos y camera bob amser",
+    "Always hide camera": "Cuddio'r camera bob amser",
+    "Camera when opening Sell": "Camera wrth agor Gwerthu",
+    "Play a sound after a sale": "Chwarae sain ar ôl gwerthiant",
+    "Vibrate after a sale": "Dirgrynu ar ôl gwerthiant",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ddim yn siŵr pa gynllun sy'n addas i'ch busnes? Gallwn eich helpu i gymharu nodweddion a chostau."
   }
 }

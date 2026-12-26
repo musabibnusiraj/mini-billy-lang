@@ -1697,6 +1697,12 @@
     "Earrings": "עגילים",
     "Bangles": "צמידים",
     "Pendants": "תליונים",
-    "Silver": "כסף"
+    "Silver": "כסף",
+    "Always show camera": "הצג תמיד את המצלמה",
+    "Always hide camera": "הסתר תמיד את המצלמה",
+    "Camera when opening Sell": "מצלמה בפתיחת מכירה",
+    "Play a sound after a sale": "השמע צליל לאחר מכירה",
+    "Vibrate after a sale": "רטט לאחר מכירה",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "לא בטוחים איזו תוכנית מתאימה לעסק שלכם? נוכל לעזור לכם להשוות תכונות ועלויות."
   }
 }

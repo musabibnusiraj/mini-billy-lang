@@ -1697,6 +1697,12 @@
     "Earrings": "Amacici",
     "Bangles": "Amasongo",
     "Pendants": "Izengezo zomgexo",
-    "Silver": "Isiliva"
+    "Silver": "Isiliva",
+    "Always show camera": "Bonisa ikhamera njalo",
+    "Always hide camera": "Fihla ikhamera njalo",
+    "Camera when opening Sell": "Ikhamera uma kuvulwa Thengisa",
+    "Play a sound after a sale": "Dlala umsindo ngemva kokuthengisa",
+    "Vibrate after a sale": "Dlidliza ngemva kokuthengisa",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Awuqiniseki ukuthi yiluphi uhlelo olufanele ibhizinisi lakho? Singakusiza uqhathanise izici nezindleko."
   }
 }

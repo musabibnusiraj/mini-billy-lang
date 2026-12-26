@@ -1697,6 +1697,12 @@
     "Earrings": "Náušnice",
     "Bangles": "Náramky",
     "Pendants": "Přívěsky",
-    "Silver": "Stříbro"
+    "Silver": "Stříbro",
+    "Always show camera": "Vždy zobrazit fotoaparát",
+    "Always hide camera": "Vždy skrýt fotoaparát",
+    "Camera when opening Sell": "Fotoaparát při otevření prodeje",
+    "Play a sound after a sale": "Po prodeji přehrát zvuk",
+    "Vibrate after a sale": "Po prodeji zavibrovat",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Nejste si jisti, který tarif se hodí pro vaši firmu? Pomůžeme vám porovnat funkce a ceny."
   }
 }

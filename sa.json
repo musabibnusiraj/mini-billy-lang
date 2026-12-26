@@ -1697,6 +1697,12 @@
     "Earrings": "कर्णाभरणानि",
     "Bangles": "कङ्कणानि",
     "Pendants": "लम्बकानि",
-    "Silver": "रजतम्"
+    "Silver": "रजतम्",
+    "Always show camera": "सदा कॅमेरां दर्शयन्तु",
+    "Always hide camera": "सदा कॅमेरां गोपयन्तु",
+    "Camera when opening Sell": "विक्रयणस्य उद्घाटने कॅमेरा",
+    "Play a sound after a sale": "विक्रयानन्तरं ध्वनिं वादयन्तु",
+    "Vibrate after a sale": "विक्रयानन्तरं स्पन्दनं कुर्वन्तु",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "भवतः व्यवसायाय का योजना योग्या इति न निश्चितम्? वयं विशेषतानां मूल्यानां च तुलनायां साहाय्यं कर्तुं शक्नुमः।"
   }
 }

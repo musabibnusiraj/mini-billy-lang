@@ -1697,6 +1697,12 @@
     "Earrings": "Brincos",
     "Bangles": "Pulseiras",
     "Pendants": "Pingentes",
-    "Silver": "Prata"
+    "Silver": "Prata",
+    "Always show camera": "Sempre mostrar a câmera",
+    "Always hide camera": "Sempre ocultar a câmera",
+    "Camera when opening Sell": "Câmera ao abrir Vender",
+    "Play a sound after a sale": "Tocar um som após uma venda",
+    "Vibrate after a sale": "Vibrar após uma venda",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Não sabe qual plano combina com o seu negócio? Podemos ajudar você a comparar recursos e custos."
   }
 }

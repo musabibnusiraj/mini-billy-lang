@@ -1697,6 +1697,12 @@
     "Earrings": "Earringen",
     "Bangles": "Earmbannen",
     "Pendants": "Hingers",
-    "Silver": "Sulver"
+    "Silver": "Sulver",
+    "Always show camera": "Kamera altyd sjen litte",
+    "Always hide camera": "Kamera altyd ferbergje",
+    "Camera when opening Sell": "Kamera by it iepenjen fan Ferkeapje",
+    "Play a sound after a sale": "Spylje in lûd nei in ferkeap",
+    "Vibrate after a sale": "Trilje nei in ferkeap",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Net wis hokker plan by jo bedriuw past? Wy kinne jo helpe om funksjes en kosten te fergelykjen."
   }
 }

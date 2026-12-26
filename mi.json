@@ -1697,6 +1697,12 @@
     "Earrings": "Ngā whakakai",
     "Bangles": "Ngā poroporo",
     "Pendants": "Ngā tautau",
-    "Silver": "Hiriwa"
+    "Silver": "Hiriwa",
+    "Always show camera": "Whakaatuhia te kāmera i ngā wā katoa",
+    "Always hide camera": "Hunaia te kāmera i ngā wā katoa",
+    "Camera when opening Sell": "Te kāmera ina tuwhera a Hoko atu",
+    "Play a sound after a sale": "Whakatangihia he oro i muri i te hokonga",
+    "Vibrate after a sale": "Wiri i muri i te hokonga",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Kāore i te tino mōhio ko tēhea mahere e pai ana mō tō pakihi? Ka taea e mātou te āwhina i a koe ki te whakataurite i ngā āhuatanga me ngā utu."
   }
 }

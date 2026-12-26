@@ -1697,6 +1697,12 @@
     "Earrings": "イヤリング",
     "Bangles": "バングル",
     "Pendants": "ペンダント",
-    "Silver": "シルバー"
+    "Silver": "シルバー",
+    "Always show camera": "カメラを常に表示",
+    "Always hide camera": "カメラを常に隠す",
+    "Camera when opening Sell": "販売を開いたときのカメラ",
+    "Play a sound after a sale": "販売後に音を鳴らす",
+    "Vibrate after a sale": "販売後に振動する",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "どのプランがお店に合うか迷っていませんか？機能と料金の比較をお手伝いします。"
   }
 }

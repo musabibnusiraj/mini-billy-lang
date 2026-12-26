@@ -1697,6 +1697,12 @@
     "Earrings": "Pendientes",
     "Bangles": "Brazaletes",
     "Pendants": "Colgantes",
-    "Silver": "Plata"
+    "Silver": "Plata",
+    "Always show camera": "Mostrar siempre la cámara",
+    "Always hide camera": "Ocultar siempre la cámara",
+    "Camera when opening Sell": "Cámara al abrir Vender",
+    "Play a sound after a sale": "Reproducir un sonido después de una venta",
+    "Vibrate after a sale": "Vibrar después de una venta",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "¿No sabe qué plan se adapta a su negocio? Podemos ayudarle a comparar funciones y costos."
   }
 }

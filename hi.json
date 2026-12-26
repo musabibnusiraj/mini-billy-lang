@@ -1697,6 +1697,12 @@
     "Earrings": "कान की बालियाँ",
     "Bangles": "चूड़ियाँ",
     "Pendants": "पेंडेंट",
-    "Silver": "चाँदी"
+    "Silver": "चाँदी",
+    "Always show camera": "हमेशा कैमरा दिखाएँ",
+    "Always hide camera": "हमेशा कैमरा छिपाएँ",
+    "Camera when opening Sell": "बेचें खोलने पर कैमरा",
+    "Play a sound after a sale": "बिक्री के बाद ध्वनि बजाएँ",
+    "Vibrate after a sale": "बिक्री के बाद कंपन करें",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "पक्का नहीं कि आपके व्यवसाय के लिए कौन सा प्लान सही है? हम सुविधाओं और लागत की तुलना करने में आपकी मदद कर सकते हैं।"
   }
 }

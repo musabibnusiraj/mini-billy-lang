@@ -1697,6 +1697,12 @@
     "Earrings": "Sirgʻalar",
     "Bangles": "Bilaguzuklar",
     "Pendants": "Kulonlar",
-    "Silver": "Kumush"
+    "Silver": "Kumush",
+    "Always show camera": "Kamerani doim ko'rsatish",
+    "Always hide camera": "Kamerani doim yashirish",
+    "Camera when opening Sell": "Sotish ochilganda kamera",
+    "Play a sound after a sale": "Sotuvdan keyin ovoz chalish",
+    "Vibrate after a sale": "Sotuvdan keyin tebranish",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Qaysi tarif biznesingizga mos kelishini bilmayapsizmi? Imkoniyatlar va narxlarni solishtirishga yordam bera olamiz."
   }
 }

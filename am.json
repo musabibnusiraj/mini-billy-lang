@@ -1697,6 +1697,12 @@
     "Earrings": "የጆሮ ጌጦች",
     "Bangles": "አምባሮች",
     "Pendants": "የአንገት ጌጥ ተንጠልጣዮች",
-    "Silver": "ብር"
+    "Silver": "ብር",
+    "Always show camera": "ካሜራን ሁልጊዜ አሳይ",
+    "Always hide camera": "ካሜራን ሁልጊዜ ደብቅ",
+    "Camera when opening Sell": "መሸጥ ሲከፈት ካሜራ",
+    "Play a sound after a sale": "ከሽያጭ በኋላ ድምጽ አጫውት",
+    "Vibrate after a sale": "ከሽያጭ በኋላ ንዘር",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "የትኛው ዕቅድ ለንግድዎ እንደሚስማማ እርግጠኛ አይደሉም? ባህሪያትንና ወጪዎችን ለማወዳደር ልንረዳዎ እንችላለን።"
   }
 }

@@ -1697,6 +1697,12 @@
     "Earrings": "Hereni",
     "Bangles": "Bangili",
     "Pendants": "Vidani",
-    "Silver": "Fedha"
+    "Silver": "Fedha",
+    "Always show camera": "Onyesha kamera kila wakati",
+    "Always hide camera": "Ficha kamera kila wakati",
+    "Camera when opening Sell": "Kamera unapofungua Uza",
+    "Play a sound after a sale": "Cheza sauti baada ya mauzo",
+    "Vibrate after a sale": "Tetema baada ya mauzo",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Huna uhakika ni mpango gani unafaa biashara yako? Tunaweza kukusaidia kulinganisha vipengele na gharama."
   }
 }

@@ -1697,6 +1697,12 @@
     "Earrings": "Ki shohshkor",
     "Bangles": "Ki khadu",
     "Pendants": "Ki pendant",
-    "Silver": "Rupa"
+    "Silver": "Rupa",
+    "Always show camera": "Pyni beit ia ka kamera",
+    "Always hide camera": "Burieh beit ia ka kamera",
+    "Camera when opening Sell": "Ka kamera haba plie ia ka Die",
+    "Play a sound after a sale": "Pynmih sur hadien ka jingdie",
+    "Vibrate after a sale": "Ka jingkhih hadien ka jingdie",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ngam thikna kano ka plan ba biang na ka bynta ka khaii jong phi? Ngi lah ban iarap ia phi ban ianujor ia ki features bad ki dor."
   }
 }

@@ -1697,6 +1697,12 @@
     "Earrings": "Kõrvarõngad",
     "Bangles": "Käevõrud",
     "Pendants": "Ripatsid",
-    "Silver": "Hõbe"
+    "Silver": "Hõbe",
+    "Always show camera": "Näita kaamerat alati",
+    "Always hide camera": "Peida kaamera alati",
+    "Camera when opening Sell": "Kaamera müügi avamisel",
+    "Play a sound after a sale": "Esita heli pärast müüki",
+    "Vibrate after a sale": "Vibreeri pärast müüki",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Pole kindel, milline pakett teie ettevõttele sobib? Aitame teil funktsioone ja hindu võrrelda."
   }
 }

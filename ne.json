@@ -1697,6 +1697,12 @@
     "Earrings": "कानका टप",
     "Bangles": "चुरा",
     "Pendants": "लकेट",
-    "Silver": "चाँदी"
+    "Silver": "चाँदी",
+    "Always show camera": "सधैं क्यामेरा देखाउनुहोस्",
+    "Always hide camera": "सधैं क्यामेरा लुकाउनुहोस्",
+    "Camera when opening Sell": "बिक्री खोल्दा क्यामेरा",
+    "Play a sound after a sale": "बिक्री पछि आवाज बजाउनुहोस्",
+    "Vibrate after a sale": "बिक्री पछि कम्पन",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "तपाईंको व्यवसायलाई कुन प्लान उपयुक्त छ निश्चित हुनुहुन्न? हामी सुविधा र लागत तुलना गर्न मद्दत गर्न सक्छौं।"
   }
 }

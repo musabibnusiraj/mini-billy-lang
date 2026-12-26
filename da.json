@@ -1697,6 +1697,12 @@
     "Earrings": "Øreringe",
     "Bangles": "Armringe",
     "Pendants": "Vedhæng",
-    "Silver": "Sølv"
+    "Silver": "Sølv",
+    "Always show camera": "Vis altid kamera",
+    "Always hide camera": "Skjul altid kamera",
+    "Camera when opening Sell": "Kamera ved åbning af Sælg",
+    "Play a sound after a sale": "Afspil en lyd efter et salg",
+    "Vibrate after a sale": "Vibrer efter et salg",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Er du i tvivl om, hvilken plan der passer til din virksomhed? Vi kan hjælpe dig med at sammenligne funktioner og priser."
   }
 }

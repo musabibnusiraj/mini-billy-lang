@@ -1697,6 +1697,12 @@
     "Earrings": "Oyraringar",
     "Bangles": "Armringar",
     "Pendants": "Hálsprýði",
-    "Silver": "Silvur"
+    "Silver": "Silvur",
+    "Always show camera": "Vís altíð myndatól",
+    "Always hide camera": "Goym altíð myndatól",
+    "Camera when opening Sell": "Myndatól tá Selja verður opnað",
+    "Play a sound after a sale": "Spæl eitt ljóð eftir eina sølu",
+    "Vibrate after a sale": "Vibrera eftir eina sølu",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ikki vís/ur í, hvør ætlan hóskar til tína fyritøku? Vit kunnu hjálpa tær at samanbera hentleikar og prísir."
   }
 }

@@ -1697,6 +1697,12 @@
     "Earrings": "Bông tai",
     "Bangles": "Vòng tay",
     "Pendants": "Mặt dây chuyền",
-    "Silver": "Bạc"
+    "Silver": "Bạc",
+    "Always show camera": "Luôn hiện máy ảnh",
+    "Always hide camera": "Luôn ẩn máy ảnh",
+    "Camera when opening Sell": "Máy ảnh khi mở Bán",
+    "Play a sound after a sale": "Phát âm thanh sau khi bán",
+    "Vibrate after a sale": "Rung sau khi bán",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Bạn chưa chắc gói nào phù hợp với cửa hàng của mình? Chúng tôi có thể giúp bạn so sánh tính năng và chi phí."
   }
 }

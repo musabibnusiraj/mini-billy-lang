@@ -1697,6 +1697,12 @@
     "Earrings": "Amaherena",
     "Bangles": "Ibikomo",
     "Pendants": "Udusharizo two mw'izosi",
-    "Silver": "Ifeza"
+    "Silver": "Ifeza",
+    "Always show camera": "Erekana kamera igihe cose",
+    "Always hide camera": "Hisha kamera igihe cose",
+    "Camera when opening Sell": "Kamera iyo wuguruye Gurisha",
+    "Play a sound after a sale": "Vuza ijwi inyuma yo kugurisha",
+    "Vibrate after a sale": "Guhungabana inyuma yo kugurisha",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ntuzi neza umugambi ukwiranye n'urudandaza rwawe? Turashobora kugufasha kugereranya ibikoresho n'ibiciro."
   }
 }

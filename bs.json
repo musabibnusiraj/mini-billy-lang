@@ -1697,6 +1697,12 @@
     "Earrings": "Naušnice",
     "Bangles": "Narukvice",
     "Pendants": "Privjesci",
-    "Silver": "Srebro"
+    "Silver": "Srebro",
+    "Always show camera": "Uvijek prikaži kameru",
+    "Always hide camera": "Uvijek sakrij kameru",
+    "Camera when opening Sell": "Kamera pri otvaranju prodaje",
+    "Play a sound after a sale": "Pusti zvuk nakon prodaje",
+    "Vibrate after a sale": "Vibracija nakon prodaje",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Niste sigurni koji plan odgovara vašem poslovanju? Možemo vam pomoći da uporedite funkcije i cijene."
   }
 }

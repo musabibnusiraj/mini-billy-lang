@@ -1697,6 +1697,12 @@
     "Earrings": "گوارە",
     "Bangles": "بازنە",
     "Pendants": "ئاوێزە",
-    "Silver": "زیو"
+    "Silver": "زیو",
+    "Always show camera": "هەمیشە کامێرا نیشان بدە",
+    "Always hide camera": "هەمیشە کامێرا بشارەوە",
+    "Camera when opening Sell": "کامێرا لە کاتی کردنەوەی فرۆشتن",
+    "Play a sound after a sale": "دوای فرۆشتن دەنگێک لێبدە",
+    "Vibrate after a sale": "دوای فرۆشتن لەرزین",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "دڵنیا نیت کام پلان بۆ کارەکەت گونجاوە؟ دەتوانین یارمەتیت بدەین لە بەراوردکردنی تایبەتمەندی و تێچووەکان."
   }
 }

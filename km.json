@@ -1697,6 +1697,12 @@
     "Earrings": "ក្រវិល",
     "Bangles": "កងដៃ",
     "Pendants": "បន្តោង",
-    "Silver": "ប្រាក់"
+    "Silver": "ប្រាក់",
+    "Always show camera": "បង្ហាញកាមេរ៉ាជានិច្ច",
+    "Always hide camera": "លាក់កាមេរ៉ាជានិច្ច",
+    "Camera when opening Sell": "កាមេរ៉ាពេលបើកការលក់",
+    "Play a sound after a sale": "ចាក់សំឡេងបន្ទាប់ពីការលក់",
+    "Vibrate after a sale": "ញ័របន្ទាប់ពីការលក់",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "មិនប្រាកដថាគម្រោងណាសមនឹងអាជីវកម្មរបស់អ្នក? យើងអាចជួយអ្នកប្រៀបធៀបមុខងារ និងតម្លៃ។"
   }
 }

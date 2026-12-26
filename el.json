@@ -1697,6 +1697,12 @@
     "Earrings": "Σκουλαρίκια",
     "Bangles": "Βραχιόλια",
     "Pendants": "Μενταγιόν",
-    "Silver": "Ασήμι"
+    "Silver": "Ασήμι",
+    "Always show camera": "Εμφάνιση κάμερας πάντα",
+    "Always hide camera": "Απόκρυψη κάμερας πάντα",
+    "Camera when opening Sell": "Κάμερα κατά το άνοιγμα της Πώλησης",
+    "Play a sound after a sale": "Αναπαραγωγή ήχου μετά από πώληση",
+    "Vibrate after a sale": "Δόνηση μετά από πώληση",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Δεν είστε σίγουροι ποιο πλάνο ταιριάζει στην επιχείρησή σας; Μπορούμε να σας βοηθήσουμε να συγκρίνετε λειτουργίες και κόστος."
   }
 }

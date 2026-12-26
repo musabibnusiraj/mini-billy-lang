@@ -1697,6 +1697,12 @@
     "Earrings": "Mga ariyos",
     "Bangles": "Mga pulseras",
     "Pendants": "Mga pendant",
-    "Silver": "Pilak"
+    "Silver": "Pilak",
+    "Always show camera": "Kanunay ipakita ang camera",
+    "Always hide camera": "Kanunay tagoa ang camera",
+    "Camera when opening Sell": "Camera sa pag-abli sa Ibaligya",
+    "Play a sound after a sale": "Pagpatugtog og tingog human sa baligya",
+    "Vibrate after a sale": "Pag-vibrate human sa baligya",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Dili sigurado kung unsang plano ang angay sa imong negosyo? Makatabang mi nimo sa pagtandi sa mga feature ug gasto."
   }
 }

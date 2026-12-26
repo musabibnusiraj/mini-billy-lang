@@ -1697,6 +1697,12 @@
     "Earrings": "कानक बाली",
     "Bangles": "चूड़ी",
     "Pendants": "लॉकेट",
-    "Silver": "चानी"
+    "Silver": "चानी",
+    "Always show camera": "सदिखन कैमरा देखाउ",
+    "Always hide camera": "सदिखन कैमरा छिपाउ",
+    "Camera when opening Sell": "बेचू खोलबा काल कैमरा",
+    "Play a sound after a sale": "बिक्री के बाद आवाज बजाउ",
+    "Vibrate after a sale": "बिक्री के बाद कंपन",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "अहाँक व्यवसाय लेल कोन प्लान ठीक अछि से पक्का नहि? हम सुविधा आ लागतक तुलना करबामे मदति कऽ सकैत छी।"
   }
 }

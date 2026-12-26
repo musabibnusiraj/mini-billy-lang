@@ -1697,6 +1697,12 @@
     "Earrings": "Arracades",
     "Bangles": "Braçalets",
     "Pendants": "Penjolls",
-    "Silver": "Plata"
+    "Silver": "Plata",
+    "Always show camera": "Mostra sempre la càmera",
+    "Always hide camera": "Amaga sempre la càmera",
+    "Camera when opening Sell": "Càmera en obrir Vendre",
+    "Play a sound after a sale": "Reprodueix un so després d'una venda",
+    "Vibrate after a sale": "Vibra després d'una venda",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "No saps quin pla s'adapta al teu negoci? Et podem ajudar a comparar funcions i costos."
   }
 }

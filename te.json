@@ -1697,6 +1697,12 @@
     "Earrings": "చెవిపోగులు",
     "Bangles": "గాజులు",
     "Pendants": "లాకెట్లు",
-    "Silver": "వెండి"
+    "Silver": "వెండి",
+    "Always show camera": "ఎల్లప్పుడూ కెమెరాను చూపు",
+    "Always hide camera": "ఎల్లప్పుడూ కెమెరాను దాచు",
+    "Camera when opening Sell": "అమ్మకం తెరిచినప్పుడు కెమెరా",
+    "Play a sound after a sale": "అమ్మకం తర్వాత ధ్వనిని ప్లే చేయండి",
+    "Vibrate after a sale": "అమ్మకం తర్వాత వైబ్రేట్ చేయండి",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "మీ వ్యాపారానికి ఏ ప్లాన్ సరిపోతుందో ఖచ్చితంగా తెలియదా? ఫీచర్లు మరియు ఖర్చులను పోల్చడంలో మేము సహాయం చేయగలము."
   }
 }

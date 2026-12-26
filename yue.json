@@ -1697,6 +1697,12 @@
     "Earrings": "耳環",
     "Bangles": "手鈪",
     "Pendants": "吊墜",
-    "Silver": "銀器"
+    "Silver": "銀器",
+    "Always show camera": "成日顯示相機",
+    "Always hide camera": "成日隱藏相機",
+    "Camera when opening Sell": "打開賣嘢嗰陣嘅相機",
+    "Play a sound after a sale": "賣完嘢播放聲音",
+    "Vibrate after a sale": "賣完嘢震動",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "唔肯定邊個計劃啱你盤生意？我哋可以幫你比較功能同收費。"
   }
 }

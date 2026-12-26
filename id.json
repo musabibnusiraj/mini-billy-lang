@@ -1697,6 +1697,12 @@
     "Earrings": "Anting",
     "Bangles": "Gelang",
     "Pendants": "Liontin",
-    "Silver": "Perak"
+    "Silver": "Perak",
+    "Always show camera": "Selalu tampilkan kamera",
+    "Always hide camera": "Selalu sembunyikan kamera",
+    "Camera when opening Sell": "Kamera saat membuka Jual",
+    "Play a sound after a sale": "Putar suara setelah penjualan",
+    "Vibrate after a sale": "Bergetar setelah penjualan",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Belum yakin paket mana yang cocok untuk bisnis Anda? Kami dapat membantu membandingkan fitur dan biaya."
   }
 }

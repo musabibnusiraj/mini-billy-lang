@@ -1697,6 +1697,12 @@
     "Earrings": "ھالقىلار",
     "Bangles": "بىلەزۈكلەر",
     "Pendants": "بويۇن ئېسىلمىلىرى",
-    "Silver": "كۈمۈش"
+    "Silver": "كۈمۈش",
+    "Always show camera": "كامېرانى ھەمىشە كۆرسەت",
+    "Always hide camera": "كامېرانى ھەمىشە يوشۇر",
+    "Camera when opening Sell": "سېتىش ئېچىلغاندىكى كامېرا",
+    "Play a sound after a sale": "سېتىشتىن كېيىن ئاۋاز قويۇش",
+    "Vibrate after a sale": "سېتىشتىن كېيىن تەۋرىنىش",
+    "Not sure which plan fits your business? We can help you compare features and costs.": "قايسى پىلاننىڭ سودىڭىزغا ماس كېلىدىغانلىقىنى بىلمەمسىز؟ ئىقتىدار ۋە چىقىملارنى سېلىشتۇرۇشىڭىزغا ياردەم قىلالايمىز."
   }
 }
