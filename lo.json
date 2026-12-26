@@ -1689,6 +1689,14 @@
     "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "ທຸກໆແຜນຕ້ອງການບັນຊີທີ່ເຂົ້າສູ່ລະບົບ, Free Trial ຄືກັນ. ມັນຮັກສາແຜນການແລະຂໍ້ຈໍາກັດຂອງມັນໄວ້ກັບທ່ານ.",
     "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ຂໍ້ມູນຂອງທ່ານມີຢູ່ໃນໂທລະສັບນີ້ເທົ່ານັ້ນ. ຖ້າບໍ່ມີການສຳຮອງ, ທ່ານຈະສູນເສຍມັນ ຖ້າທ່ານລຶບຂໍ້ມູນແອັບ, ຖອນການຕິດຕັ້ງແອັບ ຫຼື ເຮັດໂທລະສັບເສຍ.",
     "See all features": "ເບິ່ງຄຸນສົມບັດທັງໝົດ",
-    "Not included": "ບໍ່ລວມ"
+    "Not included": "ບໍ່ລວມ",
+    "Jewellery": "ເຄື່ອງປະດັບ",
+    "Gold, silver and gemstones": "ຄຳ, ເງິນ ແລະ ພອຍ",
+    "Rings": "ແຫວນ",
+    "Chains & necklaces": "ສາຍສ້ອຍ ແລະ ສ້ອຍຄໍ",
+    "Earrings": "ຕຸ້ມຫູ",
+    "Bangles": "ກຳໄລ",
+    "Pendants": "ຈີ້",
+    "Silver": "ເງິນ"
   }
 }

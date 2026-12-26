@@ -1689,6 +1689,14 @@
     "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "Jokainen tilaus vaatii kirjautuneen tilin, myös Free Trial. Näin tilauksesi ja sen rajat pysyvät mukanasi.",
     "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "Tietosi ovat vain tässä puhelimessa. Ilman varmuuskopiota menetät ne, jos tyhjennät sovelluksen tiedot, poistat sovelluksen tai kadotat puhelimen.",
     "See all features": "Näytä kaikki ominaisuudet",
-    "Not included": "Ei sisälly"
+    "Not included": "Ei sisälly",
+    "Jewellery": "Korut",
+    "Gold, silver and gemstones": "Kulta, hopea ja jalokivet",
+    "Rings": "Sormukset",
+    "Chains & necklaces": "Ketjut ja kaulakorut",
+    "Earrings": "Korvakorut",
+    "Bangles": "Rannerenkaat",
+    "Pendants": "Riipukset",
+    "Silver": "Hopea"
   }
 }

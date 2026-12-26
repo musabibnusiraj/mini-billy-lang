@@ -1689,6 +1689,14 @@
     "Every plan needs a signed-in account, the Free Trial too. It keeps your plan and its limits with you.": "འཆར་གཞི་ཚང་མར་ཐོ་འགོད་བྱས་པའི་རྩིས་ཁྲ་དགོས། Free Trial ཀྱང་ཡིན། དེས་ཁྱེད་ཀྱི་འཆར་གཞི་དང་དེའི་ཚད་གཞི་ཁྱེད་དང་མཉམ་དུ་བཞག་ཡོད།",
     "Your data is only on this phone. Without a backup you lose it if you clear the app data, uninstall the app or lose the phone.": "ཁྱེད་ཀྱི་གཞི་གྲངས་ཁ་པར་འདི་ཁོ་ནའི་ནང་ཡོད། གྲབས་ཉར་མེད་ན། མཉེན་ཆས་ཀྱི་གཞི་གྲངས་བསུབས་པའམ། མཉེན་ཆས་བསུབས་པ། ཡང་ན་ཁ་པར་བརླགས་ན་གཞི་གྲངས་བརླག་ངེས།",
     "See all features": "ཁྱད་ཆོས་ཚང་མར་ལྟ་བ།",
-    "Not included": "ཚུད་མེད།"
+    "Not included": "ཚུད་མེད།",
+    "Jewellery": "རྒྱན་ཆ།",
+    "Gold, silver and gemstones": "གསེར་དངུལ་དང་རིན་པོ་ཆེ།",
+    "Rings": "སོར་གདུབ།",
+    "Chains & necklaces": "སྐེ་ཐག་དང་སྐེ་རྒྱན།",
+    "Earrings": "རྣ་རྒྱན།",
+    "Bangles": "ལག་གདུབ།",
+    "Pendants": "འཕྱང་རྒྱན།",
+    "Silver": "དངུལ།"
   }
 }
