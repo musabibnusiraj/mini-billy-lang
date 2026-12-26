@@ -1703,6 +1703,22 @@
     "Camera when opening Sell": "བཙོང་བ་ཁ་ཕྱེ་སྐབས་ཀྱི་པར་ཆས།",
     "Play a sound after a sale": "བཙོངས་རྗེས་སྒྲ་གཏོང་།",
     "Vibrate after a sale": "བཙོངས་རྗེས་འགུལ་བ།",
-    "Not sure which plan fits your business? We can help you compare features and costs.": "ཁྱེད་ཀྱི་ཚོང་ལས་ལ་འཆར་གཞི་གང་འོས་པ་གསལ་པོ་མེད་དམ། ང་ཚོས་ཁྱད་ཆོས་དང་རིན་གོང་བསྡུར་བར་རོགས་བྱེད་ཐུབ།"
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ཁྱེད་ཀྱི་ཚོང་ལས་ལ་འཆར་གཞི་གང་འོས་པ་གསལ་པོ་མེད་དམ། ང་ཚོས་ཁྱད་ཆོས་དང་རིན་གོང་བསྡུར་བར་རོགས་བྱེད་ཐུབ།",
+    "Computer Accessories": "གློག་ཀླད་མཐུན་རྐྱེན།",
+    "Keyboards, monitors, PC parts and more": "མཐེབ་གཞོང་། བརྙན་ཤེལ། གློག་ཀླད་ཆ་ཤས་སོགས།",
+    "Keyboards": "མཐེབ་གཞོང་།",
+    "Mice & mouse pads": "ཙི་གུ་དང་ཙི་གུའི་གདན།",
+    "Cables": "སྐུད་པ།",
+    "Storage": "གསོག་ཆས།",
+    "Headsets": "རྣ་ཉན་སྐད་སྦྱོར་ཅན།",
+    "Laptop accessories": "ལག་འཁྱེར་གློག་ཀླད་མཐུན་རྐྱེན།",
+    "Adapters & hubs": "མཐུད་ཆས།",
+    "Monitors": "བརྙན་ཤེལ།",
+    "Motherboards": "མ་པང་།",
+    "Replacement displays": "བརྗེ་རྒྱུའི་བརྙན་ཤེལ།",
+    "Microphones": "སྐད་སྡུད་ཆས།",
+    "Speakers": "སྒྲ་སྒྲོག་ཆས།",
+    "Webcams": "དྲ་རྒྱའི་པར་ཆས།",
+    "RAM": "RAM"
   }
 }

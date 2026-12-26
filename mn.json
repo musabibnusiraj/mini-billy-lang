@@ -1703,6 +1703,22 @@
     "Camera when opening Sell": "Зарах нээх үеийн камер",
     "Play a sound after a sale": "Борлуулалтын дараа дуу тоглуулах",
     "Vibrate after a sale": "Борлуулалтын дараа чичиргээ",
-    "Not sure which plan fits your business? We can help you compare features and costs.": "Аль багц таны бизнест тохирохыг мэдэхгүй байна уу? Бид боломж, зардлыг харьцуулахад тань тусалж чадна."
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Аль багц таны бизнест тохирохыг мэдэхгүй байна уу? Бид боломж, зардлыг харьцуулахад тань тусалж чадна.",
+    "Computer Accessories": "Компьютерийн дагалдах хэрэгсэл",
+    "Keyboards, monitors, PC parts and more": "Гар, дэлгэц, компьютерийн эд анги болон бусад",
+    "Keyboards": "Компьютерийн гар",
+    "Mice & mouse pads": "Хулгана ба хулганы дэвсгэр",
+    "Cables": "Кабель",
+    "Storage": "Мэдээлэл хадгалах төхөөрөмж",
+    "Headsets": "Микрофонтой чихэвч",
+    "Laptop accessories": "Зөөврийн компьютерийн дагалдах хэрэгсэл",
+    "Adapters & hubs": "Адаптер ба салаалагч",
+    "Monitors": "Дэлгэц",
+    "Motherboards": "Эх хавтан",
+    "Replacement displays": "Солих дэлгэц",
+    "Microphones": "Микрофон",
+    "Speakers": "Чанга яригч",
+    "Webcams": "Вэб камер",
+    "RAM": "RAM"
   }
 }

@@ -1703,6 +1703,22 @@
     "Camera when opening Sell": "판매를 열 때 카메라",
     "Play a sound after a sale": "판매 후 소리 재생",
     "Vibrate after a sale": "판매 후 진동",
-    "Not sure which plan fits your business? We can help you compare features and costs.": "어떤 요금제가 매장에 맞는지 잘 모르시겠나요? 기능과 비용을 비교하도록 도와드리겠습니다."
+    "Not sure which plan fits your business? We can help you compare features and costs.": "어떤 요금제가 매장에 맞는지 잘 모르시겠나요? 기능과 비용을 비교하도록 도와드리겠습니다.",
+    "Computer Accessories": "컴퓨터 액세서리",
+    "Keyboards, monitors, PC parts and more": "키보드, 모니터, PC 부품 등",
+    "Keyboards": "키보드",
+    "Mice & mouse pads": "마우스 및 마우스 패드",
+    "Cables": "케이블",
+    "Storage": "저장 장치",
+    "Headsets": "헤드셋",
+    "Laptop accessories": "노트북 액세서리",
+    "Adapters & hubs": "어댑터 및 허브",
+    "Monitors": "모니터",
+    "Motherboards": "메인보드",
+    "Replacement displays": "교체용 디스플레이",
+    "Microphones": "마이크",
+    "Speakers": "스피커",
+    "Webcams": "웹캠",
+    "RAM": "메모리(RAM)"
   }
 }

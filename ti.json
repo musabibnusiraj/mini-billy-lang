@@ -1703,6 +1703,22 @@
     "Camera when opening Sell": "መሸጣ ክኽፈት ከሎ ካሜራ",
     "Play a sound after a sale": "ድሕሪ መሸጣ ድምጺ ኣጻውት",
     "Vibrate after a sale": "ድሕሪ መሸጣ ምውጥዋጥ",
-    "Not sure which plan fits your business? We can help you compare features and costs.": "ኣየናይ ውጥን ንንግድኹም ከም ዝሰማማዕ ርግጸኛ ዲኹም ኣይኮንኩምን? ባህርያትን ወጻኢታትን ንምውድዳር ክንሕግዘኩም ንኽእል ኢና።"
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ኣየናይ ውጥን ንንግድኹም ከም ዝሰማማዕ ርግጸኛ ዲኹም ኣይኮንኩምን? ባህርያትን ወጻኢታትን ንምውድዳር ክንሕግዘኩም ንኽእል ኢና።",
+    "Computer Accessories": "መሳርሒታት ኮምፒተር",
+    "Keyboards, monitors, PC parts and more": "ኪቦርድ፡ ሞኒተር፡ ክፋላት ኮምፒተርን ካልእን",
+    "Keyboards": "ኪቦርዳት",
+    "Mice & mouse pads": "ማውስን መንጸፍ ማውስን",
+    "Cables": "ገመዳት",
+    "Storage": "መኽዘን ዳታ",
+    "Headsets": "ሄድሴታት",
+    "Laptop accessories": "መሳርሒታት ላፕቶፕ",
+    "Adapters & hubs": "ኣዳፕተራትን ሃባትን",
+    "Monitors": "ሞኒተራት",
+    "Motherboards": "ማዘርቦርዳት",
+    "Replacement displays": "መተካእታ ስክሪናት",
+    "Microphones": "ማይክሮፎናት",
+    "Speakers": "መጉልሒ ድምጺ",
+    "Webcams": "ዌብካማት",
+    "RAM": "RAM"
   }
 }

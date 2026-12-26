@@ -1703,6 +1703,22 @@
     "Camera when opening Sell": "Kamera Saldu irekitzean",
     "Play a sound after a sale": "Erreproduzitu soinu bat salmenta baten ondoren",
     "Vibrate after a sale": "Bibratu salmenta baten ondoren",
-    "Not sure which plan fits your business? We can help you compare features and costs.": "Ez dakizu zein plan datorkion ondo zure negozioari? Eginbideak eta kostuak alderatzen lagun diezazukegu."
+    "Not sure which plan fits your business? We can help you compare features and costs.": "Ez dakizu zein plan datorkion ondo zure negozioari? Eginbideak eta kostuak alderatzen lagun diezazukegu.",
+    "Computer Accessories": "Ordenagailurako osagarriak",
+    "Keyboards, monitors, PC parts and more": "Teklatuak, monitoreak, PCrako piezak eta gehiago",
+    "Keyboards": "Teklatuak",
+    "Mice & mouse pads": "Saguak eta alfonbrillak",
+    "Cables": "Kableak",
+    "Storage": "Biltegiratzea",
+    "Headsets": "Mikrofonodun entzungailuak",
+    "Laptop accessories": "Eramangarrietarako osagarriak",
+    "Adapters & hubs": "Egokitzaileak eta hub-ak",
+    "Monitors": "Monitoreak",
+    "Motherboards": "Plaka nagusiak",
+    "Replacement displays": "Ordezko pantailak",
+    "Microphones": "Mikrofonoak",
+    "Speakers": "Bozgorailuak",
+    "Webcams": "Web-kamerak",
+    "RAM": "RAM"
   }
 }

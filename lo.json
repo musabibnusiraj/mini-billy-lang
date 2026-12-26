@@ -1703,6 +1703,22 @@
     "Camera when opening Sell": "ກ້ອງຖ່າຍຮູບເມື່ອເປີດການຂາຍ",
     "Play a sound after a sale": "ຫຼິ້ນສຽງຫຼັງຈາກການຂາຍ",
     "Vibrate after a sale": "ສັ່ນຫຼັງຈາກການຂາຍ",
-    "Not sure which plan fits your business? We can help you compare features and costs.": "ບໍ່ແນ່ໃຈວ່າແຜນໃດເໝາະກັບທຸລະກິດຂອງທ່ານ? ພວກເຮົາສາມາດຊ່ວຍທ່ານປຽບທຽບຄຸນສົມບັດ ແລະ ຄ່າໃຊ້ຈ່າຍ."
+    "Not sure which plan fits your business? We can help you compare features and costs.": "ບໍ່ແນ່ໃຈວ່າແຜນໃດເໝາະກັບທຸລະກິດຂອງທ່ານ? ພວກເຮົາສາມາດຊ່ວຍທ່ານປຽບທຽບຄຸນສົມບັດ ແລະ ຄ່າໃຊ້ຈ່າຍ.",
+    "Computer Accessories": "ອຸປະກອນເສີມຄອມພິວເຕີ",
+    "Keyboards, monitors, PC parts and more": "ແປ້ນພິມ, ຈໍ, ຊິ້ນສ່ວນຄອມພິວເຕີ ແລະ ອື່ນໆ",
+    "Keyboards": "ແປ້ນພິມ",
+    "Mice & mouse pads": "ເມົາສ໌ ແລະ ແຜ່ນຮອງເມົາສ໌",
+    "Cables": "ສາຍເຄເບິນ",
+    "Storage": "ອຸປະກອນເກັບຂໍ້ມູນ",
+    "Headsets": "ຫູຟັງພ້ອມໄມ",
+    "Laptop accessories": "ອຸປະກອນເສີມແລັບທັອບ",
+    "Adapters & hubs": "ອະແດັບເຕີ ແລະ ຮັບ",
+    "Monitors": "ຈໍຄອມພິວເຕີ",
+    "Motherboards": "ເມນບອດ",
+    "Replacement displays": "ຈໍສຳລັບປ່ຽນ",
+    "Microphones": "ໄມໂຄຣໂຟນ",
+    "Speakers": "ລຳໂພງ",
+    "Webcams": "ເວັບແຄມ",
+    "RAM": "RAM"
   }
 }
