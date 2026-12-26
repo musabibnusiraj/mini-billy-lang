@@ -1724,6 +1724,15 @@
     "Hair accessories": "ヘアアクセサリー",
     "Bags & wallets": "バッグ・財布",
     "Gifts & accessories": "ギフト・小物",
-    "Choose one or more shop types.": "お店の種類を1つ以上選んでください。"
+    "Choose one or more shop types.": "お店の種類を1つ以上選んでください。",
+    "Communication & print shop": "コピー・プリント店",
+    "Photocopies, printouts, photos, scanning": "コピー、プリント、写真、スキャン",
+    "Photocopies": "コピー",
+    "Printouts": "プリントアウト",
+    "Photo printing": "写真プリント",
+    "Document scanning": "書類スキャン",
+    "Laminating & binding": "ラミネート・製本",
+    "Typing & design": "文書入力・デザイン",
+    "Phone top-ups": "携帯電話チャージ"
   }
 }

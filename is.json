@@ -1724,6 +1724,15 @@
     "Hair accessories": "Hárskraut",
     "Bags & wallets": "Töskur og veski",
     "Gifts & accessories": "Gjafir og fylgihlutir",
-    "Choose one or more shop types.": "Veldu eina eða fleiri tegundir verslana."
+    "Choose one or more shop types.": "Veldu eina eða fleiri tegundir verslana.",
+    "Communication & print shop": "Ljósritun og prentun",
+    "Photocopies, printouts, photos, scanning": "Ljósrit, útprentanir, myndir, skönnun",
+    "Photocopies": "Ljósrit",
+    "Printouts": "Útprentanir",
+    "Photo printing": "Myndaprentun",
+    "Document scanning": "Skönnun skjala",
+    "Laminating & binding": "Plöstun og innbinding",
+    "Typing & design": "Innsláttur og hönnun",
+    "Phone top-ups": "Áfyllingar fyrir síma"
   }
 }

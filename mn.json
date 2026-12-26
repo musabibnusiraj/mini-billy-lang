@@ -1724,6 +1724,15 @@
     "Hair accessories": "Үсний гоёл",
     "Bags & wallets": "Цүнх, түрийвч",
     "Gifts & accessories": "Бэлэг ба гоёлын хэрэгсэл",
-    "Choose one or more shop types.": "Дэлгүүрийн нэг буюу хэд хэдэн төрлийг сонгоно уу."
+    "Choose one or more shop types.": "Дэлгүүрийн нэг буюу хэд хэдэн төрлийг сонгоно уу.",
+    "Communication & print shop": "Хувилах, хэвлэх дэлгүүр",
+    "Photocopies, printouts, photos, scanning": "Хувилах, хэвлэх, зураг, скан",
+    "Photocopies": "Хувилсан хуудас",
+    "Printouts": "Хэвлэсэн хуудас",
+    "Photo printing": "Зураг хэвлэх",
+    "Document scanning": "Баримт скан хийх",
+    "Laminating & binding": "Ламинат ба хавтаслалт",
+    "Typing & design": "Бичвэр шивэх ба дизайн",
+    "Phone top-ups": "Утас цэнэглэх"
   }
 }

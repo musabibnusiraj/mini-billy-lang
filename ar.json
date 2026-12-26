@@ -1724,6 +1724,15 @@
     "Hair accessories": "إكسسوارات الشعر",
     "Bags & wallets": "حقائب ومحافظ",
     "Gifts & accessories": "هدايا وإكسسوارات",
-    "Choose one or more shop types.": "اختر نوع متجر واحدًا أو أكثر."
+    "Choose one or more shop types.": "اختر نوع متجر واحدًا أو أكثر.",
+    "Communication & print shop": "متجر تصوير وطباعة",
+    "Photocopies, printouts, photos, scanning": "تصوير مستندات، طباعة، صور، مسح ضوئي",
+    "Photocopies": "تصوير المستندات",
+    "Printouts": "مطبوعات",
+    "Photo printing": "طباعة الصور",
+    "Document scanning": "مسح المستندات ضوئيًا",
+    "Laminating & binding": "التغليف الحراري والتجليد",
+    "Typing & design": "الكتابة والتصميم",
+    "Phone top-ups": "شحن رصيد الهاتف"
   }
 }

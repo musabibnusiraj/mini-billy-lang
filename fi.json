@@ -1724,6 +1724,15 @@
     "Hair accessories": "Hiuskoristeet",
     "Bags & wallets": "Laukut ja lompakot",
     "Gifts & accessories": "Lahjat ja asusteet",
-    "Choose one or more shop types.": "Valitse yksi tai useampi kauppatyyppi."
+    "Choose one or more shop types.": "Valitse yksi tai useampi kauppatyyppi.",
+    "Communication & print shop": "Kopio- ja tulostusliike",
+    "Photocopies, printouts, photos, scanning": "Valokopiot, tulosteet, kuvat, skannaus",
+    "Photocopies": "Valokopiot",
+    "Printouts": "Tulosteet",
+    "Photo printing": "Valokuvatulostus",
+    "Document scanning": "Asiakirjojen skannaus",
+    "Laminating & binding": "Laminointi ja sidonta",
+    "Typing & design": "Puhtaaksikirjoitus ja suunnittelu",
+    "Phone top-ups": "Puhelimen saldolataukset"
   }
 }

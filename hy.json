@@ -1724,6 +1724,15 @@
     "Hair accessories": "Մազերի պարագաներ",
     "Bags & wallets": "Պայուսակներ և դրամապանակներ",
     "Gifts & accessories": "Նվերներ և աքսեսուարներ",
-    "Choose one or more shop types.": "Ընտրեք խանութի մեկ կամ մի քանի տեսակ։"
+    "Choose one or more shop types.": "Ընտրեք խանութի մեկ կամ մի քանի տեսակ։",
+    "Communication & print shop": "Պատճենահանման և տպագրության խանութ",
+    "Photocopies, printouts, photos, scanning": "Պատճեններ, տպումներ, լուսանկարներ, սկանավորում",
+    "Photocopies": "Պատճեններ",
+    "Printouts": "Տպումներ",
+    "Photo printing": "Լուսանկարների տպում",
+    "Document scanning": "Փաստաթղթերի սկանավորում",
+    "Laminating & binding": "Լամինացում և կազմարարություն",
+    "Typing & design": "Տեքստի մուտքագրում և դիզայն",
+    "Phone top-ups": "Հեռախոսի լիցքավորում"
   }
 }

@@ -1724,6 +1724,15 @@
     "Hair accessories": "སྐྲ་རྒྱན།",
     "Bags & wallets": "ཕད་ཅུང་དང་ཏི་རུ་ཁུག་མ།",
     "Gifts & accessories": "ལག་རྟགས་དང་རྒྱན་ཆ།",
-    "Choose one or more shop types.": "ཚོང་ཁང་གི་དབྱེ་བ་གཅིག་ཡང་ན་ལྷག་སྟེ་གདམ་ཁ་རྐྱབ།"
+    "Choose one or more shop types.": "ཚོང་ཁང་གི་དབྱེ་བ་གཅིག་ཡང་ན་ལྷག་སྟེ་གདམ་ཁ་རྐྱབ།",
+    "Communication & print shop": "འདྲ་བཤུས་དང་དཔར་བསྐྲུན་ཚོང་ཁང་",
+    "Photocopies, printouts, photos, scanning": "འདྲ་བཤུས། དཔར་ཤོག པར། ཞིབ་བཤེར།",
+    "Photocopies": "འདྲ་བཤུས་",
+    "Printouts": "དཔར་ཤོག་",
+    "Photo printing": "པར་དཔར་བསྐྲུན་",
+    "Document scanning": "ཡིག་ཆ་ཞིབ་བཤེར་",
+    "Laminating & binding": "ལེ་མི་ནེཊ་དང་དེབ་བསྡམ་ནི་",
+    "Typing & design": "ཡིག་གཏགས་དང་བཟོ་བཀོད་",
+    "Phone top-ups": "འགྲུལ་འཕྲིན་རི་ཅཱརཇ་"
   }
 }

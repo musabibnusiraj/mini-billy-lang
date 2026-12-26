@@ -1724,6 +1724,15 @@
     "Hair accessories": "Juukseaksessuaarid",
     "Bags & wallets": "Kotid ja rahakotid",
     "Gifts & accessories": "Kingitused ja aksessuaarid",
-    "Choose one or more shop types.": "Vali üks või mitu poe tüüpi."
+    "Choose one or more shop types.": "Vali üks või mitu poe tüüpi.",
+    "Communication & print shop": "Koopia- ja trükipood",
+    "Photocopies, printouts, photos, scanning": "Paljundus, väljatrükid, fotod, skannimine",
+    "Photocopies": "Valguskoopiad",
+    "Printouts": "Väljatrükid",
+    "Photo printing": "Fotode trükk",
+    "Document scanning": "Dokumentide skannimine",
+    "Laminating & binding": "Lamineerimine ja köitmine",
+    "Typing & design": "Tippimine ja kujundus",
+    "Phone top-ups": "Telefoni kõneaja laadimine"
   }
 }

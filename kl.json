@@ -1724,6 +1724,15 @@
     "Hair accessories": "Nutsanut pinnersaatit",
     "Bags & wallets": "Taskit aningaasiviillu",
     "Gifts & accessories": "Tunissutissat pinnersaatillu",
-    "Choose one or more shop types.": "Pisiniarfiit suussusii ataaseq arlallilluunniit toqqakkit."
+    "Choose one or more shop types.": "Pisiniarfiit suussusii ataaseq arlallilluunniit toqqakkit.",
+    "Communication & print shop": "Assiliinermut naqiterinermullu pisiniarfik",
+    "Photocopies, printouts, photos, scanning": "Assiliinerit, naqitat, assit, skannerineq",
+    "Photocopies": "Assilinerit",
+    "Printouts": "Naqitat",
+    "Photo printing": "Assinik naqiterineq",
+    "Document scanning": "Allakkianik skannerineq",
+    "Laminating & binding": "Laminerineq imminnullu katiterineq",
+    "Typing & design": "Allanneq ilusilersuinerlu",
+    "Phone top-ups": "Oqarasuaammut immiineq"
   }
 }
