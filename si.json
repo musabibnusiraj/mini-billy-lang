@@ -2563,6 +2563,15 @@
     "Choose": "තෝරන්න",
     "Choose photo": "ඡායාරූපයක් තෝරන්න",
     "Sent to the printer": "මුද්‍රකයට යවන ලදී",
-    "That picture could not be read.": "එම පින්තූරය කියවිය නොහැකි විය."
+    "That picture could not be read.": "එම පින්තූරය කියවිය නොහැකි විය.",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN එක ඉවත් කළා. සැකසුම් › PIN සහ අගුල යටතේ අලුත් එකක් සකසන්න.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "සාප්පුවේ නම අසල සෙමින් නිවී දැල්වෙන කොළ තිත, අයකැමි ප්‍රකාරය සක්‍රිය බව පෙන්වයි.",
+    "Anyone using this device gets full access.": "මෙම උපාංගය භාවිත කරන ඕනෑම කෙනෙකුට සම්පූර්ණ ප්‍රවේශය ලැබේ.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "භාණ්ඩ එක් කිරීමට සහ විකිණීමට ඔබේ ඊමේල් එකෙන් පුරන්න. මෙය නොමිලේ; නොමිලේ අත්හදා බැලීමට භාණ්ඩ {p}ක් සහ විකුණුම් {s}ක් ඇතුළත් වේ.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "දශම ස්ථාන වෙනස් කළහොත් දැනට ඇති මුදල් අගයන් වෙනස් වේ. මෙම මුදල් ඒකකය සඳහා අලුත් සාප්පුවක් සාදන්න.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "ඉහළින් අයකැමි ප්‍රකාරය තෝරන්න. සේවකයින්ට විකිණිය හැක; නමුත් පිරිවැය, ලාභය, තොග සහ සැකසුම් සඳහා ඔබේ PIN එක අවශ්‍යයි. සේවකයින්ට තවත් කළ හැකි දේ සැකසුම් › PIN සහ අගුල යටතේ තෝරන්න. ප්‍රතිසාධන කේතය ලියා තබන්න.",
+    "You can change it later in Settings.": "පසුව සැකසුම් තුළින් මෙය වෙනස් කළ හැක.",
+    "Moving from another device? Restore a backup": "වෙනත් උපාංගයකින් මාරු වෙනවාද? උපස්ථයක් ප්‍රතිසාධනය කරන්න",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE විසින්. පරිගණකයක්, TV පෙට්ටියක් හෝ ටැබ්ලටයක්, ස්කෑනරයක් සහ රිසිට් මුද්‍රකයක් ඇති සාප්පු සඳහා."
   }
 }

@@ -2563,6 +2563,15 @@
     "Sent to the printer": "Dikirim ke printer",
     "That picture could not be read.": "Gambar itu tidak dapat dibaca.",
     "Piece": "Buah",
-    "you": "Anda"
+    "you": "Anda",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN dihapus. Atur yang baru di Pengaturan › PIN dan kunci.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Titik hijau yang berkedip pelan di samping nama toko berarti mode kasir aktif.",
+    "Anyone using this device gets full access.": "Siapa pun yang memakai perangkat ini mendapat akses penuh.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Masuk dengan email Anda untuk menambah produk dan berjualan. Gratis; Uji Coba Gratis mencakup {p} produk dan {s} penjualan.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Mengubah jumlah desimal akan mengubah nilai yang sudah ada. Buat toko baru untuk mata uang ini.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Pilih Mode kasir di atas. Staf bisa berjualan, tetapi biaya, laba, stok, dan pengaturan memerlukan PIN Anda. Di Pengaturan › PIN dan kunci Anda memilih apa lagi yang boleh dilakukan staf. Catat kode pemulihan.",
+    "You can change it later in Settings.": "Anda bisa mengubahnya nanti di Pengaturan.",
+    "Moving from another device? Restore a backup": "Pindah dari perangkat lain? Pulihkan cadangan",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Oleh AIMZCODE. Untuk toko dengan PC, TV box atau tablet, pemindai, dan printer struk."
   }
 }

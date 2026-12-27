@@ -2563,6 +2563,15 @@
     "Sent to the printer": "Dihantar ke pencetak",
     "That picture could not be read.": "Gambar itu tidak dapat dibaca.",
     "Piece": "Unit",
-    "you": "anda"
+    "you": "anda",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN dibuang. Tetapkan yang baharu di Tetapan › PIN dan kunci.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Titik hijau yang berkelip perlahan di sebelah nama kedai bermaksud mod juruwang dihidupkan.",
+    "Anyone using this device gets full access.": "Sesiapa yang menggunakan peranti ini mendapat akses penuh.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Log masuk dengan e-mel anda untuk menambah produk dan menjual. Ia percuma; Percubaan Percuma merangkumi {p} produk dan {s} jualan.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Menukar tempat perpuluhan akan mengubah jumlah sedia ada. Cipta kedai baharu untuk mata wang ini.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Pilih Mod juruwang di atas. Kakitangan boleh menjual, tetapi kos, untung, stok dan tetapan memerlukan PIN anda. Di Tetapan › PIN dan kunci anda memilih perkara lain yang boleh dilakukan kakitangan. Catat kod pemulihan.",
+    "You can change it later in Settings.": "Anda boleh menukarnya kemudian di Tetapan.",
+    "Moving from another device? Restore a backup": "Berpindah dari peranti lain? Pulihkan sandaran",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Oleh AIMZCODE. Untuk kedai dengan PC, kotak TV atau tablet, pengimbas dan pencetak resit."
   }
 }

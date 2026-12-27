@@ -2563,6 +2563,15 @@
     "Sent to the printer": "প্রিন্টারে পাঠানো হয়েছে",
     "That picture could not be read.": "ছবিটি পড়া যায়নি।",
     "Piece": "পিস",
-    "you": "আপনি"
+    "you": "আপনি",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN সরানো হয়েছে। সেটিংস › PIN ও লক থেকে নতুন একটি সেট করুন।",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "দোকানের নামের পাশে ধীরে জ্বলা-নেভা সবুজ বিন্দু মানে ক্যাশিয়ার মোড চালু আছে।",
+    "Anyone using this device gets full access.": "এই ডিভাইস যে ব্যবহার করবে, সে সম্পূর্ণ অ্যাক্সেস পাবে।",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "পণ্য যোগ করতে ও বিক্রি করতে আপনার ইমেইল দিয়ে সাইন ইন করুন। এটি বিনামূল্যে; ফ্রি ট্রায়ালে {p}টি পণ্য ও {s}টি বিক্রি আছে।",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "দশমিক ঘর বদলালে বর্তমান অঙ্কগুলো বদলে যাবে। এই মুদ্রার জন্য একটি নতুন দোকান তৈরি করুন।",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "উপরে ক্যাশিয়ার মোড বেছে নিন। কর্মীরা বিক্রি করতে পারবে, কিন্তু খরচ, লাভ, স্টক ও সেটিংসের জন্য আপনার PIN লাগবে। কর্মীরা আর কী করতে পারবে তা সেটিংস › PIN ও লক থেকে বেছে নিন। রিকভারি কোডটি লিখে রাখুন।",
+    "You can change it later in Settings.": "পরে সেটিংস থেকে এটি বদলাতে পারবেন।",
+    "Moving from another device? Restore a backup": "অন্য ডিভাইস থেকে আসছেন? একটি ব্যাকআপ পুনরুদ্ধার করুন",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE-এর তৈরি। কম্পিউটার, টিভি বক্স বা ট্যাবলেট, স্ক্যানার ও রসিদ প্রিন্টার আছে এমন দোকানের জন্য।"
   }
 }

@@ -2563,6 +2563,15 @@
     "Choose": "தேர்வு செய்",
     "Choose photo": "படத்தைத் தேர்வு செய்",
     "Sent to the printer": "பிரிண்டருக்கு அனுப்பப்பட்டது",
-    "That picture could not be read.": "அந்தப் படத்தைப் படிக்க முடியவில்லை."
+    "That picture could not be read.": "அந்தப் படத்தைப் படிக்க முடியவில்லை.",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN அகற்றப்பட்டது. அமைப்புகள் › PIN மற்றும் பூட்டு என்பதில் புதியதை அமைக்கவும்.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "கடைப் பெயருக்கு அருகில் மெதுவாக மின்னும் பச்சைப் புள்ளி, காசாளர் முறை இயக்கத்தில் உள்ளதைக் காட்டுகிறது.",
+    "Anyone using this device gets full access.": "இந்தச் சாதனத்தைப் பயன்படுத்தும் எவரும் முழு அணுகலைப் பெறுவர்.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "பொருட்களைச் சேர்க்கவும் விற்கவும் உங்கள் மின்னஞ்சலால் உள்நுழையவும். இது இலவசம்; இலவசச் சோதனையில் {p} பொருட்களும் {s} விற்பனைகளும் அடங்கும்.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "தசம இடங்களை மாற்றினால் ஏற்கனவே உள்ள தொகைகள் மாறிவிடும். இந்த நாணயத்திற்குப் புதிய கடையை உருவாக்கவும்.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "மேலே காசாளர் முறையைத் தேர்ந்தெடுக்கவும். ஊழியர்கள் விற்கலாம்; ஆனால் அடக்கவிலை, லாபம், இருப்பு, அமைப்புகளுக்கு உங்கள் PIN தேவை. ஊழியர்கள் வேறு என்ன செய்யலாம் என்பதை அமைப்புகள் › PIN மற்றும் பூட்டு என்பதில் தேர்ந்தெடுக்கவும். மீட்புக் குறியீட்டை எழுதி வைக்கவும்.",
+    "You can change it later in Settings.": "இதைப் பிறகு அமைப்புகளில் மாற்றலாம்.",
+    "Moving from another device? Restore a backup": "வேறு சாதனத்திலிருந்து மாறுகிறீர்களா? காப்புப் பிரதியை மீட்டெடுக்கவும்",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE உருவாக்கியது. கணினி, டிவி பெட்டி அல்லது டேப்லெட், ஸ்கேனர், ரசீது அச்சுப்பொறி உள்ள கடைகளுக்கு."
   }
 }

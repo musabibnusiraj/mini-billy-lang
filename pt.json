@@ -2563,6 +2563,15 @@
     "Sent to the printer": "Enviado para a impressora",
     "That picture could not be read.": "Não foi possível ler essa imagem.",
     "Piece": "Peça",
-    "you": "você"
+    "you": "você",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN removido. Defina um novo em Configurações › PINs e bloqueio.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Um ponto verde que pisca lentamente ao lado do nome da loja indica que o modo caixa está ligado.",
+    "Anyone using this device gets full access.": "Qualquer pessoa que use este dispositivo terá acesso total.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Entre com o seu e-mail para adicionar produtos e vender. É grátis; o teste grátis inclui {p} produtos e {s} vendas.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Mudar as casas decimais alteraria os valores existentes. Crie uma nova loja para esta moeda.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Escolha Modo caixa no topo. A equipe pode vender, mas custos, lucro, estoque e configurações precisam do seu PIN. Em Configurações › PINs e bloqueio você escolhe o que mais a equipe pode fazer. Anote o código de recuperação.",
+    "You can change it later in Settings.": "Você pode mudar isso depois em Configurações.",
+    "Moving from another device? Restore a backup": "Vindo de outro dispositivo? Restaure um backup",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Por AIMZCODE. Para lojas com PC, TV box ou tablet, um leitor e uma impressora de recibos."
   }
 }

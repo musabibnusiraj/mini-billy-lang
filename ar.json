@@ -2563,6 +2563,15 @@
     "Sent to the printer": "تم الإرسال إلى الطابعة",
     "That picture could not be read.": "تعذرت قراءة هذه الصورة.",
     "Piece": "قطعة",
-    "you": "أنت"
+    "you": "أنت",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "تمت إزالة رمز PIN. عيّن رمزًا جديدًا من الإعدادات › رموز PIN والقفل.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "النقطة الخضراء التي تومض ببطء بجانب اسم المتجر تعني أن وضع الكاشير قيد التشغيل.",
+    "Anyone using this device gets full access.": "سيحصل أي شخص يستخدم هذا الجهاز على وصول كامل.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "سجّل الدخول ببريدك الإلكتروني لإضافة المنتجات والبيع. هذا مجاني؛ تشمل النسخة التجريبية المجانية {p} منتجًا و{s} عملية بيع.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "تغيير عدد المنازل العشرية سيغيّر المبالغ الحالية. أنشئ متجرًا جديدًا لهذه العملة.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "اختر وضع الكاشير من الأعلى. يمكن للموظفين البيع، لكن التكاليف والأرباح والمخزون والإعدادات تحتاج إلى رمز PIN الخاص بك. من الإعدادات › رموز PIN والقفل تختار ما يمكن للموظفين فعله أيضًا. اكتب رمز الاسترداد واحتفظ به.",
+    "You can change it later in Settings.": "يمكنك تغييرها لاحقًا من الإعدادات.",
+    "Moving from another device? Restore a backup": "تنتقل من جهاز آخر؟ استعد نسخة احتياطية",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "من AIMZCODE. للمتاجر التي لديها كمبيوتر أو جهاز TV Box أو جهاز لوحي وماسح ضوئي وطابعة إيصالات."
   }
 }

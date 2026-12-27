@@ -2563,6 +2563,15 @@
     "Sent to the printer": "प्रिंटर को भेजा गया",
     "That picture could not be read.": "वह तस्वीर पढ़ी नहीं जा सकी।",
     "Piece": "पीस",
-    "you": "आप"
+    "you": "आप",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN हटा दिया गया। सेटिंग्स › PIN और लॉक में नया सेट करें।",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "दुकान के नाम के पास धीरे-धीरे टिमटिमाता हरा बिंदु बताता है कि कैशियर मोड चालू है।",
+    "Anyone using this device gets full access.": "इस डिवाइस का उपयोग करने वाले किसी भी व्यक्ति को पूरी पहुँच मिलेगी।",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "उत्पाद जोड़ने और बेचने के लिए अपने ईमेल से साइन इन करें। यह मुफ़्त है; मुफ़्त ट्रायल में {p} उत्पाद और {s} बिक्री शामिल हैं।",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "दशमलव स्थान बदलने से मौजूदा राशियाँ बदल जाएँगी। इस मुद्रा के लिए नई दुकान बनाएँ।",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "ऊपर कैशियर मोड चुनें। कर्मचारी बेच सकते हैं, लेकिन लागत, लाभ, स्टॉक और सेटिंग्स के लिए आपका PIN चाहिए। कर्मचारी और क्या कर सकते हैं, यह सेटिंग्स › PIN और लॉक में चुनें। रिकवरी कोड लिखकर रखें।",
+    "You can change it later in Settings.": "इसे बाद में सेटिंग्स में बदल सकते हैं।",
+    "Moving from another device? Restore a backup": "किसी दूसरे डिवाइस से आ रहे हैं? बैकअप पुनर्स्थापित करें",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE द्वारा। कंप्यूटर, टीवी बॉक्स या टैबलेट, स्कैनर और रसीद प्रिंटर वाली दुकानों के लिए।"
   }
 }

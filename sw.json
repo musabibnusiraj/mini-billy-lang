@@ -2563,6 +2563,15 @@
     "Sent to the printer": "Imetumwa kwa printa",
     "That picture could not be read.": "Picha hiyo haikuweza kusomwa.",
     "Piece": "Kipande",
-    "you": "wewe"
+    "you": "wewe",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN imeondolewa. Weka mpya katika Mipangilio › PIN na kufunga.",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Nukta ya kijani inayowaka polepole kando ya jina la duka inamaanisha hali ya keshia imewashwa.",
+    "Anyone using this device gets full access.": "Yeyote anayetumia kifaa hiki atapata ufikiaji kamili.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ingia kwa barua pepe yako ili kuongeza bidhaa na kuuza. Ni bure; Jaribio la Bure lina bidhaa {p} na mauzo {s}.",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Kubadilisha nafasi za desimali kutabadilisha kiasi kilichopo. Unda duka jipya kwa sarafu hii.",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Chagua Hali ya keshia juu. Wafanyakazi wanaweza kuuza, lakini gharama, faida, bidhaa zilizopo na mipangilio vinahitaji PIN yako. Katika Mipangilio › PIN na kufunga unachagua mengine wanayoweza kufanya wafanyakazi. Andika msimbo wa urejeshaji.",
+    "You can change it later in Settings.": "Unaweza kuibadilisha baadaye katika Mipangilio.",
+    "Moving from another device? Restore a backup": "Unahama kutoka kifaa kingine? Rejesha nakala rudufu",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Na AIMZCODE. Kwa maduka yenye kompyuta, TV box au tableti, skana na printa ya risiti."
   }
 }

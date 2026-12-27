@@ -2563,6 +2563,15 @@
     "Sent to the printer": "已发送到打印机",
     "That picture could not be read.": "无法读取该图片。",
     "Piece": "件",
-    "you": "您"
+    "you": "您",
+    "PIN removed. Set a new one in Settings › PINs and lock.": "PIN 已移除。请在“设置 › PIN 与锁定”中设置新的 PIN。",
+    "A slowly blinking green dot beside the shop name means that cashier mode is on.": "店铺名称旁缓慢闪烁的绿点表示收银员模式已开启。",
+    "Anyone using this device gets full access.": "任何使用此设备的人都将获得完全访问权限。",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "使用您的电子邮箱登录即可添加商品和销售。免费；免费试用包含 {p} 个商品和 {s} 笔销售。",
+    "Changing decimal places would change existing amounts. Create a new shop for this currency.": "更改小数位数会改变现有金额。请为此货币创建新店铺。",
+    "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "在顶部选择“收银员模式”。员工可以销售，但成本、利润、库存和设置需要您的 PIN。在“设置 › PIN 与锁定”中选择员工还能做什么。请记下恢复代码。",
+    "You can change it later in Settings.": "您以后可以在“设置”中更改。",
+    "Moving from another device? Restore a backup": "从其他设备迁移？恢复备份",
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE 出品。适用于配备电脑、电视盒子或平板、扫码枪和小票打印机的店铺。"
   }
 }
