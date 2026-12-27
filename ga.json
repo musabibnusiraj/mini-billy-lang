@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Ioncam, costais, cuntais agus tuarastail",
     "Previous": "Siar",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Ciallaíonn ponc glas a chaochann go mall ag barr Baile go bhfuil mód airgeadóra ar siúl.",
-    "Cashier mode off": "Mód airgeadóra as"
+    "Cashier mode off": "Mód airgeadóra as",
+    "1 device": "1 ghléas",
+    "{n} devices": "{n} gléas",
+    "Unlimited devices": "Gléasanna gan teorainn",
+    "With 1 email or up to {n} emails": "Le 1 ríomhphost nó suas le {n} ríomhphost",
+    "Your plan has no room for another email.": "Níl spás i do phlean do ríomhphost eile.",
+    "More apps from us": "Tuilleadh aipeanna uainn",
+    "Coming soon": "Ag teacht go luath",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Do 1 ghléas amháin. Má athraíonn nó má chailleann tú an gléas seo, ní mór duit ceannach arís, fiú leis an ríomhphost céanna.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tá do phlean in úsáid ar ghléas eile agus ní oibríonn sé ach ar 1 ghléas. Chun é a úsáid anseo, déan teagmháil linn.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ní oibríonn do phlean ach ar an ngléas seo. Tar éis duit logáil amach, logáil isteach arís ar an ngléas seo chun é a úsáid.",
+    "Run your shop on a big screen too. Contact us to know more.": "Reáchtáil do shiopa ar scáileán mór freisin. Déan teagmháil linn chun tuilleadh a fháil amach."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Revni, depans, kont ak salè",
     "Previous": "Anvan",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Yon pwen vèt ki klere tou dousman anwo Lakay vle di mòd kesye a limen.",
-    "Cashier mode off": "Mòd kesye etenn"
+    "Cashier mode off": "Mòd kesye etenn",
+    "1 device": "1 aparèy",
+    "{n} devices": "{n} aparèy",
+    "Unlimited devices": "Aparèy san limit",
+    "With 1 email or up to {n} emails": "Ak 1 imèl oswa jiska {n} imèl",
+    "Your plan has no room for another email.": "Plan ou a pa gen plas pou yon lòt imèl.",
+    "More apps from us": "Plis aplikasyon nou yo",
+    "Coming soon": "Ap vini byento",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Pou 1 sèl aparèy. Si ou chanje oswa pèdi aparèy sa a, ou dwe achte ankò, menm ak menm imèl la.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Plan ou a ap itilize sou yon lòt aparèy epi li mache sou 1 sèl aparèy. Pou itilize li isit la, kontakte nou.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Plan ou a mache sou aparèy sa a sèlman. Apre ou dekonekte, konekte ankò sou aparèy sa a pou itilize li.",
+    "Run your shop on a big screen too. Contact us to know more.": "Jere boutik ou sou yon gwo ekran tou. Kontakte nou pou konnen plis."
   }
 }

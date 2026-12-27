@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Teachd-a-steach, cosgaisean, cunntasan agus tuarastalan",
     "Previous": "Air ais",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Tha dotag uaine a tha a' priobadh gu slaodach aig mullach Dhachaigh a' ciallachadh gu bheil modh airgeadair air.",
-    "Cashier mode off": "Modh airgeadair dheth"
+    "Cashier mode off": "Modh airgeadair dheth",
+    "1 device": "1 inneal",
+    "{n} devices": "Innealan: {n}",
+    "Unlimited devices": "Innealan gun chrìoch",
+    "With 1 email or up to {n} emails": "Le 1 phost-d no suas ri {n}",
+    "Your plan has no room for another email.": "Chan eil àite sa phlana agad airson post-d eile.",
+    "More apps from us": "Barrachd aplacaidean bhuainn",
+    "Coming soon": "A' tighinn a dh'aithghearr",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Airson 1 inneal a-mhàin. Ma dh'atharraicheas no ma chailleas tu an t-inneal seo, feumaidh tu ceannach a-rithist, fiù 's leis an aon phost-d.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tha am plana agad ga chleachdadh air inneal eile agus obraichidh e air 1 inneal a-mhàin. Gus a chleachdadh an-seo, cuir fios thugainn.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Obraichidh am plana agad air an inneal seo a-mhàin. An dèidh clàradh a-mach, clàraich a-steach a-rithist air an inneal seo gus a chleachdadh.",
+    "Run your shop on a big screen too. Contact us to know more.": "Ruith do bhùth air sgrìn mhòr cuideachd. Cuir fios thugainn airson barrachd fiosrachaidh."
   }
 }

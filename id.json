@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Pilih Mode kasir di atas. Staf bisa berjualan, tetapi biaya, laba, stok, dan pengaturan memerlukan PIN Anda. Di Pengaturan › PIN dan kunci Anda memilih apa lagi yang boleh dilakukan staf. Catat kode pemulihan.",
     "You can change it later in Settings.": "Anda bisa mengubahnya nanti di Pengaturan.",
     "Moving from another device? Restore a backup": "Pindah dari perangkat lain? Pulihkan cadangan",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Oleh AIMZCODE. Untuk toko dengan PC, TV box atau tablet, pemindai, dan printer struk."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Oleh AIMZCODE. Untuk toko dengan PC, TV box atau tablet, pemindai, dan printer struk.",
+    "Start and home screen": "Mulai dan layar utama",
+    "Open when this device starts": "Buka saat perangkat ini menyala",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "Kasir menjadi layar utama: terbuka sendiri, dan tombol Beranda membawa Anda kembali ke sini.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "Android menanyakan aplikasi layar utama yang dipakai. Pilih Mini Billy Desk.",
+    "Choose the home app": "Pilih aplikasi layar utama",
+    "Android settings": "Setelan Android",
+    "Could not open it": "Tidak dapat membukanya",
+    "Other apps": "Aplikasi lain",
+    "The till opens by itself after you sign in to the computer.": "Kasir terbuka sendiri setelah Anda masuk ke komputer.",
+    "1 device": "1 perangkat",
+    "{n} devices": "{n} perangkat",
+    "Unlimited devices": "Perangkat tidak terbatas",
+    "With 1 email or up to {n} emails": "Dengan 1 email atau hingga {n} email",
+    "Your plan has no room for another email.": "Paket Anda tidak punya tempat untuk email lain.",
+    "More apps from us": "Aplikasi kami lainnya",
+    "Coming soon": "Segera hadir",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Hanya untuk 1 perangkat. Jika Anda mengganti atau kehilangan perangkat ini, Anda harus membeli lagi, meskipun dengan email yang sama.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Paket Anda digunakan di perangkat lain dan hanya berfungsi di 1 perangkat. Untuk menggunakannya di sini, hubungi kami.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Paket Anda hanya berfungsi di perangkat ini. Setelah keluar, masuk lagi di perangkat ini untuk menggunakannya.",
+    "Run your shop on a big screen too. Contact us to know more.": "Jalankan toko Anda di layar besar juga. Hubungi kami untuk tahu lebih lanjut."
   }
 }

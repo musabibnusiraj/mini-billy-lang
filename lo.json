@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "ລາຍຮັບ ຄ່າໃຊ້ຈ່າຍ ບັນຊີ ແລະ ເງິນເດືອນ",
     "Previous": "ກ່ອນໜ້າ",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "ຈຸດສີຂຽວທີ່ກະພິບຊ້າໆ ຢູ່ເທິງສຸດຂອງບ້ານ ໝາຍຄວາມວ່າໂໝດເງິນເປີດຢູ່",
-    "Cashier mode off": "ໂໝດເງິນປິດຢູ່"
+    "Cashier mode off": "ໂໝດເງິນປິດຢູ່",
+    "1 device": "1 ອຸປະກອນ",
+    "{n} devices": "{n} ອຸປະກອນ",
+    "Unlimited devices": "ອຸປະກອນບໍ່ຈຳກັດ",
+    "With 1 email or up to {n} emails": "ດ້ວຍ 1 ອີເມວ ຫຼື ສູງສຸດ {n} ອີເມວ",
+    "Your plan has no room for another email.": "ແຜນຂອງທ່ານບໍ່ມີບ່ອນສຳລັບອີເມວອື່ນ.",
+    "More apps from us": "ແອັບອື່ນໆຂອງພວກເຮົາ",
+    "Coming soon": "ມາໄວໆນີ້",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "ສຳລັບ 1 ອຸປະກອນເທົ່ານັ້ນ. ຖ້າທ່ານປ່ຽນ ຫຼື ເຮັດອຸປະກອນນີ້ເສຍ, ທ່ານຕ້ອງຊື້ໃໝ່ ເຖິງແມ່ນໃຊ້ອີເມວເດີມ.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ແຜນຂອງທ່ານຖືກໃຊ້ຢູ່ອຸປະກອນອື່ນ ແລະ ໃຊ້ໄດ້ພຽງ 1 ອຸປະກອນ. ເພື່ອໃຊ້ຢູ່ນີ້, ຕິດຕໍ່ພວກເຮົາ.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ແຜນຂອງທ່ານໃຊ້ໄດ້ໃນອຸປະກອນນີ້ເທົ່ານັ້ນ. ຫຼັງຈາກອອກຈາກລະບົບ, ເຂົ້າສູ່ລະບົບອີກຄັ້ງໃນອຸປະກອນນີ້ເພື່ອໃຊ້.",
+    "Run your shop on a big screen too. Contact us to know more.": "ບໍລິຫານຮ້ານຂອງທ່ານໃນຈໍໃຫຍ່ນຳ. ຕິດຕໍ່ພວກເຮົາເພື່ອຮູ້ເພີ່ມເຕີມ."
   }
 }

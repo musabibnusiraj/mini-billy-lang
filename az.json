@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Gəlir, xərclər, hesablar və maaşlar",
     "Previous": "Əvvəlki",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Ev ekranının yuxarısında yavaş-yavaş yanıb-sönən yaşıl nöqtə kassir rejiminin aktiv olduğunu bildirir.",
-    "Cashier mode off": "Kassir rejimi söndürülüb"
+    "Cashier mode off": "Kassir rejimi söndürülüb",
+    "1 device": "1 cihaz",
+    "{n} devices": "{n} cihaz",
+    "Unlimited devices": "Limitsiz cihaz",
+    "With 1 email or up to {n} emails": "1 e-poçt və ya {n}-ə qədər e-poçt ilə",
+    "Your plan has no room for another email.": "Planınızda başqa e-poçt üçün yer yoxdur.",
+    "More apps from us": "Digər tətbiqlərimiz",
+    "Coming soon": "Tezliklə",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Yalnız 1 cihaz üçün. Bu cihazı dəyişsəniz və ya itirsəniz, eyni e-poçtla belə yenidən almalısınız.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planınız başqa cihazda istifadə olunur və yalnız 1 cihazda işləyir. Bu cihazda istifadə etmək üçün bizimlə əlaqə saxlayın.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planınız yalnız bu cihazda işləyir. Çıxış etdikdən sonra istifadə üçün bu cihazda yenidən daxil olun.",
+    "Run your shop on a big screen too. Contact us to know more.": "Mağazanızı böyük ekranda da idarə edin. Ətraflı məlumat üçün bizimlə əlaqə saxlayın."
   }
 }

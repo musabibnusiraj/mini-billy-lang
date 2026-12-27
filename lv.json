@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Ienākumi, izdevumi, konti un algas",
     "Previous": "Atpakaļ",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Zaļš punkts, kas lēni mirgo ekrāna Sākums augšā, nozīmē, ka kases režīms ir ieslēgts.",
-    "Cashier mode off": "Kases režīms izslēgts"
+    "Cashier mode off": "Kases režīms izslēgts",
+    "1 device": "1 ierīce",
+    "{n} devices": "Ierīces: {n}",
+    "Unlimited devices": "Neierobežots ierīču skaits",
+    "With 1 email or up to {n} emails": "Ar 1 e-pastu vai līdz {n} e-pastiem",
+    "Your plan has no room for another email.": "Jūsu plānā nav vietas vēl vienam e-pastam.",
+    "More apps from us": "Citas mūsu lietotnes",
+    "Coming soon": "Drīzumā",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Tikai 1 ierīcei. Ja nomaināt vai pazaudējat šo ierīci, jāpērk vēlreiz, arī ar to pašu e-pastu.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Jūsu plāns tiek lietots citā ierīcē un darbojas tikai 1 ierīcē. Lai to lietotu šeit, sazinieties ar mums.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Jūsu plāns darbojas tikai šajā ierīcē. Pēc izrakstīšanās pierakstieties vēlreiz šajā ierīcē, lai to lietotu.",
+    "Run your shop on a big screen too. Contact us to know more.": "Vadiet savu veikalu arī uz liela ekrāna. Sazinieties ar mums, lai uzzinātu vairāk."
   }
 }

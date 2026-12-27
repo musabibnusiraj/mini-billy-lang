@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Inntekter, utgifter, kontoer og lønninger",
     "Previous": "Forrige",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "En grønn prikk som blinker sakte øverst på Hjem, betyr at kassemodus er på.",
-    "Cashier mode off": "Kassemodus av"
+    "Cashier mode off": "Kassemodus av",
+    "1 device": "1 enhet",
+    "{n} devices": "{n} enheter",
+    "Unlimited devices": "Ubegrenset antall enheter",
+    "With 1 email or up to {n} emails": "Med 1 e-post eller opptil {n} e-poster",
+    "Your plan has no room for another email.": "Planen din har ikke plass til en e-post til.",
+    "More apps from us": "Flere apper fra oss",
+    "Coming soon": "Kommer snart",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Kun for 1 enhet. Hvis du bytter eller mister denne enheten, må du kjøpe på nytt, også med samme e-post.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planen din brukes på en annen enhet og virker bare på 1 enhet. Kontakt oss for å bruke den her.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planen din virker bare på denne enheten. Når du har logget ut, må du logge inn igjen på denne enheten for å bruke den.",
+    "Run your shop on a big screen too. Contact us to know more.": "Driv butikken din på en stor skjerm også. Kontakt oss for å vite mer."
   }
 }

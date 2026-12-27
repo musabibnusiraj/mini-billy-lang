@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Venituri, cheltuieli, conturi și salarii",
     "Previous": "Înapoi",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Un punct verde care clipește încet în partea de sus a ecranului Acasă înseamnă că modul casier este activat.",
-    "Cashier mode off": "Mod casier dezactivat"
+    "Cashier mode off": "Mod casier dezactivat",
+    "1 device": "1 dispozitiv",
+    "{n} devices": "{n} dispozitive",
+    "Unlimited devices": "Dispozitive nelimitate",
+    "With 1 email or up to {n} emails": "Cu 1 e-mail sau până la {n} e-mailuri",
+    "Your plan has no room for another email.": "Planul dvs. nu are loc pentru încă un e-mail.",
+    "More apps from us": "Mai multe aplicații de la noi",
+    "Coming soon": "În curând",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Doar pentru 1 dispozitiv. Dacă schimbați sau pierdeți acest dispozitiv, trebuie să cumpărați din nou, chiar și cu același e-mail.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planul dvs. este folosit pe alt dispozitiv și funcționează doar pe 1 dispozitiv. Pentru a-l folosi aici, contactați-ne.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planul dvs. funcționează doar pe acest dispozitiv. După deconectare, conectați-vă din nou pe acest dispozitiv pentru a-l folosi.",
+    "Run your shop on a big screen too. Contact us to know more.": "Administrați-vă magazinul și pe un ecran mare. Contactați-ne pentru a afla mai multe."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Bevételek, kiadások, számlák és bérek",
     "Previous": "Előző",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Az Otthon tetején lassan villogó zöld pont azt jelenti, hogy a pénztáros mód be van kapcsolva.",
-    "Cashier mode off": "Pénztáros mód kikapcsolva"
+    "Cashier mode off": "Pénztáros mód kikapcsolva",
+    "1 device": "1 eszköz",
+    "{n} devices": "{n} eszköz",
+    "Unlimited devices": "Korlátlan számú eszköz",
+    "With 1 email or up to {n} emails": "1 vagy legfeljebb {n} e-mail-címmel",
+    "Your plan has no room for another email.": "A csomagjában nincs hely több e-mail-címnek.",
+    "More apps from us": "További alkalmazásaink",
+    "Coming soon": "Hamarosan",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Csak 1 eszközre. Ha lecseréli vagy elveszíti ezt az eszközt, újra meg kell vásárolnia, ugyanazzal az e-mail-címmel is.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Csomagját egy másik eszközön használják, és csak 1 eszközön működik. Ha itt szeretné használni, vegye fel velünk a kapcsolatot.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Csomagja csak ezen az eszközön működik. Kijelentkezés után ezen az eszközön jelentkezzen be újra a használatához.",
+    "Run your shop on a big screen too. Contact us to know more.": "Vezesse üzletét nagy képernyőn is. További információért vegye fel velünk a kapcsolatot."
   }
 }

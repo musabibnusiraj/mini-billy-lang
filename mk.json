@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Приходи, трошоци, сметки и плати",
     "Previous": "Претходно",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Зелена точка што бавно трепка горе на Дома значи дека е вклучен режимот на каса.",
-    "Cashier mode off": "Исклучен е режимот на каса"
+    "Cashier mode off": "Исклучен е режимот на каса",
+    "1 device": "1 уред",
+    "{n} devices": "{n} уреди",
+    "Unlimited devices": "Неограничени уреди",
+    "With 1 email or up to {n} emails": "Со 1 е-пошта или до {n} е-пошти",
+    "Your plan has no room for another email.": "Вашиот план нема место за уште една е-пошта.",
+    "More apps from us": "Повеќе наши апликации",
+    "Coming soon": "Наскоро",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Само за 1 уред. Ако го смените или изгубите овој уред, треба да купите повторно, дури и со истата е-пошта.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Вашиот план се користи на друг уред и работи само на 1 уред. За да го користите тука, контактирајте нѐ.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Вашиот план работи само на овој уред. По одјавувањето, најавете се повторно на овој уред за да го користите.",
+    "Run your shop on a big screen too. Contact us to know more.": "Водете ја вашата продавница и на голем екран. Контактирајте нѐ за да дознаете повеќе."
   }
 }

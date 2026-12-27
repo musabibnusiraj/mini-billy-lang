@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "उत्पन्न, खर्च, खाती आणि पगार",
     "Previous": "मागे",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "घर च्या वरच्या बाजूला हळू लुकलुकणारा हिरवा ठिपका म्हणजे कॅशियर मोड चालू आहे.",
-    "Cashier mode off": "कॅशियर मोड बंद आहे"
+    "Cashier mode off": "कॅशियर मोड बंद आहे",
+    "1 device": "1 डिव्हाइस",
+    "{n} devices": "{n} डिव्हाइस",
+    "Unlimited devices": "अमर्यादित डिव्हाइस",
+    "With 1 email or up to {n} emails": "1 ईमेल किंवा जास्तीत जास्त {n} ईमेलसह",
+    "Your plan has no room for another email.": "तुमच्या प्लॅनमध्ये आणखी एका ईमेलसाठी जागा नाही.",
+    "More apps from us": "आमची आणखी अ‍ॅप्स",
+    "Coming soon": "लवकरच येत आहे",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "फक्त 1 डिव्हाइससाठी. हे डिव्हाइस बदलल्यास किंवा हरवल्यास, त्याच ईमेलसहही पुन्हा खरेदी करावी लागेल.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "तुमचा प्लॅन दुसऱ्या डिव्हाइसवर वापरात आहे आणि फक्त 1 डिव्हाइसवर चालतो. इथे वापरण्यासाठी आमच्याशी संपर्क साधा.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "तुमचा प्लॅन फक्त या डिव्हाइसवर चालतो. साइन आउट केल्यानंतर, वापरण्यासाठी याच डिव्हाइसवर पुन्हा साइन इन करा.",
+    "Run your shop on a big screen too. Contact us to know more.": "तुमचे दुकान मोठ्या स्क्रीनवरही चालवा. अधिक जाणून घेण्यासाठी आमच्याशी संपर्क साधा."
   }
 }

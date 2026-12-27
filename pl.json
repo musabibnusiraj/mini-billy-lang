@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Przychody, wydatki, konta i pensje",
     "Previous": "Wstecz",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Wolno migająca zielona kropka u góry ekranu Dom oznacza, że tryb kasjera jest włączony.",
-    "Cashier mode off": "Tryb kasjera wyłączony"
+    "Cashier mode off": "Tryb kasjera wyłączony",
+    "1 device": "1 urządzenie",
+    "{n} devices": "Urządzenia: {n}",
+    "Unlimited devices": "Nieograniczona liczba urządzeń",
+    "With 1 email or up to {n} emails": "Z 1 adresem e-mail lub maksymalnie {n}",
+    "Your plan has no room for another email.": "W Twoim planie nie ma miejsca na kolejny adres e-mail.",
+    "More apps from us": "Więcej naszych aplikacji",
+    "Coming soon": "Wkrótce",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Tylko na 1 urządzenie. Jeśli zmienisz lub zgubisz to urządzenie, musisz kupić ponownie, nawet z tym samym adresem e-mail.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Twój plan jest używany na innym urządzeniu i działa tylko na 1 urządzeniu. Aby używać go tutaj, skontaktuj się z nami.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Twój plan działa tylko na tym urządzeniu. Po wylogowaniu zaloguj się ponownie na tym urządzeniu, aby z niego korzystać.",
+    "Run your shop on a big screen too. Contact us to know more.": "Prowadź swój sklep także na dużym ekranie. Skontaktuj się z nami, aby dowiedzieć się więcej."
   }
 }

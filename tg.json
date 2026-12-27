@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Даромад, хароҷот, ҳисобҳо ва маошҳо",
     "Previous": "Пештара",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Нуқтаи сабзе, ки дар болои экрани Асосӣ оҳиста милт-милт мекунад, маънои онро дорад, ки реҷаи хазинадор фаъол аст.",
-    "Cashier mode off": "Реҷаи хазинадор хомӯш аст"
+    "Cashier mode off": "Реҷаи хазинадор хомӯш аст",
+    "1 device": "1 дастгоҳ",
+    "{n} devices": "{n} дастгоҳ",
+    "Unlimited devices": "Дастгоҳҳои номаҳдуд",
+    "With 1 email or up to {n} emails": "Бо 1 почта ё то {n} почта",
+    "Your plan has no room for another email.": "Дар нақшаи шумо барои почтаи дигар ҷой нест.",
+    "More apps from us": "Барномаҳои дигари мо",
+    "Coming soon": "Ба зудӣ",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Танҳо барои 1 дастгоҳ. Агар ин дастгоҳро иваз ё гум кунед, бояд аз нав харед, ҳатто бо ҳамон почта.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Нақшаи шумо дар дастгоҳи дигар истифода мешавад ва танҳо дар 1 дастгоҳ кор мекунад. Барои истифода дар ин ҷо бо мо тамос гиред.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Нақшаи шумо танҳо дар ин дастгоҳ кор мекунад. Пас аз баромадан, барои истифода дар ҳамин дастгоҳ дубора ворид шавед.",
+    "Run your shop on a big screen too. Contact us to know more.": "Мағозаи худро дар экрани калон низ идора кунед. Барои маълумоти бештар бо мо тамос гиред."
   }
 }

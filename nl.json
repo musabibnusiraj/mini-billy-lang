@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Inkomsten, uitgaven, rekeningen en salarissen",
     "Previous": "Vorige",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Een langzaam knipperende groene stip boven aan Thuis betekent dat de kassiermodus aan staat.",
-    "Cashier mode off": "Kassiermodus uit"
+    "Cashier mode off": "Kassiermodus uit",
+    "1 device": "1 apparaat",
+    "{n} devices": "{n} apparaten",
+    "Unlimited devices": "Onbeperkt aantal apparaten",
+    "With 1 email or up to {n} emails": "Met 1 e-mailadres of maximaal {n} e-mailadressen",
+    "Your plan has no room for another email.": "Je abonnement heeft geen plaats voor nog een e-mailadres.",
+    "More apps from us": "Meer apps van ons",
+    "Coming soon": "Binnenkort",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Alleen voor 1 apparaat. Als je dit apparaat vervangt of verliest, moet je opnieuw kopen, ook met hetzelfde e-mailadres.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Je abonnement wordt op een ander apparaat gebruikt en werkt op maar 1 apparaat. Neem contact met ons op om het hier te gebruiken.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Je abonnement werkt alleen op dit apparaat. Log na het uitloggen weer in op dit apparaat om het te gebruiken.",
+    "Run your shop on a big screen too. Contact us to know more.": "Beheer je winkel ook op een groot scherm. Neem contact met ons op voor meer informatie."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Prihodki, izdatki, računi in plače",
     "Previous": "Nazaj",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Zelena pika, ki počasi utripa na vrhu zaslona domov, pomeni, da je blagajniški način vklopljen.",
-    "Cashier mode off": "Blagajniški način je izklopljen"
+    "Cashier mode off": "Blagajniški način je izklopljen",
+    "1 device": "1 naprava",
+    "{n} devices": "Naprave: {n}",
+    "Unlimited devices": "Neomejeno število naprav",
+    "With 1 email or up to {n} emails": "Z 1 e-naslovom ali do {n} e-naslovi",
+    "Your plan has no room for another email.": "V vašem paketu ni prostora za še en e-naslov.",
+    "More apps from us": "Več naših aplikacij",
+    "Coming soon": "Kmalu",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Samo za 1 napravo. Če to napravo zamenjate ali izgubite, morate kupiti znova, tudi z istim e-naslovom.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Vaš paket se uporablja na drugi napravi in deluje samo na 1 napravi. Če ga želite uporabljati tukaj, nas kontaktirajte.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Vaš paket deluje samo na tej napravi. Po odjavi se znova prijavite na tej napravi, da ga boste uporabljali.",
+    "Run your shop on a big screen too. Contact us to know more.": "Vodite svojo trgovino tudi na velikem zaslonu. Kontaktirajte nas, če želite izvedeti več."
   }
 }

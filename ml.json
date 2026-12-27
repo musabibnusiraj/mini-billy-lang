@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "വരുമാനം, ചെലവുകൾ, അക്കൗണ്ടുകൾ, ശമ്പളം",
     "Previous": "മുമ്പത്തേത്",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "വീട് പേജിന്റെ മുകളിൽ പതുക്കെ മിന്നുന്ന പച്ച പുള്ളി കാഷ്യർ മോഡ് ഓണാണെന്ന് അർത്ഥമാക്കുന്നു.",
-    "Cashier mode off": "കാഷ്യർ മോഡ് ഓഫാണ്"
+    "Cashier mode off": "കാഷ്യർ മോഡ് ഓഫാണ്",
+    "1 device": "1 ഉപകരണം",
+    "{n} devices": "{n} ഉപകരണങ്ങൾ",
+    "Unlimited devices": "പരിധിയില്ലാത്ത ഉപകരണങ്ങൾ",
+    "With 1 email or up to {n} emails": "1 ഇമെയിൽ അല്ലെങ്കിൽ പരമാവധി {n} ഇമെയിലുകൾ ഉപയോഗിച്ച്",
+    "Your plan has no room for another email.": "നിങ്ങളുടെ പ്ലാനിൽ മറ്റൊരു ഇമെയിലിന് ഇടമില്ല.",
+    "More apps from us": "ഞങ്ങളുടെ കൂടുതൽ ആപ്പുകൾ",
+    "Coming soon": "ഉടൻ വരുന്നു",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 ഉപകരണത്തിന് മാത്രം. ഈ ഉപകരണം മാറ്റുകയോ നഷ്ടപ്പെടുകയോ ചെയ്താൽ, അതേ ഇമെയിൽ ആണെങ്കിലും വീണ്ടും വാങ്ങണം.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "നിങ്ങളുടെ പ്ലാൻ മറ്റൊരു ഉപകരണത്തിൽ ഉപയോഗത്തിലാണ്, 1 ഉപകരണത്തിൽ മാത്രമേ പ്രവർത്തിക്കൂ. ഇവിടെ ഉപയോഗിക്കാൻ ഞങ്ങളെ ബന്ധപ്പെടുക.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "നിങ്ങളുടെ പ്ലാൻ ഈ ഉപകരണത്തിൽ മാത്രമേ പ്രവർത്തിക്കൂ. സൈൻ ഔട്ട് ചെയ്ത ശേഷം ഉപയോഗിക്കാൻ ഇതേ ഉപകരണത്തിൽ വീണ്ടും സൈൻ ഇൻ ചെയ്യുക.",
+    "Run your shop on a big screen too. Contact us to know more.": "നിങ്ങളുടെ കട വലിയ സ്ക്രീനിലും നടത്തൂ. കൂടുതൽ അറിയാൻ ഞങ്ങളെ ബന്ധപ്പെടുക."
   }
 }

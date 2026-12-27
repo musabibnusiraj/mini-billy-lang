@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Inntøkur, útreiðslur, kontur og lønir",
     "Previous": "Undanfarna",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Ein grønur prikkur, sum blunkar spakuliga ovast á Heim, merkir, at kassastillingin er tendrað.",
-    "Cashier mode off": "Kassastilling sløkt"
+    "Cashier mode off": "Kassastilling sløkt",
+    "1 device": "1 tól",
+    "{n} devices": "{n} tól",
+    "Unlimited devices": "Óavmarkað tól",
+    "With 1 email or up to {n} emails": "Við 1 teldupostadressu ella upp til {n}",
+    "Your plan has no room for another email.": "Tín ætlan hevur ikki pláss fyri eini teldupostadressu afturat.",
+    "More apps from us": "Fleiri appir frá okkum",
+    "Coming soon": "Kemur skjótt",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Bara til 1 tól. Um tú skiftir ella missir hetta tólið, mást tú keypa av nýggjum, eisini við somu teldupostadressu.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tín ætlan verður nýtt á einum øðrum tóli og virkar bara á 1 tóli. Set teg í samband við okkum fyri at nýta hana her.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Tín ætlan virkar bara á hesum tólinum. Tá tú hevur ritað út, rita inn aftur á hesum tólinum fyri at nýta hana.",
+    "Run your shop on a big screen too. Contact us to know more.": "Rek handil tín á einum stórum skíggja eisini. Set teg í samband við okkum fyri at vita meira."
   }
 }

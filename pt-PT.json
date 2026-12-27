@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Receitas, despesas, contas e salários",
     "Previous": "Anterior",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Um ponto verde a piscar devagar no topo do Início significa que o modo de caixa está ligado.",
-    "Cashier mode off": "Modo de caixa desligado"
+    "Cashier mode off": "Modo de caixa desligado",
+    "1 device": "1 dispositivo",
+    "{n} devices": "{n} dispositivos",
+    "Unlimited devices": "Dispositivos ilimitados",
+    "With 1 email or up to {n} emails": "Com 1 e-mail ou até {n} e-mails",
+    "Your plan has no room for another email.": "O seu plano não tem lugar para outro e-mail.",
+    "More apps from us": "Mais aplicações nossas",
+    "Coming soon": "Brevemente",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Apenas para 1 dispositivo. Se mudar ou perder este dispositivo, terá de comprar novamente, mesmo com o mesmo e-mail.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "O seu plano está a ser usado noutro dispositivo e só funciona em 1 dispositivo. Para o usar aqui, contacte-nos.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "O seu plano só funciona neste dispositivo. Depois de terminar sessão, inicie sessão novamente neste dispositivo para o usar.",
+    "Run your shop on a big screen too. Contact us to know more.": "Faça a gestão da sua loja também num ecrã grande. Contacte-nos para saber mais."
   }
 }

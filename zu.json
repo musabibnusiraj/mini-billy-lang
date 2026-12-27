@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Imali engenayo, izindleko, ama-akhawunti namaholo",
     "Previous": "Okwedlule",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Ichashazi eliluhlaza elicwayiza kancane phezulu ku-Ikhaya lisho ukuthi imodi ye-Cashier ivuliwe.",
-    "Cashier mode off": "Imodi ye-Cashier ivaliwe"
+    "Cashier mode off": "Imodi ye-Cashier ivaliwe",
+    "1 device": "Idivayisi engu-1",
+    "{n} devices": "Amadivayisi angu-{n}",
+    "Unlimited devices": "Amadivayisi angenamkhawulo",
+    "With 1 email or up to {n} emails": "Nge-imeyili engu-1 noma afika ku-{n}",
+    "Your plan has no room for another email.": "Uhlelo lwakho alunayo indawo yenye i-imeyili.",
+    "More apps from us": "Ezinye izinhlelo zethu",
+    "Coming soon": "Kuyeza maduze",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Ngedivayisi engu-1 kuphela. Uma ushintsha noma ulahlekelwa yile divayisi, kufanele uthenge futhi, ngisho nange-imeyili efanayo.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Uhlelo lwakho lusetshenziswa kwenye idivayisi futhi lusebenza kudivayisi engu-1 kuphela. Ukuze ulusebenzise lapha, xhumana nathi.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Uhlelo lwakho lusebenza kule divayisi kuphela. Ngemva kokuphuma, ngena futhi kule divayisi ukuze ulusebenzise.",
+    "Run your shop on a big screen too. Contact us to know more.": "Phatha isitolo sakho nasesikrinini esikhulu. Xhumana nathi ukuze wazi kabanzi."
   }
 }

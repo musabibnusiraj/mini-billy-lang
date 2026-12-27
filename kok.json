@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "येणावळ, खर्च, खातीं आनी पगार",
     "Previous": "फाटीं",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "घरांत च्या वयर सवकास लुकलुकपी पाचवो थेंबो म्हळ्यार कॅशियर मोड चालू आसा.",
-    "Cashier mode off": "कॅशियर मोड बंद आसा"
+    "Cashier mode off": "कॅशियर मोड बंद आसा",
+    "1 device": "1 साधन",
+    "{n} devices": "{n} साधनां",
+    "Unlimited devices": "अमर्यादीत साधनां",
+    "With 1 email or up to {n} emails": "1 ईमेल वा चडांत चड {n} ईमेल वापरून",
+    "Your plan has no room for another email.": "तुमच्या प्लानांत आनीक एका ईमेलाक सुवात ना.",
+    "More apps from us": "आमचीं आनीक ॲप्स",
+    "Coming soon": "बेगीन येता",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "फकत 1 साधना खातीर. हें साधन बदल्यार वा शेणल्यार, तेच ईमेल आसलें तरी परतून विकतें घेवचें पडटलें.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "तुमचो प्लान दुसऱ्या साधनाचेर वापरांत आसा आनी फकत 1 साधनाचेर चलता. हांगा वापरपा खातीर आमकां संपर्क सादचो.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "तुमचो प्लान फकत ह्या साधनाचेर चलता. सायन आवट केल्या उपरांत, वापरपा खातीर ह्याच साधनाचेर परत सायन इन करचें.",
+    "Run your shop on a big screen too. Contact us to know more.": "तुमचें दुकान व्हड स्क्रीनाचेर लेगीत चलयात. चड जाणून घेवपाक आमकां संपर्क सादचो."
   }
 }

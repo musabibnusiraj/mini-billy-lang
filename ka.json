@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "შემოსავალი, ხარჯები, ანგარიშები და ხელფასები",
     "Previous": "წინა",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "მწვანე წერტილი, რომელიც ნელა ციმციმებს მთავარი ეკრანის თავზე, ნიშნავს, რომ სალარო რეჟიმი ჩართულია.",
-    "Cashier mode off": "სალარო რეჟიმი გამორთულია"
+    "Cashier mode off": "სალარო რეჟიმი გამორთულია",
+    "1 device": "1 მოწყობილობა",
+    "{n} devices": "{n} მოწყობილობა",
+    "Unlimited devices": "შეუზღუდავი მოწყობილობები",
+    "With 1 email or up to {n} emails": "1 ელფოსტით ან მაქსიმუმ {n} ელფოსტით",
+    "Your plan has no room for another email.": "თქვენს გეგმაში სხვა ელფოსტის ადგილი აღარ არის.",
+    "More apps from us": "ჩვენი სხვა აპები",
+    "Coming soon": "მალე",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "მხოლოდ 1 მოწყობილობისთვის. თუ ამ მოწყობილობას შეცვლით ან დაკარგავთ, ხელახლა უნდა იყიდოთ, იმავე ელფოსტითაც კი.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "თქვენი გეგმა სხვა მოწყობილობაზე გამოიყენება და მხოლოდ 1 მოწყობილობაზე მუშაობს. აქ გამოსაყენებლად დაგვიკავშირდით.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "თქვენი გეგმა მხოლოდ ამ მოწყობილობაზე მუშაობს. გასვლის შემდეგ გამოსაყენებლად ხელახლა შედით ამავე მოწყობილობაზე.",
+    "Run your shop on a big screen too. Contact us to know more.": "მართეთ თქვენი მაღაზია დიდ ეკრანზეც. მეტის გასაგებად დაგვიკავშირდით."
   }
 }

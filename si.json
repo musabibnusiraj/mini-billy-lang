@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "ඉහළින් අයකැමි ප්‍රකාරය තෝරන්න. සේවකයින්ට විකිණිය හැක; නමුත් පිරිවැය, ලාභය, තොග සහ සැකසුම් සඳහා ඔබේ PIN එක අවශ්‍යයි. සේවකයින්ට තවත් කළ හැකි දේ සැකසුම් › PIN සහ අගුල යටතේ තෝරන්න. ප්‍රතිසාධන කේතය ලියා තබන්න.",
     "You can change it later in Settings.": "පසුව සැකසුම් තුළින් මෙය වෙනස් කළ හැක.",
     "Moving from another device? Restore a backup": "වෙනත් උපාංගයකින් මාරු වෙනවාද? උපස්ථයක් ප්‍රතිසාධනය කරන්න",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE විසින්. පරිගණකයක්, TV පෙට්ටියක් හෝ ටැබ්ලටයක්, ස්කෑනරයක් සහ රිසිට් මුද්‍රකයක් ඇති සාප්පු සඳහා."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE විසින්. පරිගණකයක්, TV පෙට්ටියක් හෝ ටැබ්ලටයක්, ස්කෑනරයක් සහ රිසිට් මුද්‍රකයක් ඇති සාප්පු සඳහා.",
+    "Start and home screen": "ආරම්භය සහ මුල් තිරය",
+    "Open when this device starts": "මෙම උපාංගය ආරම්භ වන විට විවෘත කරන්න",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "විකුණුම් තිරය මුල් තිරය බවට පත් වේ: එය ඉබේම විවෘත වන අතර Home බොත්තම ඔබව ආපසු මෙයට ගෙන එයි.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "භාවිත කළ යුතු මුල් තිර යෙදුම කුමක්දැයි Android විමසයි. Mini Billy Desk තෝරන්න.",
+    "Choose the home app": "මුල් තිර යෙදුම තෝරන්න",
+    "Android settings": "Android සැකසුම්",
+    "Could not open it": "එය විවෘත කළ නොහැකි විය",
+    "Other apps": "වෙනත් යෙදුම්",
+    "The till opens by itself after you sign in to the computer.": "ඔබ පරිගණකයට පිවිසි පසු විකුණුම් තිරය ඉබේම විවෘත වේ.",
+    "1 device": "උපාංග 1",
+    "{n} devices": "උපාංග {n}",
+    "Unlimited devices": "අසීමිත උපාංග",
+    "With 1 email or up to {n} emails": "ඊමේල් 1ක් හෝ උපරිම {n}ක් සමඟ",
+    "Your plan has no room for another email.": "ඔබේ සැලැස්මේ තවත් ඊමේල් එකකට ඉඩ නැත.",
+    "More apps from us": "අපගේ තවත් යෙදුම්",
+    "Coming soon": "ළඟදීම",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "උපාංග 1කට පමණි. මෙම උපාංගය මාරු කළහොත් හෝ නැති වුවහොත්, එකම ඊමේල් එකෙන් වුවද නැවත මිලදී ගත යුතුය.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ඔබේ සැලැස්ම වෙනත් උපාංගයක භාවිතයේ ඇති අතර එය ක්‍රියා කරන්නේ උපාංග 1ක පමණි. මෙහි භාවිත කිරීමට අප හා සම්බන්ධ වන්න.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ඔබේ සැලැස්ම ක්‍රියා කරන්නේ මෙම උපාංගයේ පමණි. වරනය වූ පසු, එය භාවිත කිරීමට මෙම උපාංගයෙන්ම නැවත පුරනය වන්න.",
+    "Run your shop on a big screen too. Contact us to know more.": "ඔබේ වෙළඳසැල විශාල තිරයකින්ද පවත්වාගෙන යන්න. වැඩි විස්තර දැනගැනීමට අප හා සම්බන්ධ වන්න."
   }
 }

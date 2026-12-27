@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Chelete e kenang, litšenyehelo, liakhaonto le meputso",
     "Previous": "E fetileng",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Letheba le letala le benyang butle ka holimo ho Lehae le bolela hore mokhoa oa cashier o buletsoe.",
-    "Cashier mode off": "Mokhoa oa cashier o tingoe"
+    "Cashier mode off": "Mokhoa oa cashier o tingoe",
+    "1 device": "Sesebelisoa se 1",
+    "{n} devices": "Lisebelisoa tse {n}",
+    "Unlimited devices": "Lisebelisoa tse se nang moeli",
+    "With 1 email or up to {n} emails": "Ka imeile e 1 kapa ho fihla ho tse {n}",
+    "Your plan has no room for another email.": "Moralo oa hau ha o na sebaka sa imeile e 'ngoe.",
+    "More apps from us": "Li-app tse ling tsa rona",
+    "Coming soon": "E tla haufinyane",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Bakeng sa sesebelisoa se 1 feela. Haeba u fetola kapa u lahleheloa ke sesebelisoa sena, u tla tlameha ho reka hape, le ka imeile e tšoanang.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Moralo oa hau o sebelisoa sesebelisoeng se seng 'me o sebetsa sesebelisoeng se 1 feela. Ho o sebelisa mona, ikopanye le rona.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Moralo oa hau o sebetsa sesebelisoeng sena feela. Ha u qeta ho tsoa, kena hape sesebelisoeng sena ho o sebelisa.",
+    "Run your shop on a big screen too. Contact us to know more.": "Tsamaisa lebenkele la hau skrineng se seholo hape. Ikopanye le rona ho tseba haholoanyane."
   }
 }

@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "উপরে ক্যাশিয়ার মোড বেছে নিন। কর্মীরা বিক্রি করতে পারবে, কিন্তু খরচ, লাভ, স্টক ও সেটিংসের জন্য আপনার PIN লাগবে। কর্মীরা আর কী করতে পারবে তা সেটিংস › PIN ও লক থেকে বেছে নিন। রিকভারি কোডটি লিখে রাখুন।",
     "You can change it later in Settings.": "পরে সেটিংস থেকে এটি বদলাতে পারবেন।",
     "Moving from another device? Restore a backup": "অন্য ডিভাইস থেকে আসছেন? একটি ব্যাকআপ পুনরুদ্ধার করুন",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE-এর তৈরি। কম্পিউটার, টিভি বক্স বা ট্যাবলেট, স্ক্যানার ও রসিদ প্রিন্টার আছে এমন দোকানের জন্য।"
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE-এর তৈরি। কম্পিউটার, টিভি বক্স বা ট্যাবলেট, স্ক্যানার ও রসিদ প্রিন্টার আছে এমন দোকানের জন্য।",
+    "Start and home screen": "চালু হওয়া ও হোম স্ক্রিন",
+    "Open when this device starts": "এই ডিভাইস চালু হলে খুলুন",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "বিক্রয় স্ক্রিনটি হোম স্ক্রিন হয়ে যায়: এটি নিজে থেকেই খোলে, আর হোম বোতাম আপনাকে এতে ফিরিয়ে আনে।",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "কোন হোম অ্যাপ ব্যবহার করবেন Android তা জিজ্ঞাসা করবে। Mini Billy Desk বেছে নিন।",
+    "Choose the home app": "হোম অ্যাপ বেছে নিন",
+    "Android settings": "Android সেটিংস",
+    "Could not open it": "এটি খোলা যায়নি",
+    "Other apps": "অন্যান্য অ্যাপ",
+    "The till opens by itself after you sign in to the computer.": "কম্পিউটারে সাইন ইন করার পর বিক্রয় স্ক্রিন নিজে থেকেই খোলে।",
+    "1 device": "১টি ডিভাইস",
+    "{n} devices": "{n}টি ডিভাইস",
+    "Unlimited devices": "আনলিমিটেড ডিভাইস",
+    "With 1 email or up to {n} emails": "১টি ইমেইল বা সর্বোচ্চ {n}টি ইমেইল দিয়ে",
+    "Your plan has no room for another email.": "আপনার প্ল্যানে আর কোনো ইমেইলের জায়গা নেই।",
+    "More apps from us": "আমাদের আরও অ্যাপ",
+    "Coming soon": "শীঘ্রই আসছে",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "শুধু ১টি ডিভাইসের জন্য। এই ডিভাইস বদলালে বা হারালে একই ইমেইল হলেও আবার কিনতে হবে।",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "আপনার প্ল্যান অন্য ডিভাইসে ব্যবহৃত হচ্ছে এবং এটি শুধু ১টি ডিভাইসে চলে। এই ডিভাইসে ব্যবহার করতে আমাদের সাথে যোগাযোগ করুন।",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "আপনার প্ল্যান শুধু এই ডিভাইসে চলে। সাইন আউট করার পরে ব্যবহার করতে এই ডিভাইসেই আবার সাইন ইন করুন।",
+    "Run your shop on a big screen too. Contact us to know more.": "আপনার দোকান বড় স্ক্রিনেও চালান। আরও জানতে আমাদের সাথে যোগাযোগ করুন।"
   }
 }

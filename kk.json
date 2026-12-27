@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Кіріс, шығындар, шоттар және жалақылар",
     "Previous": "Алдыңғы",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Үй экранының жоғарғы жағында баяу жыпылықтайтын жасыл нүкте кассир режимі қосулы екенін білдіреді.",
-    "Cashier mode off": "Кассир режимі өшірулі"
+    "Cashier mode off": "Кассир режимі өшірулі",
+    "1 device": "1 құрылғы",
+    "{n} devices": "{n} құрылғы",
+    "Unlimited devices": "Шексіз құрылғы",
+    "With 1 email or up to {n} emails": "1 поштамен немесе {n} поштаға дейін",
+    "Your plan has no room for another email.": "Жоспарыңызда тағы бір поштаға орын жоқ.",
+    "More apps from us": "Біздің басқа қолданбалар",
+    "Coming soon": "Жақында",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Тек 1 құрылғыға арналған. Бұл құрылғыны ауыстырсаңыз немесе жоғалтсаңыз, сол поштамен де қайта сатып алуыңыз керек.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Жоспарыңыз басқа құрылғыда қолданылуда және тек 1 құрылғыда жұмыс істейді. Осында қолдану үшін бізге хабарласыңыз.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Жоспарыңыз тек осы құрылғыда жұмыс істейді. Шыққаннан кейін қолдану үшін осы құрылғыда қайта кіріңіз.",
+    "Run your shop on a big screen too. Contact us to know more.": "Дүкеніңізді үлкен экранда да басқарыңыз. Көбірек білу үшін бізге хабарласыңыз."
   }
 }

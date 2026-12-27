@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Chagua Hali ya keshia juu. Wafanyakazi wanaweza kuuza, lakini gharama, faida, bidhaa zilizopo na mipangilio vinahitaji PIN yako. Katika Mipangilio › PIN na kufunga unachagua mengine wanayoweza kufanya wafanyakazi. Andika msimbo wa urejeshaji.",
     "You can change it later in Settings.": "Unaweza kuibadilisha baadaye katika Mipangilio.",
     "Moving from another device? Restore a backup": "Unahama kutoka kifaa kingine? Rejesha nakala rudufu",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Na AIMZCODE. Kwa maduka yenye kompyuta, TV box au tableti, skana na printa ya risiti."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Na AIMZCODE. Kwa maduka yenye kompyuta, TV box au tableti, skana na printa ya risiti.",
+    "Start and home screen": "Kuanza na skrini ya kwanza",
+    "Open when this device starts": "Fungua kifaa hiki kinapowashwa",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "Skrini ya mauzo inakuwa skrini ya kwanza: inajifungua yenyewe, na kitufe cha Mwanzo kinakurudisha hapo.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "Android inauliza programu ipi ya skrini ya kwanza itumike. Chagua Mini Billy Desk.",
+    "Choose the home app": "Chagua programu ya skrini ya kwanza",
+    "Android settings": "Mipangilio ya Android",
+    "Could not open it": "Haikuweza kufunguliwa",
+    "Other apps": "Programu nyingine",
+    "The till opens by itself after you sign in to the computer.": "Skrini ya mauzo inajifungua yenyewe baada ya kuingia kwenye kompyuta.",
+    "1 device": "Kifaa 1",
+    "{n} devices": "Vifaa {n}",
+    "Unlimited devices": "Vifaa visivyo na kikomo",
+    "With 1 email or up to {n} emails": "Kwa barua pepe 1 au hadi {n}",
+    "Your plan has no room for another email.": "Mpango wako hauna nafasi ya barua pepe nyingine.",
+    "More apps from us": "Programu zetu zaidi",
+    "Coming soon": "Inakuja hivi karibuni",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Kwa kifaa 1 tu. Ukibadilisha au kupoteza kifaa hiki, utahitaji kununua tena, hata kwa barua pepe ileile.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Mpango wako unatumika kwenye kifaa kingine na hufanya kazi kwenye kifaa 1 tu. Ili kuutumia hapa, wasiliana nasi.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Mpango wako hufanya kazi kwenye kifaa hiki tu. Baada ya kutoka, ingia tena kwenye kifaa hiki ili kuutumia.",
+    "Run your shop on a big screen too. Contact us to know more.": "Endesha duka lako kwenye skrini kubwa pia. Wasiliana nasi kujua zaidi."
   }
 }

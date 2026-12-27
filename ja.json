@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "収入、経費、口座、給与",
     "Previous": "前へ",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "ホームの上部でゆっくり点滅する緑の点は、レジモードがオンであることを示します。",
-    "Cashier mode off": "レジモードはオフです"
+    "Cashier mode off": "レジモードはオフです",
+    "1 device": "1台のデバイス",
+    "{n} devices": "{n}台のデバイス",
+    "Unlimited devices": "デバイス数無制限",
+    "With 1 email or up to {n} emails": "メール1件、または最大{n}件で利用可能",
+    "Your plan has no room for another email.": "ご利用のプランでは、これ以上メールアドレスを追加できません。",
+    "More apps from us": "その他のアプリ",
+    "Coming soon": "近日公開",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1台のデバイス専用です。このデバイスを変更または紛失した場合は、同じメールアドレスでも再度購入が必要です。",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ご利用のプランは別のデバイスで使用中で、1台のデバイスでのみ使えます。このデバイスで使うには、お問い合わせください。",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ご利用のプランはこのデバイスでのみ使えます。ログアウト後に使うには、このデバイスで再度ログインしてください。",
+    "Run your shop on a big screen too. Contact us to know more.": "大きな画面でもお店を運営できます。詳しくはお問い合わせください。"
   }
 }

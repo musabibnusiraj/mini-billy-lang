@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Ndalama zolowa, zowononga, maakaunti ndi malipiro",
     "Previous": "Yapita",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Kadontho kobiriwira kothwanima pang'onopang'ono pamwamba pa Kunyumba kamatanthauza kuti cashier mode yayatsidwa.",
-    "Cashier mode off": "Cashier mode yazimitsidwa"
+    "Cashier mode off": "Cashier mode yazimitsidwa",
+    "1 device": "Chipangizo 1",
+    "{n} devices": "Zipangizo {n}",
+    "Unlimited devices": "Zipangizo zopanda malire",
+    "With 1 email or up to {n} emails": "Ndi imelo 1 kapena mpaka {n}",
+    "Your plan has no room for another email.": "Pulani yanu ilibe malo a imelo ina.",
+    "More apps from us": "Mapulogalamu athu ena",
+    "Coming soon": "Zikubwera posachedwa",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Cha chipangizo 1 chokha. Mukasintha kapena kutaya chipangizochi, muyenera kugulanso, ngakhale ndi imelo yomweyo.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Pulani yanu ikugwiritsidwa ntchito pa chipangizo china ndipo imagwira pa chipangizo 1 chokha. Kuti muigwiritse ntchito pano, lumikizanani nafe.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Pulani yanu imagwira pa chipangizo ichi chokha. Mukatuluka, lowaninso pa chipangizo chomwechi kuti muigwiritse ntchito.",
+    "Run your shop on a big screen too. Contact us to know more.": "Yendetsani shopu yanu pa sikirini yaikulu nayonso. Lumikizanani nafe kuti mudziwe zambiri."
   }
 }

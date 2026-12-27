@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "הכנסות, הוצאות, חשבונות ומשכורות",
     "Previous": "הקודם",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "נקודה ירוקה שמהבהבת לאט בראש המסך בית פירושה שמצב קופאי פועל.",
-    "Cashier mode off": "מצב קופאי כבוי"
+    "Cashier mode off": "מצב קופאי כבוי",
+    "1 device": "מכשיר אחד",
+    "{n} devices": "{n} מכשירים",
+    "Unlimited devices": "מכשירים ללא הגבלה",
+    "With 1 email or up to {n} emails": "עם כתובת דוא\"ל אחת או עד {n} כתובות",
+    "Your plan has no room for another email.": "אין בתוכנית שלך מקום לכתובת דוא\"ל נוספת.",
+    "More apps from us": "עוד אפליקציות שלנו",
+    "Coming soon": "בקרוב",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "למכשיר אחד בלבד. אם תחליף או תאבד את המכשיר הזה, יהיה עליך לקנות שוב, גם עם אותה כתובת דוא\"ל.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "התוכנית שלך בשימוש במכשיר אחר ופועלת במכשיר אחד בלבד. כדי להשתמש בה כאן, צור איתנו קשר.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "התוכנית שלך פועלת רק במכשיר הזה. לאחר היציאה, היכנס שוב במכשיר הזה כדי להשתמש בה.",
+    "Run your shop on a big screen too. Contact us to know more.": "נהל את החנות שלך גם על מסך גדול. צור איתנו קשר כדי לדעת עוד."
   }
 }

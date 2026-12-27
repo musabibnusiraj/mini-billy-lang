@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Pajamos, išlaidos, sąskaitos ir atlyginimai",
     "Previous": "Atgal",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Lėtai mirksintis žalias taškas ekrano Pradžia viršuje reiškia, kad kasos režimas įjungtas.",
-    "Cashier mode off": "Kasos režimas išjungtas"
+    "Cashier mode off": "Kasos režimas išjungtas",
+    "1 device": "1 įrenginys",
+    "{n} devices": "Įrenginių: {n}",
+    "Unlimited devices": "Neribotas įrenginių skaičius",
+    "With 1 email or up to {n} emails": "Su 1 el. paštu arba iki {n} el. paštų",
+    "Your plan has no room for another email.": "Jūsų plane nėra vietos dar vienam el. paštui.",
+    "More apps from us": "Daugiau mūsų programėlių",
+    "Coming soon": "Jau greitai",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Tik 1 įrenginiui. Jei pakeisite ar pamesite šį įrenginį, turėsite pirkti iš naujo, net ir su tuo pačiu el. paštu.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Jūsų planas naudojamas kitame įrenginyje ir veikia tik 1 įrenginyje. Norėdami naudoti čia, susisiekite su mumis.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Jūsų planas veikia tik šiame įrenginyje. Atsijungę vėl prisijunkite šiame įrenginyje, kad galėtumėte jį naudoti.",
+    "Run your shop on a big screen too. Contact us to know more.": "Valdykite savo parduotuvę ir dideliame ekrane. Susisiekite su mumis ir sužinokite daugiau."
   }
 }

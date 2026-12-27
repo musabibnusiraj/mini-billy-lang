@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Üstten Kasiyer modunu seçin. Personel satış yapabilir, ancak maliyetler, kâr, stok ve ayarlar için PIN'iniz gerekir. Personelin başka neler yapabileceğini Ayarlar › PIN ve kilit bölümünde seçersiniz. Kurtarma kodunu yazın.",
     "You can change it later in Settings.": "Daha sonra Ayarlar'dan değiştirebilirsiniz.",
     "Moving from another device? Restore a backup": "Başka bir cihazdan mı geçiyorsunuz? Yedeği geri yükleyin",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE tarafından. Bilgisayarı, TV kutusu veya tableti, tarayıcısı ve fiş yazıcısı olan mağazalar için."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE tarafından. Bilgisayarı, TV kutusu veya tableti, tarayıcısı ve fiş yazıcısı olan mağazalar için.",
+    "Start and home screen": "Başlangıç ve ana ekran",
+    "Open when this device starts": "Bu cihaz açılınca aç",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "Kasa ana ekran olur: kendiliğinden açılır ve Ana Sayfa düğmesi sizi ona geri getirir.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "Android hangi ana ekran uygulamasının kullanılacağını sorar. Mini Billy Desk’i seçin.",
+    "Choose the home app": "Ana ekran uygulamasını seç",
+    "Android settings": "Android ayarları",
+    "Could not open it": "Açılamadı",
+    "Other apps": "Diğer uygulamalar",
+    "The till opens by itself after you sign in to the computer.": "Bilgisayarda oturum açtıktan sonra kasa kendiliğinden açılır.",
+    "1 device": "1 cihaz",
+    "{n} devices": "{n} cihaz",
+    "Unlimited devices": "Sınırsız cihaz",
+    "With 1 email or up to {n} emails": "1 e-posta veya en fazla {n} e-posta ile",
+    "Your plan has no room for another email.": "Planınızda başka bir e-posta için yer yok.",
+    "More apps from us": "Diğer uygulamalarımız",
+    "Coming soon": "Çok yakında",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Yalnızca 1 cihaz için. Bu cihazı değiştirir veya kaybederseniz, aynı e-posta ile bile yeniden satın almanız gerekir.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planınız başka bir cihazda kullanılıyor ve yalnızca 1 cihazda çalışır. Burada kullanmak için bize ulaşın.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planınız yalnızca bu cihazda çalışır. Çıkış yaptıktan sonra kullanmak için bu cihazda yeniden giriş yapın.",
+    "Run your shop on a big screen too. Contact us to know more.": "Mağazanızı büyük ekranda da yönetin. Daha fazla bilgi için bize ulaşın."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Tulot, kulut, tilit ja palkat",
     "Previous": "Edellinen",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Hitaasti vilkkuva vihreä piste Kotiin-näytön yläreunassa tarkoittaa, että kassatila on päällä.",
-    "Cashier mode off": "Kassatila pois päältä"
+    "Cashier mode off": "Kassatila pois päältä",
+    "1 device": "1 laite",
+    "{n} devices": "{n} laitetta",
+    "Unlimited devices": "Rajoittamaton määrä laitteita",
+    "With 1 email or up to {n} emails": "1 sähköpostilla tai enintään {n} sähköpostilla",
+    "Your plan has no room for another email.": "Tilauksessasi ei ole tilaa toiselle sähköpostille.",
+    "More apps from us": "Lisää sovelluksiamme",
+    "Coming soon": "Tulossa pian",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Vain 1 laitteelle. Jos vaihdat tai kadotat tämän laitteen, sinun on ostettava uudelleen, myös samalla sähköpostilla.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tilauksesi on käytössä toisessa laitteessa ja toimii vain 1 laitteessa. Jos haluat käyttää sitä tässä, ota yhteyttä.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Tilauksesi toimii vain tässä laitteessa. Uloskirjautumisen jälkeen kirjaudu uudelleen tässä laitteessa käyttääksesi sitä.",
+    "Run your shop on a big screen too. Contact us to know more.": "Hoida kauppaasi myös suurella näytöllä. Ota yhteyttä, niin kerromme lisää."
   }
 }

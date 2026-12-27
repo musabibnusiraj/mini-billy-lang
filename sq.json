@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Të ardhurat, shpenzimet, llogaritë dhe pagat",
     "Previous": "E mëparshmja",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Një pikë e gjelbër që pulson ngadalë në krye të ekranit Shtëpi do të thotë se modaliteti i arkëtarit është aktiv.",
-    "Cashier mode off": "Modaliteti i arkëtarit joaktiv"
+    "Cashier mode off": "Modaliteti i arkëtarit joaktiv",
+    "1 device": "1 pajisje",
+    "{n} devices": "{n} pajisje",
+    "Unlimited devices": "Pajisje pa limit",
+    "With 1 email or up to {n} emails": "Me 1 email ose deri në {n} emaile",
+    "Your plan has no room for another email.": "Plani juaj nuk ka vend për një email tjetër.",
+    "More apps from us": "Më shumë aplikacione tona",
+    "Coming soon": "Së shpejti",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Vetëm për 1 pajisje. Nëse ndërroni ose humbni këtë pajisje, duhet ta blini përsëri, edhe me të njëjtin email.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Plani juaj përdoret në një pajisje tjetër dhe punon vetëm në 1 pajisje. Për ta përdorur këtu, na kontaktoni.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Plani juaj punon vetëm në këtë pajisje. Pasi të dilni, hyni përsëri në këtë pajisje për ta përdorur.",
+    "Run your shop on a big screen too. Contact us to know more.": "Drejtoni dyqanin tuaj edhe në një ekran të madh. Na kontaktoni për të mësuar më shumë."
   }
 }

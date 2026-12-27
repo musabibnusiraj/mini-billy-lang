@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "اختر وضع الكاشير من الأعلى. يمكن للموظفين البيع، لكن التكاليف والأرباح والمخزون والإعدادات تحتاج إلى رمز PIN الخاص بك. من الإعدادات › رموز PIN والقفل تختار ما يمكن للموظفين فعله أيضًا. اكتب رمز الاسترداد واحتفظ به.",
     "You can change it later in Settings.": "يمكنك تغييرها لاحقًا من الإعدادات.",
     "Moving from another device? Restore a backup": "تنتقل من جهاز آخر؟ استعد نسخة احتياطية",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "من AIMZCODE. للمتاجر التي لديها كمبيوتر أو جهاز TV Box أو جهاز لوحي وماسح ضوئي وطابعة إيصالات."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "من AIMZCODE. للمتاجر التي لديها كمبيوتر أو جهاز TV Box أو جهاز لوحي وماسح ضوئي وطابعة إيصالات.",
+    "Start and home screen": "بدء التشغيل والشاشة الرئيسية",
+    "Open when this device starts": "الفتح عند تشغيل هذا الجهاز",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "يصبح نظام البيع هو الشاشة الرئيسية: يفتح تلقائيًا، ويعيدك زر الشاشة الرئيسية إليه.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "يسألك Android عن تطبيق الشاشة الرئيسية. اختر Mini Billy Desk.",
+    "Choose the home app": "اختيار تطبيق الشاشة الرئيسية",
+    "Android settings": "إعدادات Android",
+    "Could not open it": "تعذر فتحه",
+    "Other apps": "تطبيقات أخرى",
+    "The till opens by itself after you sign in to the computer.": "يفتح نظام البيع تلقائيًا بعد تسجيل الدخول إلى الكمبيوتر.",
+    "1 device": "جهاز واحد",
+    "{n} devices": "{n} أجهزة",
+    "Unlimited devices": "أجهزة غير محدودة",
+    "With 1 email or up to {n} emails": "ببريد إلكتروني واحد أو حتى {n} عناوين بريد",
+    "Your plan has no room for another email.": "لا تتسع خطتك لبريد إلكتروني آخر.",
+    "More apps from us": "المزيد من تطبيقاتنا",
+    "Coming soon": "قريبًا",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "لجهاز واحد فقط. إذا غيّرت هذا الجهاز أو فقدته، فعليك الشراء من جديد، حتى بالبريد الإلكتروني نفسه.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "خطتك مستخدمة على جهاز آخر وتعمل على جهاز واحد فقط. لاستخدامها على هذا الجهاز، تواصل معنا.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "تعمل خطتك على هذا الجهاز فقط. بعد تسجيل الخروج، سجّل الدخول مرة أخرى على هذا الجهاز لاستخدامها.",
+    "Run your shop on a big screen too. Contact us to know more.": "أدِر متجرك على شاشة كبيرة أيضًا. تواصل معنا لمعرفة المزيد."
   }
 }

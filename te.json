@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "ఆదాయం, ఖర్చులు, ఖాతాలు మరియు జీతాలు",
     "Previous": "మునుపటి",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "హోమ్ పైభాగంలో నెమ్మదిగా మెరిసే ఆకుపచ్చ చుక్క అంటే క్యాషియర్ మోడ్ ఆన్‌లో ఉందని అర్థం.",
-    "Cashier mode off": "క్యాషియర్ మోడ్ ఆఫ్ చేయబడింది"
+    "Cashier mode off": "క్యాషియర్ మోడ్ ఆఫ్ చేయబడింది",
+    "1 device": "1 పరికరం",
+    "{n} devices": "{n} పరికరాలు",
+    "Unlimited devices": "అపరిమిత పరికరాలు",
+    "With 1 email or up to {n} emails": "1 ఇమెయిల్ లేదా గరిష్ఠంగా {n} ఇమెయిల్‌లతో",
+    "Your plan has no room for another email.": "మీ ప్లాన్‌లో మరో ఇమెయిల్‌కు చోటు లేదు.",
+    "More apps from us": "మా మరిన్ని యాప్‌లు",
+    "Coming soon": "త్వరలో వస్తోంది",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 పరికరానికి మాత్రమే. ఈ పరికరాన్ని మార్చినా లేదా పోగొట్టుకున్నా, అదే ఇమెయిల్‌తో అయినా మళ్లీ కొనాలి.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "మీ ప్లాన్ మరో పరికరంలో వాడుకలో ఉంది, 1 పరికరంలో మాత్రమే పనిచేస్తుంది. ఇక్కడ వాడటానికి మమ్మల్ని సంప్రదించండి.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "మీ ప్లాన్ ఈ పరికరంలో మాత్రమే పనిచేస్తుంది. సైన్ అవుట్ చేసిన తర్వాత, వాడటానికి ఇదే పరికరంలో మళ్లీ సైన్ ఇన్ చేయండి.",
+    "Run your shop on a big screen too. Contact us to know more.": "మీ దుకాణాన్ని పెద్ద స్క్రీన్‌పై కూడా నడపండి. మరింత తెలుసుకోవడానికి మమ్మల్ని సంప్రదించండి."
   }
 }

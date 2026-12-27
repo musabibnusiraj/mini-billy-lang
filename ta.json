@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "மேலே காசாளர் முறையைத் தேர்ந்தெடுக்கவும். ஊழியர்கள் விற்கலாம்; ஆனால் அடக்கவிலை, லாபம், இருப்பு, அமைப்புகளுக்கு உங்கள் PIN தேவை. ஊழியர்கள் வேறு என்ன செய்யலாம் என்பதை அமைப்புகள் › PIN மற்றும் பூட்டு என்பதில் தேர்ந்தெடுக்கவும். மீட்புக் குறியீட்டை எழுதி வைக்கவும்.",
     "You can change it later in Settings.": "இதைப் பிறகு அமைப்புகளில் மாற்றலாம்.",
     "Moving from another device? Restore a backup": "வேறு சாதனத்திலிருந்து மாறுகிறீர்களா? காப்புப் பிரதியை மீட்டெடுக்கவும்",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE உருவாக்கியது. கணினி, டிவி பெட்டி அல்லது டேப்லெட், ஸ்கேனர், ரசீது அச்சுப்பொறி உள்ள கடைகளுக்கு."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE உருவாக்கியது. கணினி, டிவி பெட்டி அல்லது டேப்லெட், ஸ்கேனர், ரசீது அச்சுப்பொறி உள்ள கடைகளுக்கு.",
+    "Start and home screen": "தொடக்கமும் முகப்புத் திரையும்",
+    "Open when this device starts": "இந்தச் சாதனம் தொடங்கும்போது திற",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "விற்பனைத் திரை முகப்புத் திரையாகும்: அது தானாகவே திறக்கும், Home பொத்தான் உங்களை இதற்கே கொண்டு வரும்.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "எந்த முகப்புச் செயலியைப் பயன்படுத்த வேண்டும் என Android கேட்கும். Mini Billy Desk-ஐத் தேர்ந்தெடுங்கள்.",
+    "Choose the home app": "முகப்புச் செயலியைத் தேர்ந்தெடு",
+    "Android settings": "Android அமைப்புகள்",
+    "Could not open it": "அதைத் திறக்க முடியவில்லை",
+    "Other apps": "பிற செயலிகள்",
+    "The till opens by itself after you sign in to the computer.": "நீங்கள் கணினியில் உள்நுழைந்த பிறகு விற்பனைத் திரை தானாகவே திறக்கும்.",
+    "1 device": "1 சாதனம்",
+    "{n} devices": "{n} சாதனங்கள்",
+    "Unlimited devices": "வரம்பற்ற சாதனங்கள்",
+    "With 1 email or up to {n} emails": "1 மின்னஞ்சல் அல்லது அதிகபட்சம் {n} மின்னஞ்சல்களுடன்",
+    "Your plan has no room for another email.": "உங்கள் திட்டத்தில் இன்னொரு மின்னஞ்சலுக்கு இடமில்லை.",
+    "More apps from us": "எங்கள் மற்ற செயலிகள்",
+    "Coming soon": "விரைவில் வருகிறது",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 சாதனத்திற்கு மட்டும். இந்தச் சாதனத்தை மாற்றினாலோ தொலைத்தாலோ, அதே மின்னஞ்சலாக இருந்தாலும் மீண்டும் வாங்க வேண்டும்.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "உங்கள் திட்டம் வேறொரு சாதனத்தில் பயன்பாட்டில் உள்ளது; இது 1 சாதனத்தில் மட்டுமே இயங்கும். இங்கே பயன்படுத்த எங்களைத் தொடர்பு கொள்ளுங்கள்.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "உங்கள் திட்டம் இந்தச் சாதனத்தில் மட்டுமே இயங்கும். வெளியேறிய பின், பயன்படுத்த இதே சாதனத்தில் மீண்டும் உள்நுழையவும்.",
+    "Run your shop on a big screen too. Contact us to know more.": "உங்கள் கடையைப் பெரிய திரையிலும் நடத்துங்கள். மேலும் அறிய எங்களைத் தொடர்பு கொள்ளுங்கள்."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Tulud, kulud, kontod ja palgad",
     "Previous": "Tagasi",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Aeglaselt vilkuv roheline täpp ekraani Kodu ülaosas tähendab, et kassarežiim on sisse lülitatud.",
-    "Cashier mode off": "Kassarežiim välja lülitatud"
+    "Cashier mode off": "Kassarežiim välja lülitatud",
+    "1 device": "1 seade",
+    "{n} devices": "{n} seadet",
+    "Unlimited devices": "Piiramatu arv seadmeid",
+    "With 1 email or up to {n} emails": "1 või kuni {n} e-posti aadressiga",
+    "Your plan has no room for another email.": "Teie paketis pole ruumi veel ühele e-posti aadressile.",
+    "More apps from us": "Veel meie rakendusi",
+    "Coming soon": "Tulekul",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Ainult 1 seadmele. Kui vahetate selle seadme või kaotate selle, tuleb uuesti osta, isegi sama e-postiga.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Teie pakett on kasutusel teises seadmes ja töötab ainult 1 seadmes. Siin kasutamiseks võtke meiega ühendust.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Teie pakett töötab ainult selles seadmes. Pärast väljalogimist logige selle kasutamiseks samas seadmes uuesti sisse.",
+    "Run your shop on a big screen too. Contact us to know more.": "Juhtige oma poodi ka suurel ekraanil. Lisateabe saamiseks võtke meiega ühendust."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Einnamen, Käschten, Konten a Paien",
     "Previous": "Zréck",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "E gréngen Punkt, dee lues uewen op Doheem blénkt, heescht, datt de Keessemodus un ass.",
-    "Cashier mode off": "Keessemodus aus"
+    "Cashier mode off": "Keessemodus aus",
+    "1 device": "1 Apparat",
+    "{n} devices": "{n} Apparater",
+    "Unlimited devices": "Onlimitéiert Apparater",
+    "With 1 email or up to {n} emails": "Mat 1 E-Mail oder bis zu {n} E-Mailen",
+    "Your plan has no room for another email.": "An Ärem Plang ass keng Plaz fir nach eng E-Mail.",
+    "More apps from us": "Méi Appe vun eis",
+    "Coming soon": "Kënnt geschwënn",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Nëmme fir 1 Apparat. Wann Dir dësen Apparat wiesselt oder verléiert, musst Dir nei kafen, och mat der selwechter E-Mail.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Äre Plang gëtt op engem aneren Apparat benotzt a funktionéiert nëmmen op 1 Apparat. Fir en hei ze benotzen, kontaktéiert eis.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Äre Plang funktionéiert nëmmen op dësem Apparat. Mellt Iech nom Ofmellen erëm op dësem Apparat un, fir en ze benotzen.",
+    "Run your shop on a big screen too. Contact us to know more.": "Féiert Äre Geschäft och op engem grousse Schierm. Kontaktéiert eis, fir méi gewuer ze ginn."
   }
 }

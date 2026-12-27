@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Owó tó wọlé, ìnáwó, àkáǹtì àti owó oṣù",
     "Previous": "Tó ṣáájú",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Àmì àwọ̀ ewé tó ń tàn díẹ̀díẹ̀ ní òkè Ile túmọ̀ sí pé ipo cashier wà ní títàn.",
-    "Cashier mode off": "Ipo cashier ti wà ní pípa"
+    "Cashier mode off": "Ipo cashier ti wà ní pípa",
+    "1 device": "Ẹrọ 1",
+    "{n} devices": "Ẹrọ {n}",
+    "Unlimited devices": "Ẹrọ ailopin",
+    "With 1 email or up to {n} emails": "Pẹlu imeeli 1 tabi to {n}",
+    "Your plan has no room for another email.": "Eto rẹ ko ni aye fun imeeli miiran.",
+    "More apps from us": "Awọn app wa miiran",
+    "Coming soon": "Ń bọ̀ láìpẹ́",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Fun ẹrọ 1 nikan. Ti o ba yi ẹrọ yii pada tabi o sọnu, o gbọdọ ra lẹẹkansi, paapaa pẹlu imeeli kanna.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Eto rẹ wa ni lilo lori ẹrọ miiran, o si n ṣiṣẹ lori ẹrọ 1 nikan. Lati lo o nibi, kan si wa.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Eto rẹ n ṣiṣẹ lori ẹrọ yii nikan. Lẹhin ti o ba jade, wọle lẹẹkansi lori ẹrọ yii lati lo o.",
+    "Run your shop on a big screen too. Contact us to know more.": "Ṣakoso ile itaja rẹ lori iboju nla pẹlu. Kan si wa lati mọ siwaju sii."
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Indtægter, udgifter, konti og lønninger",
     "Previous": "Forrige",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "En grøn prik, der blinker langsomt øverst på Hjem, betyder, at kasserertilstand er aktiveret.",
-    "Cashier mode off": "Kasserertilstand deaktiveret"
+    "Cashier mode off": "Kasserertilstand deaktiveret",
+    "1 device": "1 enhed",
+    "{n} devices": "{n} enheder",
+    "Unlimited devices": "Ubegrænsede enheder",
+    "With 1 email or up to {n} emails": "Med 1 e-mail eller op til {n} e-mails",
+    "Your plan has no room for another email.": "Din plan har ikke plads til endnu en e-mail.",
+    "More apps from us": "Flere apps fra os",
+    "Coming soon": "Kommer snart",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Kun til 1 enhed. Hvis du skifter eller mister denne enhed, skal du købe igen, også med den samme e-mail.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Din plan bruges på en anden enhed og virker kun på 1 enhed. Kontakt os for at bruge den her.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Din plan virker kun på denne enhed. Når du har logget ud, skal du logge ind igen på denne enhed for at bruge den.",
+    "Run your shop on a big screen too. Contact us to know more.": "Driv også din butik på en stor skærm. Kontakt os for at vide mere."
   }
 }

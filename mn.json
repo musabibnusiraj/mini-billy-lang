@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Орлого, зардал, данс, цалин",
     "Previous": "Өмнөх",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Гэр дэлгэцийн дээд талд аажуухан анивчих ногоон цэг нь кассын горим асаалттай гэсэн үг.",
-    "Cashier mode off": "Кассын горим унтраалттай"
+    "Cashier mode off": "Кассын горим унтраалттай",
+    "1 device": "1 төхөөрөмж",
+    "{n} devices": "{n} төхөөрөмж",
+    "Unlimited devices": "Хязгааргүй төхөөрөмж",
+    "With 1 email or up to {n} emails": "1 эсвэл {n} хүртэлх имэйлээр",
+    "Your plan has no room for another email.": "Таны багцад өөр имэйл нэмэх зай алга.",
+    "More apps from us": "Манай бусад апп",
+    "Coming soon": "Удахгүй",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Зөвхөн 1 төхөөрөмжид. Энэ төхөөрөмжийг солих эсвэл алдвал ижил имэйлтэй ч дахин худалдаж авах шаардлагатай.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Таны багц өөр төхөөрөмж дээр ашиглагдаж байгаа бөгөөд зөвхөн 1 төхөөрөмж дээр ажиллана. Энд ашиглахын тулд бидэнтэй холбоо барина уу.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Таны багц зөвхөн энэ төхөөрөмж дээр ажиллана. Гарсны дараа ашиглахын тулд энэ төхөөрөмж дээр дахин нэвтэрнэ үү.",
+    "Run your shop on a big screen too. Contact us to know more.": "Дэлгүүрээ том дэлгэц дээр ч удирдаарай. Дэлгэрэнгүйг мэдэх бол бидэнтэй холбоо барина уу."
   }
 }

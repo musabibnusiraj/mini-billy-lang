@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "รายได้ ค่าใช้จ่าย บัญชี และเงินเดือน",
     "Previous": "ก่อนหน้า",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "จุดสีเขียวที่กะพริบช้า ๆ ด้านบนของหน้าบ้านหมายความว่าโหมดแคชเชียร์เปิดอยู่",
-    "Cashier mode off": "โหมดแคชเชียร์ปิดอยู่"
+    "Cashier mode off": "โหมดแคชเชียร์ปิดอยู่",
+    "1 device": "1 อุปกรณ์",
+    "{n} devices": "{n} อุปกรณ์",
+    "Unlimited devices": "อุปกรณ์ไม่จำกัด",
+    "With 1 email or up to {n} emails": "ใช้ 1 อีเมล หรือสูงสุด {n} อีเมล",
+    "Your plan has no room for another email.": "แผนของคุณไม่มีที่ว่างสำหรับอีเมลอื่น",
+    "More apps from us": "แอปอื่นๆ ของเรา",
+    "Coming soon": "เร็วๆ นี้",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "สำหรับ 1 อุปกรณ์เท่านั้น หากคุณเปลี่ยนหรือทำอุปกรณ์นี้หาย คุณต้องซื้อใหม่ แม้ใช้อีเมลเดิม",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "แผนของคุณถูกใช้บนอุปกรณ์อื่นและใช้ได้กับ 1 อุปกรณ์เท่านั้น หากต้องการใช้ที่นี่ โปรดติดต่อเรา",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "แผนของคุณใช้ได้บนอุปกรณ์นี้เท่านั้น หลังจากออกจากระบบ ให้เข้าสู่ระบบอีกครั้งบนอุปกรณ์นี้เพื่อใช้งาน",
+    "Run your shop on a big screen too. Contact us to know more.": "บริหารร้านของคุณบนจอใหญ่ได้ด้วย ติดต่อเราเพื่อดูข้อมูลเพิ่มเติม"
   }
 }

@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Kita, gastos, mga account at sahod",
     "Previous": "Nakaraan",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Ang berdeng tuldok na mabagal na kumukurap sa itaas ng Bahay ay nangangahulugang naka-on ang cashier mode.",
-    "Cashier mode off": "Naka-off ang cashier mode"
+    "Cashier mode off": "Naka-off ang cashier mode",
+    "1 device": "1 device",
+    "{n} devices": "{n} na device",
+    "Unlimited devices": "Walang limitasyong mga device",
+    "With 1 email or up to {n} emails": "Gamit ang 1 email o hanggang {n} email",
+    "Your plan has no room for another email.": "Wala nang puwang ang iyong plan para sa isa pang email.",
+    "More apps from us": "Higit pang app mula sa amin",
+    "Coming soon": "Malapit na",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Para sa 1 device lang. Kung papalitan o mawawala mo ang device na ito, kailangan mong bumili ulit, kahit pareho ang email.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ginagamit ang iyong plan sa ibang device at gumagana lang sa 1 device. Para magamit ito rito, makipag-ugnayan sa amin.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Gumagana lang ang iyong plan sa device na ito. Pagkatapos mag-sign out, mag-sign in ulit sa device na ito para magamit ito.",
+    "Run your shop on a big screen too. Contact us to know more.": "Patakbuhin din ang iyong tindahan sa malaking screen. Makipag-ugnayan sa amin para malaman ang higit pa."
   }
 }

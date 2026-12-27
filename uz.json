@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Daromad, xarajatlar, hisoblar va oyliklar",
     "Previous": "Oldingi",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Uy ekrani tepasida sekin miltillaydigan yashil nuqta kassir rejimi yoqilganini bildiradi.",
-    "Cashier mode off": "Kassir rejimi o'chirilgan"
+    "Cashier mode off": "Kassir rejimi o'chirilgan",
+    "1 device": "1 qurilma",
+    "{n} devices": "{n} qurilma",
+    "Unlimited devices": "Cheksiz qurilmalar",
+    "With 1 email or up to {n} emails": "1 ta yoki {n} tagacha elektron pochta bilan",
+    "Your plan has no room for another email.": "Rejangizda yana bir elektron pochta uchun joy yo'q.",
+    "More apps from us": "Boshqa ilovalarimiz",
+    "Coming soon": "Tez kunda",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Faqat 1 qurilma uchun. Bu qurilmani almashtirsangiz yoki yo'qotsangiz, xuddi shu elektron pochta bilan ham qayta sotib olishingiz kerak.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Rejangiz boshqa qurilmada ishlatilmoqda va faqat 1 qurilmada ishlaydi. Bu yerda ishlatish uchun biz bilan bog'laning.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Rejangiz faqat shu qurilmada ishlaydi. Chiqqandan keyin ishlatish uchun shu qurilmada qayta kiring.",
+    "Run your shop on a big screen too. Contact us to know more.": "Do'koningizni katta ekranda ham boshqaring. Ko'proq bilish uchun biz bilan bog'laning."
   }
 }

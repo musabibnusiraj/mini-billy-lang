@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Escolha Modo caixa no topo. A equipe pode vender, mas custos, lucro, estoque e configurações precisam do seu PIN. Em Configurações › PINs e bloqueio você escolhe o que mais a equipe pode fazer. Anote o código de recuperação.",
     "You can change it later in Settings.": "Você pode mudar isso depois em Configurações.",
     "Moving from another device? Restore a backup": "Vindo de outro dispositivo? Restaure um backup",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Por AIMZCODE. Para lojas com PC, TV box ou tablet, um leitor e uma impressora de recibos."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Por AIMZCODE. Para lojas com PC, TV box ou tablet, um leitor e uma impressora de recibos.",
+    "Start and home screen": "Início e tela inicial",
+    "Open when this device starts": "Abrir quando este aparelho ligar",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "O caixa vira a tela inicial: abre sozinho, e o botão Início traz você de volta a ele.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "O Android pergunta qual app de início usar. Escolha Mini Billy Desk.",
+    "Choose the home app": "Escolher o app de início",
+    "Android settings": "Configurações do Android",
+    "Could not open it": "Não foi possível abrir",
+    "Other apps": "Outros apps",
+    "The till opens by itself after you sign in to the computer.": "O caixa abre sozinho depois que você entra no computador.",
+    "1 device": "1 dispositivo",
+    "{n} devices": "{n} dispositivos",
+    "Unlimited devices": "Dispositivos ilimitados",
+    "With 1 email or up to {n} emails": "Com 1 e-mail ou até {n} e-mails",
+    "Your plan has no room for another email.": "Seu plano não tem espaço para outro e-mail.",
+    "More apps from us": "Mais aplicativos nossos",
+    "Coming soon": "Em breve",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Apenas para 1 dispositivo. Se você trocar ou perder este dispositivo, precisará comprar novamente, mesmo com o mesmo e-mail.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Seu plano está em uso em outro dispositivo e só funciona em 1 dispositivo. Para usá-lo aqui, fale conosco.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Seu plano só funciona neste dispositivo. Depois de sair, entre novamente neste dispositivo para usá-lo.",
+    "Run your shop on a big screen too. Contact us to know more.": "Gerencie sua loja também em uma tela grande. Fale conosco para saber mais."
   }
 }

@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "在顶部选择“收银员模式”。员工可以销售，但成本、利润、库存和设置需要您的 PIN。在“设置 › PIN 与锁定”中选择员工还能做什么。请记下恢复代码。",
     "You can change it later in Settings.": "您以后可以在“设置”中更改。",
     "Moving from another device? Restore a backup": "从其他设备迁移？恢复备份",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE 出品。适用于配备电脑、电视盒子或平板、扫码枪和小票打印机的店铺。"
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE 出品。适用于配备电脑、电视盒子或平板、扫码枪和小票打印机的店铺。",
+    "Start and home screen": "启动与主屏幕",
+    "Open when this device starts": "设备启动时打开",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "收银台成为主屏幕：它会自动打开，按主屏幕键即可返回。",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "Android 会询问使用哪个主屏幕应用。请选择 Mini Billy Desk。",
+    "Choose the home app": "选择主屏幕应用",
+    "Android settings": "Android 设置",
+    "Could not open it": "无法打开",
+    "Other apps": "其他应用",
+    "The till opens by itself after you sign in to the computer.": "登录电脑后，收银台会自动打开。",
+    "1 device": "1 台设备",
+    "{n} devices": "{n} 台设备",
+    "Unlimited devices": "设备数量不限",
+    "With 1 email or up to {n} emails": "使用 1 个邮箱或最多 {n} 个邮箱",
+    "Your plan has no room for another email.": "您的套餐已无法再添加邮箱。",
+    "More apps from us": "我们的更多应用",
+    "Coming soon": "即将推出",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "仅限 1 台设备。如果您更换或丢失此设备,即使使用同一邮箱也需要重新购买。",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "您的套餐正在另一台设备上使用,且只能在 1 台设备上使用。如需在此使用,请联系我们。",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "您的套餐只能在此设备上使用。退出登录后,请在此设备上重新登录以继续使用。",
+    "Run your shop on a big screen too. Contact us to know more.": "在大屏幕上也能经营您的店铺。联系我们了解更多。"
   }
 }

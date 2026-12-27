@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Доходы, расходы, счета и зарплаты",
     "Previous": "Назад",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Медленно мигающая зелёная точка вверху экрана «Главная» означает, что режим кассира включен.",
-    "Cashier mode off": "Режим кассира выключен"
+    "Cashier mode off": "Режим кассира выключен",
+    "1 device": "1 устройство",
+    "{n} devices": "Устройств: {n}",
+    "Unlimited devices": "Неограниченное количество устройств",
+    "With 1 email or up to {n} emails": "С 1 адресом почты или до {n} адресов",
+    "Your plan has no room for another email.": "В вашем плане нет места для ещё одного адреса почты.",
+    "More apps from us": "Другие наши приложения",
+    "Coming soon": "Скоро",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Только для 1 устройства. Если вы смените или потеряете это устройство, нужно купить снова, даже с той же почтой.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ваш план используется на другом устройстве и работает только на 1 устройстве. Чтобы пользоваться им здесь, свяжитесь с нами.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ваш план работает только на этом устройстве. После выхода войдите снова на этом устройстве, чтобы пользоваться им.",
+    "Run your shop on a big screen too. Contact us to know more.": "Управляйте магазином и на большом экране. Свяжитесь с нами, чтобы узнать больше."
   }
 }

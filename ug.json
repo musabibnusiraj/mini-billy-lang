@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "كىرىم، چىقىم، ھېسابات ۋە مائاشلار",
     "Previous": "ئالدىنقى",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "ئۆي ئېكرانىنىڭ ئۈستىدە ئاستا ئۆچۈپ-يانىدىغان يېشىل چېكىت كاسسىر ھالىتىنىڭ ئوچۇقلۇقىنى بىلدۈرىدۇ.",
-    "Cashier mode off": "كاسسىر ھالىتى تاقاق"
+    "Cashier mode off": "كاسسىر ھالىتى تاقاق",
+    "1 device": "1 ئۈسكۈنە",
+    "{n} devices": "{n} ئۈسكۈنە",
+    "Unlimited devices": "چەكلىمىسىز ئۈسكۈنە",
+    "With 1 email or up to {n} emails": "1 ئېلخەت ياكى ئەڭ كۆپ {n} ئېلخەت بىلەن",
+    "Your plan has no room for another email.": "پىلانىڭىزدا يەنە بىر ئېلخەتكە ئورۇن يوق.",
+    "More apps from us": "باشقا ئەپلىرىمىز",
+    "Coming soon": "يېقىندا",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "پەقەت 1 ئۈسكۈنە ئۈچۈن. بۇ ئۈسكۈنىنى ئالماشتۇرسىڭىز ياكى يۈتتۈرۈپ قويسىڭىز، ئوخشاش ئېلخەت بىلەنمۇ قايتا سېتىۋېلىشىڭىز كېرەك.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "پىلانىڭىز باشقا ئۈسكۈنىدە ئىشلىتىلىۋاتىدۇ ۋە پەقەت 1 ئۈسكۈنىدە ئىشلەيدۇ. بۇ يەردە ئىشلىتىش ئۈچۈن بىز بىلەن ئالاقىلىشىڭ.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "پىلانىڭىز پەقەت بۇ ئۈسكۈنىدە ئىشلەيدۇ. چىكىنگەندىن كېيىن، ئىشلىتىش ئۈچۈن مۇشۇ ئۈسكۈنىدە قايتا كىرىڭ.",
+    "Run your shop on a big screen too. Contact us to know more.": "دۇكىنىڭىزنى چوڭ ئېكراندىمۇ باشقۇرۇڭ. تېخىمۇ كۆپ بىلىش ئۈچۈن بىز بىلەن ئالاقىلىشىڭ."
   }
 }

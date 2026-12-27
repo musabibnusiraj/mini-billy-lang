@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "عاید، لګښتونه، حسابونه او معاشونه",
     "Previous": "مخکینی",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "د کور په سر کې ورو رپېدونکی شین ټکی دا معنا لري چې د کیشیر حالت چالان دی.",
-    "Cashier mode off": "د کیشیر حالت بند دی"
+    "Cashier mode off": "د کیشیر حالت بند دی",
+    "1 device": "۱ وسیله",
+    "{n} devices": "{n} وسیلې",
+    "Unlimited devices": "لامحدود وسیلې",
+    "With 1 email or up to {n} emails": "د ۱ ایمیل یا تر {n} ایمیلونو سره",
+    "Your plan has no room for another email.": "ستاسو پلان د بل ایمیل لپاره ځای نه لري.",
+    "More apps from us": "زموږ نور اپونه",
+    "Coming soon": "ډېر ژر",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "یوازې د ۱ وسیلې لپاره. که دا وسیله بدله یا ورکه کړئ، باید بیا یې واخلئ، حتی په هماغه ایمیل.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ستاسو پلان په بله وسیله کارول کېږي او یوازې په ۱ وسیله کار کوي. دلته د کارولو لپاره موږ سره اړیکه ونیسئ.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ستاسو پلان یوازې په دې وسیله کار کوي. له وتلو وروسته، د کارولو لپاره په همدې وسیله بیا ننوځئ.",
+    "Run your shop on a big screen too. Contact us to know more.": "خپل دوکان په لویه پرده هم وچلوئ. د نورو معلوماتو لپاره موږ سره اړیکه ونیسئ."
   }
 }

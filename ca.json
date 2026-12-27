@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Ingressos, despeses, comptes i salaris",
     "Previous": "Anterior",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Un punt verd que parpelleja lentament a la part superior de Casa vol dir que el mode caixer està activat.",
-    "Cashier mode off": "Mode caixer desactivat"
+    "Cashier mode off": "Mode caixer desactivat",
+    "1 device": "1 dispositiu",
+    "{n} devices": "{n} dispositius",
+    "Unlimited devices": "Dispositius il·limitats",
+    "With 1 email or up to {n} emails": "Amb 1 correu o fins a {n} correus",
+    "Your plan has no room for another email.": "El vostre pla no té lloc per a un altre correu.",
+    "More apps from us": "Més aplicacions nostres",
+    "Coming soon": "Properament",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Només per a 1 dispositiu. Si canvieu o perdeu aquest dispositiu, l'haureu de tornar a comprar, fins i tot amb el mateix correu.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "El vostre pla s'utilitza en un altre dispositiu i només funciona en 1 dispositiu. Per utilitzar-lo aquí, contacteu amb nosaltres.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "El vostre pla només funciona en aquest dispositiu. Després de tancar la sessió, torneu-la a iniciar en aquest dispositiu per utilitzar-lo.",
+    "Run your shop on a big screen too. Contact us to know more.": "Porteu la vostra botiga també en una pantalla gran. Contacteu amb nosaltres per saber-ne més."
   }
 }

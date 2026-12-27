@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "داهات، خەرجی، ژمارە و مووچەکان",
     "Previous": "پێشتر",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "خاڵێکی سەوز کە بە هێواشی لە سەرەوەی ماڵەوە دەکوژێتەوە و دادەگیرسێت، واتە دۆخی کاشێر چالاکە.",
-    "Cashier mode off": "دۆخی کاشێر ناچالاکە"
+    "Cashier mode off": "دۆخی کاشێر ناچالاکە",
+    "1 device": "١ ئامێر",
+    "{n} devices": "{n} ئامێر",
+    "Unlimited devices": "ئامێری بێ سنوور",
+    "With 1 email or up to {n} emails": "بە ١ ئیمەیڵ یان تا {n} ئیمەیڵ",
+    "Your plan has no room for another email.": "پلانەکەت جێگەی ئیمەیڵێکی تری نییە.",
+    "More apps from us": "ئەپی زیاتری ئێمە",
+    "Coming soon": "بەم زووانە",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "تەنها بۆ ١ ئامێر. ئەگەر ئەم ئامێرە بگۆڕیت یان ونی بکەیت، دەبێت دووبارە بیکڕیتەوە، تەنانەت بە هەمان ئیمەیڵ.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "پلانەکەت لە ئامێرێکی تر بەکاردێت و تەنها لەسەر ١ ئامێر کاردەکات. بۆ بەکارهێنانی لێرە پەیوەندیمان پێوە بکەن.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "پلانەکەت تەنها لەسەر ئەم ئامێرە کاردەکات. دوای چوونەدەرەوە، بۆ بەکارهێنانی دووبارە لەم ئامێرە بچۆ ژوورەوە.",
+    "Run your shop on a big screen too. Contact us to know more.": "دوکانەکەت لەسەر شاشەی گەورەش بەڕێوە ببە. بۆ زانیاری زیاتر پەیوەندیمان پێوە بکە."
   }
 }

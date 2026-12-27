@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "اوپر کیشیئر موڈ منتخب کریں۔ عملہ فروخت کر سکتا ہے، لیکن لاگت، منافع، اسٹاک اور ترتیبات کے لیے آپ کا PIN درکار ہے۔ عملہ مزید کیا کر سکتا ہے، یہ ترتیبات › PIN اور لاک میں منتخب کریں۔ ریکوری کوڈ لکھ لیں۔",
     "You can change it later in Settings.": "آپ اسے بعد میں ترتیبات میں بدل سکتے ہیں۔",
     "Moving from another device? Restore a backup": "کسی دوسری ڈیوائس سے آ رہے ہیں؟ بیک اپ بحال کریں",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE کی جانب سے۔ ایسی دکانوں کے لیے جن کے پاس کمپیوٹر، ٹی وی باکس یا ٹیبلٹ، اسکینر اور رسید پرنٹر ہو۔"
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "AIMZCODE کی جانب سے۔ ایسی دکانوں کے لیے جن کے پاس کمپیوٹر، ٹی وی باکس یا ٹیبلٹ، اسکینر اور رسید پرنٹر ہو۔",
+    "Start and home screen": "آغاز اور ہوم اسکرین",
+    "Open when this device starts": "یہ ڈیوائس چالو ہونے پر کھولیں",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "فروخت کی اسکرین ہی ہوم اسکرین بن جاتی ہے: یہ خود کھلتی ہے اور ہوم بٹن آپ کو اسی پر واپس لاتا ہے۔",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "Android پوچھے گا کہ کون سی ہوم ایپ استعمال کرنی ہے۔ Mini Billy Desk چنیں۔",
+    "Choose the home app": "ہوم ایپ چنیں",
+    "Android settings": "Android کی ترتیبات",
+    "Could not open it": "اسے کھولا نہیں جا سکا",
+    "Other apps": "دوسری ایپس",
+    "The till opens by itself after you sign in to the computer.": "کمپیوٹر میں سائن اِن کرنے کے بعد فروخت کی اسکرین خود کھل جاتی ہے۔",
+    "1 device": "1 ڈیوائس",
+    "{n} devices": "{n} ڈیوائسز",
+    "Unlimited devices": "لامحدود ڈیوائسز",
+    "With 1 email or up to {n} emails": "1 ای میل یا زیادہ سے زیادہ {n} ای میلز کے ساتھ",
+    "Your plan has no room for another email.": "آپ کے پلان میں مزید ای میل کی گنجائش نہیں ہے۔",
+    "More apps from us": "ہماری مزید ایپس",
+    "Coming soon": "جلد آ رہا ہے",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "صرف 1 ڈیوائس کے لیے۔ یہ ڈیوائس بدلنے یا گم ہونے پر، اسی ای میل سے بھی دوبارہ خریدنا ہوگا۔",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "آپ کا پلان دوسری ڈیوائس پر استعمال ہو رہا ہے اور صرف 1 ڈیوائس پر چلتا ہے۔ یہاں استعمال کرنے کے لیے ہم سے رابطہ کریں۔",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "آپ کا پلان صرف اسی ڈیوائس پر چلتا ہے۔ سائن آؤٹ کے بعد استعمال کے لیے اسی ڈیوائس پر دوبارہ سائن ان کریں۔",
+    "Run your shop on a big screen too. Contact us to know more.": "اپنی دکان بڑی اسکرین پر بھی چلائیں۔ مزید جاننے کے لیے ہم سے رابطہ کریں۔"
   }
 }

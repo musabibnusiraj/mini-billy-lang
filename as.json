@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "আয়, খৰচ, একাউণ্ট আৰু দৰমহা",
     "Previous": "আগৰ",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "ঘৰ ৰ ওপৰত লাহে লাহে জ্বলি-নুমাই থকা সেউজীয়া বিন্দুটোৱে কেচিয়াৰ মোড অন থকা বুজায়।",
-    "Cashier mode off": "কেচিয়াৰ মোড অফ"
+    "Cashier mode off": "কেচিয়াৰ মোড অফ",
+    "1 device": "১টা ডিভাইচ",
+    "{n} devices": "{n}টা ডিভাইচ",
+    "Unlimited devices": "সীমাহীন ডিভাইচ",
+    "With 1 email or up to {n} emails": "১টা ইমেইল বা সৰ্বাধিক {n}টা ইমেইলৰ সৈতে",
+    "Your plan has no room for another email.": "আপোনাৰ প্লেনত আন এটা ইমেইলৰ বাবে ঠাই নাই।",
+    "More apps from us": "আমাৰ আৰু এপ",
+    "Coming soon": "সোনকালে আহি আছে",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "কেৱল ১টা ডিভাইচৰ বাবে। এই ডিভাইচ সলনি কৰিলে বা হেৰুৱালে একে ইমেইল হ'লেও আকৌ কিনিব লাগিব।",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "আপোনাৰ প্লেন আন এটা ডিভাইচত ব্যৱহৃত হৈ আছে আৰু ই কেৱল ১টা ডিভাইচত কাম কৰে। ইয়াত ব্যৱহাৰ কৰিবলৈ আমাৰ সৈতে যোগাযোগ কৰক।",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "আপোনাৰ প্লেন কেৱল এই ডিভাইচত কাম কৰে। ছাইন আউট কৰাৰ পিছত ব্যৱহাৰ কৰিবলৈ এই ডিভাইচতে আকৌ ছাইন ইন কৰক।",
+    "Run your shop on a big screen too. Contact us to know more.": "আপোনাৰ দোকান ডাঙৰ স্ক্ৰীনতো চলাওক। অধিক জানিবলৈ আমাৰ সৈতে যোগাযোগ কৰক।"
   }
 }

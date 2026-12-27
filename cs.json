@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Příjmy, výdaje, účty a mzdy",
     "Previous": "Zpět",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Pomalu blikající zelená tečka nahoře na obrazovce Domů znamená, že režim pokladny je zapnutý.",
-    "Cashier mode off": "Režim pokladny vypnutý"
+    "Cashier mode off": "Režim pokladny vypnutý",
+    "1 device": "1 zařízení",
+    "{n} devices": "Zařízení: {n}",
+    "Unlimited devices": "Neomezený počet zařízení",
+    "With 1 email or up to {n} emails": "S 1 e-mailem nebo až {n} e-maily",
+    "Your plan has no room for another email.": "Ve vašem plánu není místo pro další e-mail.",
+    "More apps from us": "Další naše aplikace",
+    "Coming soon": "Již brzy",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Pouze pro 1 zařízení. Pokud toto zařízení vyměníte nebo ztratíte, musíte plán koupit znovu, i se stejným e-mailem.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Váš plán se používá na jiném zařízení a funguje jen na 1 zařízení. Chcete-li ho používat zde, kontaktujte nás.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Váš plán funguje jen na tomto zařízení. Po odhlášení se na tomto zařízení znovu přihlaste, abyste ho mohli používat.",
+    "Run your shop on a big screen too. Contact us to know more.": "Provozujte svůj obchod i na velké obrazovce. Kontaktujte nás a dozvíte se více."
   }
 }

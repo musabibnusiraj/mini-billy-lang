@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Inkomste, uitgawes, rekeninge en salarisse",
     "Previous": "Vorige",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "'n Groen kolletjie wat stadig bo-aan Tuis flikker, beteken dat kassiermodus aan is.",
-    "Cashier mode off": "Kassiermodus af"
+    "Cashier mode off": "Kassiermodus af",
+    "1 device": "1 toestel",
+    "{n} devices": "{n} toestelle",
+    "Unlimited devices": "Onbeperkte toestelle",
+    "With 1 email or up to {n} emails": "Met 1 e-pos of tot {n} e-posse",
+    "Your plan has no room for another email.": "Jou plan het nie plek vir nog 'n e-pos nie.",
+    "More apps from us": "Meer apps van ons",
+    "Coming soon": "Kom binnekort",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Slegs vir 1 toestel. As jy hierdie toestel verander of verloor, moet jy weer koop, selfs met dieselfde e-pos.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Jou plan word op 'n ander toestel gebruik en werk net op 1 toestel. Kontak ons om dit op hierdie een te gebruik.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Jou plan werk net op hierdie toestel. Nadat jy uitgeteken het, teken weer op hierdie toestel in om dit te gebruik.",
+    "Run your shop on a big screen too. Contact us to know more.": "Bestuur jou winkel ook op 'n groot skerm. Kontak ons om meer te weet."
   }
 }

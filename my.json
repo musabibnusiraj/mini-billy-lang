@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "ဝင်ငွေ၊ အသုံးစရိတ်၊ အကောင့်နှင့် လစာများ",
     "Previous": "နောက်သို့",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "အိမ် အပေါ်ဘက်တွင် ဖြည်းဖြည်းမှိတ်တုတ်မှိတ်တုတ်လင်းနေသော အစိမ်းစက်သည် ငွေကိုင်မုဒ် ဖွင့်ထားသည်ဟု ဆိုလိုသည်။",
-    "Cashier mode off": "ငွေကိုင်မုဒ် ပိတ်ထားသည်"
+    "Cashier mode off": "ငွေကိုင်မုဒ် ပိတ်ထားသည်",
+    "1 device": "စက် 1 လုံး",
+    "{n} devices": "စက် {n} လုံး",
+    "Unlimited devices": "စက် အကန့်အသတ်မရှိ",
+    "With 1 email or up to {n} emails": "အီးမေးလ် 1 ခု သို့မဟုတ် အများဆုံး {n} ခုဖြင့်",
+    "Your plan has no room for another email.": "သင့်အစီအစဉ်တွင် နောက်ထပ်အီးမေးလ်အတွက် နေရာမရှိပါ။",
+    "More apps from us": "ကျွန်ုပ်တို့၏ အခြားအက်ပ်များ",
+    "Coming soon": "မကြာမီလာမည်",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "စက် 1 လုံးအတွက်သာ။ ဤစက်ကို ပြောင်းလျှင် သို့မဟုတ် ပျောက်လျှင် အီးမေးလ်တူသော်လည်း ထပ်မံဝယ်ယူရပါမည်။",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "သင့်အစီအစဉ်ကို အခြားစက်တွင် အသုံးပြုနေပြီး စက် 1 လုံးတွင်သာ အလုပ်လုပ်သည်။ ဤစက်တွင် သုံးရန် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "သင့်အစီအစဉ်သည် ဤစက်တွင်သာ အလုပ်လုပ်သည်။ ထွက်ပြီးနောက် အသုံးပြုရန် ဤစက်တွင် ပြန်ဝင်ပါ။",
+    "Run your shop on a big screen too. Contact us to know more.": "သင့်ဆိုင်ကို စခရင်အကြီးပေါ်တွင်လည်း စီမံပါ။ ပိုမိုသိရှိရန် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
   }
 }

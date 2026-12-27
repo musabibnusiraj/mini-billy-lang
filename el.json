@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Έσοδα, έξοδα, λογαριασμοί και μισθοί",
     "Previous": "Προηγούμενο",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Μια πράσινη κουκκίδα που αναβοσβήνει αργά στο πάνω μέρος της οθόνης Σπίτι σημαίνει ότι η λειτουργία ταμείου είναι ενεργή.",
-    "Cashier mode off": "Λειτουργία ταμείου ανενεργή"
+    "Cashier mode off": "Λειτουργία ταμείου ανενεργή",
+    "1 device": "1 συσκευή",
+    "{n} devices": "{n} συσκευές",
+    "Unlimited devices": "Απεριόριστες συσκευές",
+    "With 1 email or up to {n} emails": "Με 1 email ή έως {n} email",
+    "Your plan has no room for another email.": "Το πρόγραμμά σας δεν έχει χώρο για άλλο email.",
+    "More apps from us": "Περισσότερες εφαρμογές μας",
+    "Coming soon": "Σύντομα",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Μόνο για 1 συσκευή. Αν αλλάξετε ή χάσετε αυτή τη συσκευή, πρέπει να αγοράσετε ξανά, ακόμη και με το ίδιο email.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Το πρόγραμμά σας χρησιμοποιείται σε άλλη συσκευή και λειτουργεί μόνο σε 1 συσκευή. Για να το χρησιμοποιήσετε εδώ, επικοινωνήστε μαζί μας.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Το πρόγραμμά σας λειτουργεί μόνο σε αυτή τη συσκευή. Μετά την αποσύνδεση, συνδεθείτε ξανά σε αυτή τη συσκευή για να το χρησιμοποιήσετε.",
+    "Run your shop on a big screen too. Contact us to know more.": "Διαχειριστείτε το κατάστημά σας και σε μεγάλη οθόνη. Επικοινωνήστε μαζί μας για να μάθετε περισσότερα."
   }
 }

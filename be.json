@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Даходы, выдаткі, рахункі і зарплаты",
     "Previous": "Назад",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Зялёная кропка, якая павольна міргае ўверсе экрана «дадому», азначае, што рэжым касіра ўключаны.",
-    "Cashier mode off": "Рэжым касіра выключаны"
+    "Cashier mode off": "Рэжым касіра выключаны",
+    "1 device": "1 прылада",
+    "{n} devices": "Прылад: {n}",
+    "Unlimited devices": "Неабмежаваная колькасць прылад",
+    "With 1 email or up to {n} emails": "З 1 адрасам пошты або да {n} адрасоў",
+    "Your plan has no room for another email.": "У вашым плане няма месца для яшчэ аднаго адраса пошты.",
+    "More apps from us": "Іншыя нашы праграмы",
+    "Coming soon": "Хутка",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Толькі для 1 прылады. Калі вы зменіце або страціце гэту прыладу, трэба купіць зноў, нават з той жа поштай.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ваш план выкарыстоўваецца на іншай прыладзе і працуе толькі на 1 прыладзе. Каб карыстацца ім тут, звяжыцеся з намі.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ваш план працуе толькі на гэтай прыладзе. Пасля выхаду ўвайдзіце зноў на гэтай прыладзе, каб карыстацца ім.",
+    "Run your shop on a big screen too. Contact us to know more.": "Кіруйце крамай і на вялікім экране. Звяжыцеся з намі, каб даведацца больш."
   }
 }

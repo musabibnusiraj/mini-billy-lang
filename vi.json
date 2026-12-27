@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Thu nhập, chi phí, tài khoản và tiền lương",
     "Previous": "Trước",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Chấm xanh lá nhấp nháy chậm ở đầu Trang chủ nghĩa là chế độ thu ngân đang bật.",
-    "Cashier mode off": "Chế độ thu ngân đang tắt"
+    "Cashier mode off": "Chế độ thu ngân đang tắt",
+    "1 device": "1 thiết bị",
+    "{n} devices": "{n} thiết bị",
+    "Unlimited devices": "Không giới hạn thiết bị",
+    "With 1 email or up to {n} emails": "Với 1 email hoặc tối đa {n} email",
+    "Your plan has no room for another email.": "Gói của bạn không còn chỗ cho email khác.",
+    "More apps from us": "Ứng dụng khác của chúng tôi",
+    "Coming soon": "Sắp ra mắt",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Chỉ dành cho 1 thiết bị. Nếu bạn đổi hoặc mất thiết bị này, bạn phải mua lại, kể cả với cùng email.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Gói của bạn đang được dùng trên thiết bị khác và chỉ hoạt động trên 1 thiết bị. Để dùng ở đây, hãy liên hệ với chúng tôi.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Gói của bạn chỉ hoạt động trên thiết bị này. Sau khi đăng xuất, hãy đăng nhập lại trên thiết bị này để sử dụng.",
+    "Run your shop on a big screen too. Contact us to know more.": "Quản lý cửa hàng của bạn trên cả màn hình lớn. Liên hệ với chúng tôi để biết thêm."
   }
 }

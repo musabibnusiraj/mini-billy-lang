@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "आमदनी, खर्चा, खाता आ वेतन",
     "Previous": "पाछाँ",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "घर क ऊपर धीरे-धीरे टिमटिमाइत हरियर बिंदु बतबैत अछि जे कैशियर मोड चालू अछि।",
-    "Cashier mode off": "कैशियर मोड बंद"
+    "Cashier mode off": "कैशियर मोड बंद",
+    "1 device": "1 डिवाइस",
+    "{n} devices": "{n} डिवाइस",
+    "Unlimited devices": "असीमित डिवाइस",
+    "With 1 email or up to {n} emails": "1 ईमेल वा अधिकतम {n} ईमेलक संग",
+    "Your plan has no room for another email.": "अहाँक प्लान मे एकटा आओर ईमेल लेल जगह नहि अछि।",
+    "More apps from us": "हमर आओर ऐप",
+    "Coming soon": "जल्दिए आबि रहल अछि",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "केवल 1 डिवाइसक लेल। ई डिवाइस बदलला वा हेरयला पर, ओही ईमेल सँ सेहो फेर सँ कीनय पड़त।",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "अहाँक प्लान दोसर डिवाइस पर चलि रहल अछि आ केवल 1 डिवाइस पर काज करैत अछि। एतय उपयोग करबाक लेल हमसे संपर्क करें।",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "अहाँक प्लान केवल एहि डिवाइस पर काज करैत अछि। साइन आउट केलाक बाद, उपयोग लेल एही डिवाइस पर फेर सँ साइन इन करू।",
+    "Run your shop on a big screen too. Contact us to know more.": "अपन दोकान पैघ स्क्रीन पर सेहो चलाउ। बेसी जनबाक लेल हमरा सभ सँ संपर्क करू।"
   }
 }

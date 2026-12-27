@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Tekjur, útgjöld, reikningar og laun",
     "Previous": "Fyrra",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Grænn punktur sem blikkar hægt efst á Heim þýðir að gjaldkerahamur er virkur.",
-    "Cashier mode off": "Gjaldkerahamur óvirkur"
+    "Cashier mode off": "Gjaldkerahamur óvirkur",
+    "1 device": "1 tæki",
+    "{n} devices": "{n} tæki",
+    "Unlimited devices": "Ótakmarkaður fjöldi tækja",
+    "With 1 email or up to {n} emails": "Með 1 netfangi eða allt að {n} netföngum",
+    "Your plan has no room for another email.": "Áskriftin þín hefur ekki pláss fyrir annað netfang.",
+    "More apps from us": "Fleiri öpp frá okkur",
+    "Coming soon": "Væntanlegt",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Aðeins fyrir 1 tæki. Ef þú skiptir um eða týnir þessu tæki þarftu að kaupa aftur, jafnvel með sama netfangi.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Áskriftin þín er í notkun á öðru tæki og virkar aðeins á 1 tæki. Hafðu samband við okkur til að nota hana hér.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Áskriftin þín virkar aðeins á þessu tæki. Eftir útskráningu skaltu skrá þig aftur inn á þessu tæki til að nota hana.",
+    "Run your shop on a big screen too. Contact us to know more.": "Rektu verslunina þína líka á stórum skjá. Hafðu samband við okkur til að vita meira."
   }
 }

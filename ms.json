@@ -2572,6 +2572,26 @@
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Pilih Mod juruwang di atas. Kakitangan boleh menjual, tetapi kos, untung, stok dan tetapan memerlukan PIN anda. Di Tetapan › PIN dan kunci anda memilih perkara lain yang boleh dilakukan kakitangan. Catat kod pemulihan.",
     "You can change it later in Settings.": "Anda boleh menukarnya kemudian di Tetapan.",
     "Moving from another device? Restore a backup": "Berpindah dari peranti lain? Pulihkan sandaran",
-    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Oleh AIMZCODE. Untuk kedai dengan PC, kotak TV atau tablet, pengimbas dan pencetak resit."
+    "By AIMZCODE. For shops with a PC, TV box or tablet, a scanner and a receipt printer.": "Oleh AIMZCODE. Untuk kedai dengan PC, kotak TV atau tablet, pengimbas dan pencetak resit.",
+    "Start and home screen": "Permulaan dan skrin utama",
+    "Open when this device starts": "Buka apabila peranti ini dihidupkan",
+    "The till becomes the home screen: it opens by itself, and the Home button brings you back to it.": "Kaunter jualan menjadi skrin utama: ia terbuka sendiri, dan butang Utama membawa anda kembali kepadanya.",
+    "Android asks which home app to use. Choose Mini Billy Desk.": "Android bertanya aplikasi skrin utama yang hendak digunakan. Pilih Mini Billy Desk.",
+    "Choose the home app": "Pilih aplikasi skrin utama",
+    "Android settings": "Tetapan Android",
+    "Could not open it": "Tidak dapat membukanya",
+    "Other apps": "Aplikasi lain",
+    "The till opens by itself after you sign in to the computer.": "Kaunter jualan terbuka sendiri selepas anda log masuk ke komputer.",
+    "1 device": "1 peranti",
+    "{n} devices": "{n} peranti",
+    "Unlimited devices": "Peranti tanpa had",
+    "With 1 email or up to {n} emails": "Dengan 1 e-mel atau hingga {n} e-mel",
+    "Your plan has no room for another email.": "Pelan anda tiada ruang untuk e-mel lain.",
+    "More apps from us": "Lagi aplikasi kami",
+    "Coming soon": "Akan datang",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Untuk 1 peranti sahaja. Jika anda menukar atau kehilangan peranti ini, anda perlu membeli semula, walaupun dengan e-mel yang sama.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Pelan anda digunakan pada peranti lain dan hanya berfungsi pada 1 peranti. Untuk menggunakannya di sini, hubungi kami.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Pelan anda hanya berfungsi pada peranti ini. Selepas log keluar, log masuk semula pada peranti ini untuk menggunakannya.",
+    "Run your shop on a big screen too. Contact us to know more.": "Kendalikan kedai anda pada skrin besar juga. Hubungi kami untuk mengetahui lebih lanjut."
   }
 }

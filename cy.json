@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Incwm, treuliau, cyfrifon a chyflogau",
     "Previous": "Blaenorol",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Mae dot gwyrdd sy'n fflachio'n araf ar frig Cartref yn golygu bod modd ariannwr ymlaen.",
-    "Cashier mode off": "Modd ariannwr wedi'i ddiffodd"
+    "Cashier mode off": "Modd ariannwr wedi'i ddiffodd",
+    "1 device": "1 ddyfais",
+    "{n} devices": "{n} dyfais",
+    "Unlimited devices": "Dyfeisiau anghyfyngedig",
+    "With 1 email or up to {n} emails": "Gydag 1 e-bost neu hyd at {n} e-bost",
+    "Your plan has no room for another email.": "Nid oes lle i e-bost arall yn eich cynllun.",
+    "More apps from us": "Mwy o apiau gennym ni",
+    "Coming soon": "Yn dod yn fuan",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Ar gyfer 1 ddyfais yn unig. Os byddwch yn newid neu'n colli'r ddyfais hon, bydd angen prynu eto, hyd yn oed gyda'r un e-bost.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Mae eich cynllun yn cael ei ddefnyddio ar ddyfais arall ac yn gweithio ar 1 ddyfais yn unig. I'w ddefnyddio yma, cysylltwch â ni.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Mae eich cynllun yn gweithio ar y ddyfais hon yn unig. Ar ôl allgofnodi, mewngofnodwch eto ar y ddyfais hon i'w ddefnyddio.",
+    "Run your shop on a big screen too. Contact us to know more.": "Rhedwch eich siop ar sgrin fawr hefyd. Cysylltwch â ni i wybod mwy."
   }
 }

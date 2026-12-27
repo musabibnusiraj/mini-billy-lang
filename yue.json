@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "收入、開支、戶口同人工",
     "Previous": "上一個",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "屋企頂部慢慢閃嘅綠點代表收銀模式開咗。",
-    "Cashier mode off": "收銀模式熄咗"
+    "Cashier mode off": "收銀模式熄咗",
+    "1 device": "1 部裝置",
+    "{n} devices": "{n} 部裝置",
+    "Unlimited devices": "裝置數量無限",
+    "With 1 email or up to {n} emails": "用 1 個電郵或者最多 {n} 個電郵",
+    "Your plan has no room for another email.": "你嘅計劃冇位再加電郵。",
+    "More apps from us": "我哋嘅其他 App",
+    "Coming soon": "即將推出",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "只限 1 部裝置。如果你更換或者遺失呢部裝置,就算用同一個電郵都要重新購買。",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "你嘅計劃喺另一部裝置使用緊,而且只可以喺 1 部裝置用。想喺呢度用,請聯絡我哋。",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "你嘅計劃只可以喺呢部裝置用。登出之後,請喺呢部裝置再登入先可以繼續用。",
+    "Run your shop on a big screen too. Contact us to know more.": "喺大屏幕都可以打理你嘅舖頭。想知多啲,請聯絡我哋。"
   }
 }

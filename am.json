@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "ገቢ፣ ወጪዎች፣ ሂሳቦች እና ደመወዞች",
     "Previous": "ቀዳሚ",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "በቤት ላይኛው ክፍል በዝግታ ብልጭ ድርግም የሚል አረንጓዴ ነጥብ የገንዘብ ተቀባይ ሁነታ መብራቱን ያሳያል።",
-    "Cashier mode off": "የገንዘብ ተቀባይ ሁነታ ጠፍቷል"
+    "Cashier mode off": "የገንዘብ ተቀባይ ሁነታ ጠፍቷል",
+    "1 device": "1 መሳሪያ",
+    "{n} devices": "{n} መሳሪያዎች",
+    "Unlimited devices": "ያልተገደበ መሳሪያዎች",
+    "With 1 email or up to {n} emails": "በ1 ኢሜይል ወይም እስከ {n} ኢሜይሎች",
+    "Your plan has no room for another email.": "እቅድዎ ለሌላ ኢሜይል ቦታ የለውም።",
+    "More apps from us": "ተጨማሪ መተግበሪያዎቻችን",
+    "Coming soon": "በቅርቡ ይመጣል",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "ለ1 መሳሪያ ብቻ። ይህን መሳሪያ ከቀየሩ ወይም ከጠፋብዎት በተመሳሳይ ኢሜይልም ቢሆን እንደገና መግዛት ያስፈልግዎታል።",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "እቅድዎ በሌላ መሳሪያ ላይ እየሰራ ነው፤ የሚሰራውም በ1 መሳሪያ ላይ ብቻ ነው። በዚህ መሳሪያ ለመጠቀም ያግኙን።",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "እቅድዎ የሚሰራው በዚህ መሳሪያ ላይ ብቻ ነው። ከወጡ በኋላ ለመጠቀም በዚሁ መሳሪያ እንደገና ይግቡ።",
+    "Run your shop on a big screen too. Contact us to know more.": "ሱቅዎን በትልቅ ስክሪንም ያስተዳድሩ። ለበለጠ መረጃ ያግኙን።"
   }
 }

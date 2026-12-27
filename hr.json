@@ -1979,6 +1979,17 @@
     "Income, expenses, accounts and salaries": "Prihodi, troškovi, računi i plaće",
     "Previous": "Prethodno",
     "A slowly blinking green dot at the top of Home means that cashier mode is on.": "Zelena točka koja polako treperi na vrhu zaslona Dom znači da je blagajnički način rada uključen.",
-    "Cashier mode off": "Blagajnički način rada isključen"
+    "Cashier mode off": "Blagajnički način rada isključen",
+    "1 device": "1 uređaj",
+    "{n} devices": "Uređaja: {n}",
+    "Unlimited devices": "Neograničeno uređaja",
+    "With 1 email or up to {n} emails": "S 1 e-mailom ili do {n} e-mailova",
+    "Your plan has no room for another email.": "Vaš plan nema mjesta za još jedan e-mail.",
+    "More apps from us": "Više naših aplikacija",
+    "Coming soon": "Uskoro",
+    "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Samo za 1 uređaj. Ako promijenite ili izgubite ovaj uređaj, morate kupiti ponovno, čak i s istim e-mailom.",
+    "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Vaš plan koristi se na drugom uređaju i radi samo na 1 uređaju. Da biste ga koristili ovdje, kontaktirajte nas.",
+    "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Vaš plan radi samo na ovom uređaju. Nakon odjave ponovno se prijavite na ovom uređaju da biste ga koristili.",
+    "Run your shop on a big screen too. Contact us to know more.": "Vodite svoju trgovinu i na velikom zaslonu. Kontaktirajte nas da saznate više."
   }
 }
