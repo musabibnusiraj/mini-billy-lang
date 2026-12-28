@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Ngedivayisi engu-1 kuphela. Uma ushintsha noma ulahlekelwa yile divayisi, kufanele uthenge futhi, ngisho nange-imeyili efanayo.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Uhlelo lwakho lusetshenziswa kwenye idivayisi futhi lusebenza kudivayisi engu-1 kuphela. Ukuze ulusebenzise lapha, xhumana nathi.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Uhlelo lwakho lusebenza kule divayisi kuphela. Ngemva kokuphuma, ngena futhi kule divayisi ukuze ulusebenzise.",
-    "Run your shop on a big screen too. Contact us to know more.": "Phatha isitolo sakho nasesikrinini esikhulu. Xhumana nathi ukuze wazi kabanzi."
+    "Run your shop on a big screen too. Contact us to know more.": "Phatha isitolo sakho nasesikrinini esikhulu. Xhumana nathi ukuze wazi kabanzi.",
+    "Your plan is already on {n} devices": "Uhlelo lwakho seluvele lusemadivayisini angu-{n}",
+    "Sign out one of these devices to use it here.": "Phuma kwenye yala madivayisi ukuze ulusebenzise lapha.",
+    "Ask the shop owner to sign out one of these devices.": "Cela umnikazi wesitolo aphume kwenye yala madivayisi.",
+    "Sign out on this device": "Phuma kule divayisi",
+    "This device was signed out from another device. Your shop data is still here.": "Le divayisi ikhishwe isuka kwenye idivayisi. Idatha yesitolo sakho isekhona lapha.",
+    "The shop data stays on the device.": "Idatha yesitolo ihlala kudivayisi."
   }
 }

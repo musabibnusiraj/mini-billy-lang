@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "فقط برای ۱ دستگاه. اگر این دستگاه را عوض یا گم کنید، باید دوباره بخرید، حتی با همان ایمیل.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "طرح شما روی دستگاه دیگری استفاده می‌شود و فقط روی ۱ دستگاه کار می‌کند. برای استفاده در اینجا با ما تماس بگیرید.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "طرح شما فقط روی این دستگاه کار می‌کند. پس از خروج، برای استفاده دوباره روی همین دستگاه وارد شوید.",
-    "Run your shop on a big screen too. Contact us to know more.": "فروشگاه خود را روی صفحه بزرگ هم اداره کنید. برای اطلاعات بیشتر با ما تماس بگیرید."
+    "Run your shop on a big screen too. Contact us to know more.": "فروشگاه خود را روی صفحه بزرگ هم اداره کنید. برای اطلاعات بیشتر با ما تماس بگیرید.",
+    "Your plan is already on {n} devices": "طرح شما هم‌اکنون روی {n} دستگاه است",
+    "Sign out one of these devices to use it here.": "برای استفاده در اینجا، از یکی از این دستگاه‌ها خارج شوید.",
+    "Ask the shop owner to sign out one of these devices.": "از صاحب فروشگاه بخواهید از یکی از این دستگاه‌ها خارج شود.",
+    "Sign out on this device": "خروج از این دستگاه",
+    "This device was signed out from another device. Your shop data is still here.": "این دستگاه از دستگاه دیگری خارج شد. داده‌های فروشگاه شما هنوز اینجاست.",
+    "The shop data stays on the device.": "داده‌های فروشگاه روی دستگاه می‌ماند."
   }
 }

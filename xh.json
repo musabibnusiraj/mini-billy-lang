@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Yesixhobo esi-1 kuphela. Ukuba utshintsha okanye ulahlekelwa sesi sixhobo, kufuneka uthenge kwakhona, nangemeyile efanayo.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Isicwangciso sakho sisetyenziswa kwesinye isixhobo kwaye sisebenza kwisixhobo esi-1 kuphela. Ukuze usisebenzise apha, qhagamshelana nathi.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Isicwangciso sakho sisebenza kwesi sixhobo kuphela. Emva kokuphuma, ngena kwakhona kwesi sixhobo ukuze usisebenzise.",
-    "Run your shop on a big screen too. Contact us to know more.": "Qhuba ivenkile yakho nakwiskrini esikhulu. Qhagamshelana nathi ukuze wazi ngakumbi."
+    "Run your shop on a big screen too. Contact us to know more.": "Qhuba ivenkile yakho nakwiskrini esikhulu. Qhagamshelana nathi ukuze wazi ngakumbi.",
+    "Your plan is already on {n} devices": "Isicwangciso sakho sele sikwizixhobo ezi-{n}",
+    "Sign out one of these devices to use it here.": "Phuma kwesinye sezi zixhobo ukuze usisebenzise apha.",
+    "Ask the shop owner to sign out one of these devices.": "Cela umnini-venkile ukuba aphume kwesinye sezi zixhobo.",
+    "Sign out on this device": "Phuma kwesi sixhobo",
+    "This device was signed out from another device. Your shop data is still here.": "Esi sixhobo sikhutshwe sisuka kwesinye isixhobo. Idatha yevenkile yakho isekhona apha.",
+    "The shop data stays on the device.": "Idatha yevenkile ihlala kwisixhobo."
   }
 }

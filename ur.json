@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "براؤزر نیٹ ورک پرنٹر تک نہیں پہنچ سکتا۔ براؤزر پرنٹنگ، یا USB یا Bluetooth پرنٹر استعمال کریں۔",
     "The printer did not accept the receipt": "پرنٹر نے رسید قبول نہیں کی",
     "The USB printer is not connected": "USB پرنٹر منسلک نہیں ہے",
-    "This USB device is not a receipt printer": "یہ USB ڈیوائس رسید پرنٹر نہیں ہے"
+    "This USB device is not a receipt printer": "یہ USB ڈیوائس رسید پرنٹر نہیں ہے",
+    "Your plan is already on {n} devices": "آپ کا پلان پہلے ہی {n} ڈیوائسز پر ہے",
+    "Sign out one of these devices to use it here.": "یہاں استعمال کرنے کے لیے ان میں سے ایک ڈیوائس کو سائن آؤٹ کریں۔",
+    "Ask the shop owner to sign out one of these devices.": "دکان کے مالک سے کہیں کہ ان میں سے ایک ڈیوائس کو سائن آؤٹ کریں۔",
+    "Sign out on this device": "اس ڈیوائس پر سائن آؤٹ کریں",
+    "This device was signed out from another device. Your shop data is still here.": "اس ڈیوائس کو دوسری ڈیوائس سے سائن آؤٹ کیا گیا۔ آپ کی دکان کا ڈیٹا اب بھی یہاں ہے۔",
+    "The shop data stays on the device.": "دکان کا ڈیٹا ڈیوائس پر ہی رہتا ہے۔"
   }
 }

@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Nëmme fir 1 Apparat. Wann Dir dësen Apparat wiesselt oder verléiert, musst Dir nei kafen, och mat der selwechter E-Mail.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Äre Plang gëtt op engem aneren Apparat benotzt a funktionéiert nëmmen op 1 Apparat. Fir en hei ze benotzen, kontaktéiert eis.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Äre Plang funktionéiert nëmmen op dësem Apparat. Mellt Iech nom Ofmellen erëm op dësem Apparat un, fir en ze benotzen.",
-    "Run your shop on a big screen too. Contact us to know more.": "Féiert Äre Geschäft och op engem grousse Schierm. Kontaktéiert eis, fir méi gewuer ze ginn."
+    "Run your shop on a big screen too. Contact us to know more.": "Féiert Äre Geschäft och op engem grousse Schierm. Kontaktéiert eis, fir méi gewuer ze ginn.",
+    "Your plan is already on {n} devices": "Äre Plang ass schonn op {n} Apparater",
+    "Sign out one of these devices to use it here.": "Mellt ee vun dësen Apparater of, fir en hei ze benotzen.",
+    "Ask the shop owner to sign out one of these devices.": "Frot de Geschäftsbesëtzer, ee vun dësen Apparater ofzemellen.",
+    "Sign out on this device": "Op dësem Apparat ofmellen",
+    "This device was signed out from another device. Your shop data is still here.": "Dësen Apparat gouf vun engem aneren Apparat aus ofgemellt. Är Geschäftsdate sinn nach hei.",
+    "The shop data stays on the device.": "D'Geschäftsdate bleiwen um Apparat."
   }
 }

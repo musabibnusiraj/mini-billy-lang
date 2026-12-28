@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "केवल 1 डिवाइसक लेल। ई डिवाइस बदलला वा हेरयला पर, ओही ईमेल सँ सेहो फेर सँ कीनय पड़त।",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "अहाँक प्लान दोसर डिवाइस पर चलि रहल अछि आ केवल 1 डिवाइस पर काज करैत अछि। एतय उपयोग करबाक लेल हमसे संपर्क करें।",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "अहाँक प्लान केवल एहि डिवाइस पर काज करैत अछि। साइन आउट केलाक बाद, उपयोग लेल एही डिवाइस पर फेर सँ साइन इन करू।",
-    "Run your shop on a big screen too. Contact us to know more.": "अपन दोकान पैघ स्क्रीन पर सेहो चलाउ। बेसी जनबाक लेल हमरा सभ सँ संपर्क करू।"
+    "Run your shop on a big screen too. Contact us to know more.": "अपन दोकान पैघ स्क्रीन पर सेहो चलाउ। बेसी जनबाक लेल हमरा सभ सँ संपर्क करू।",
+    "Your plan is already on {n} devices": "अहाँक प्लान पहिनहि सँ {n} डिवाइस पर अछि",
+    "Sign out one of these devices to use it here.": "एतय उपयोग करबाक लेल एहि मे सँ एकटा डिवाइस केँ साइन आउट करू।",
+    "Ask the shop owner to sign out one of these devices.": "दोकानक मालिक सँ एहि मे सँ एकटा डिवाइस केँ साइन आउट करबाक लेल कहू।",
+    "Sign out on this device": "एहि डिवाइस पर साइन आउट करू",
+    "This device was signed out from another device. Your shop data is still here.": "एहि डिवाइस केँ दोसर डिवाइस सँ साइन आउट कएल गेल। अहाँक दोकानक डेटा एखनहु एतय अछि।",
+    "The shop data stays on the device.": "दोकानक डेटा डिवाइस पर रहैत अछि।"
   }
 }

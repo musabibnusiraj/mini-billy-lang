@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Vetëm për 1 pajisje. Nëse ndërroni ose humbni këtë pajisje, duhet ta blini përsëri, edhe me të njëjtin email.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Plani juaj përdoret në një pajisje tjetër dhe punon vetëm në 1 pajisje. Për ta përdorur këtu, na kontaktoni.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Plani juaj punon vetëm në këtë pajisje. Pasi të dilni, hyni përsëri në këtë pajisje për ta përdorur.",
-    "Run your shop on a big screen too. Contact us to know more.": "Drejtoni dyqanin tuaj edhe në një ekran të madh. Na kontaktoni për të mësuar më shumë."
+    "Run your shop on a big screen too. Contact us to know more.": "Drejtoni dyqanin tuaj edhe në një ekran të madh. Na kontaktoni për të mësuar më shumë.",
+    "Your plan is already on {n} devices": "Plani juaj është tashmë në {n} pajisje",
+    "Sign out one of these devices to use it here.": "Dilni nga njëra prej këtyre pajisjeve për ta përdorur këtu.",
+    "Ask the shop owner to sign out one of these devices.": "Kërkojini pronarit të dyqanit të dalë nga njëra prej këtyre pajisjeve.",
+    "Sign out on this device": "Dilni në këtë pajisje",
+    "This device was signed out from another device. Your shop data is still here.": "Kjo pajisje u nxor nga një pajisje tjetër. Të dhënat e dyqanit tuaj janë ende këtu.",
+    "The shop data stays on the device.": "Të dhënat e dyqanit mbeten në pajisje."
   }
 }

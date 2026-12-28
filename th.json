@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "สำหรับ 1 อุปกรณ์เท่านั้น หากคุณเปลี่ยนหรือทำอุปกรณ์นี้หาย คุณต้องซื้อใหม่ แม้ใช้อีเมลเดิม",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "แผนของคุณถูกใช้บนอุปกรณ์อื่นและใช้ได้กับ 1 อุปกรณ์เท่านั้น หากต้องการใช้ที่นี่ โปรดติดต่อเรา",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "แผนของคุณใช้ได้บนอุปกรณ์นี้เท่านั้น หลังจากออกจากระบบ ให้เข้าสู่ระบบอีกครั้งบนอุปกรณ์นี้เพื่อใช้งาน",
-    "Run your shop on a big screen too. Contact us to know more.": "บริหารร้านของคุณบนจอใหญ่ได้ด้วย ติดต่อเราเพื่อดูข้อมูลเพิ่มเติม"
+    "Run your shop on a big screen too. Contact us to know more.": "บริหารร้านของคุณบนจอใหญ่ได้ด้วย ติดต่อเราเพื่อดูข้อมูลเพิ่มเติม",
+    "Your plan is already on {n} devices": "แผนของคุณใช้อยู่บน {n} อุปกรณ์แล้ว",
+    "Sign out one of these devices to use it here.": "ออกจากระบบอุปกรณ์เครื่องใดเครื่องหนึ่งเหล่านี้เพื่อใช้ที่นี่",
+    "Ask the shop owner to sign out one of these devices.": "ขอให้เจ้าของร้านออกจากระบบอุปกรณ์เครื่องใดเครื่องหนึ่งเหล่านี้",
+    "Sign out on this device": "ออกจากระบบในอุปกรณ์นี้",
+    "This device was signed out from another device. Your shop data is still here.": "อุปกรณ์นี้ถูกออกจากระบบจากอุปกรณ์อื่น ข้อมูลร้านของคุณยังอยู่ที่นี่",
+    "The shop data stays on the device.": "ข้อมูลร้านจะยังอยู่ในอุปกรณ์"
   }
 }

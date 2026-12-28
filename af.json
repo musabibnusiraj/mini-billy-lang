@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Slegs vir 1 toestel. As jy hierdie toestel verander of verloor, moet jy weer koop, selfs met dieselfde e-pos.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Jou plan word op 'n ander toestel gebruik en werk net op 1 toestel. Kontak ons om dit op hierdie een te gebruik.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Jou plan werk net op hierdie toestel. Nadat jy uitgeteken het, teken weer op hierdie toestel in om dit te gebruik.",
-    "Run your shop on a big screen too. Contact us to know more.": "Bestuur jou winkel ook op 'n groot skerm. Kontak ons om meer te weet."
+    "Run your shop on a big screen too. Contact us to know more.": "Bestuur jou winkel ook op 'n groot skerm. Kontak ons om meer te weet.",
+    "Your plan is already on {n} devices": "Jou plan is reeds op {n} toestelle",
+    "Sign out one of these devices to use it here.": "Meld een van hierdie toestelle af om dit hier te gebruik.",
+    "Ask the shop owner to sign out one of these devices.": "Vra die winkeleienaar om een van hierdie toestelle af te meld.",
+    "Sign out on this device": "Meld af op hierdie toestel",
+    "This device was signed out from another device. Your shop data is still here.": "Hierdie toestel is vanaf 'n ander toestel afgemeld. Jou winkeldata is steeds hier.",
+    "The shop data stays on the device.": "Die winkeldata bly op die toestel."
   }
 }

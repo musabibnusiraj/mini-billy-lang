@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "پەقەت 1 ئۈسكۈنە ئۈچۈن. بۇ ئۈسكۈنىنى ئالماشتۇرسىڭىز ياكى يۈتتۈرۈپ قويسىڭىز، ئوخشاش ئېلخەت بىلەنمۇ قايتا سېتىۋېلىشىڭىز كېرەك.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "پىلانىڭىز باشقا ئۈسكۈنىدە ئىشلىتىلىۋاتىدۇ ۋە پەقەت 1 ئۈسكۈنىدە ئىشلەيدۇ. بۇ يەردە ئىشلىتىش ئۈچۈن بىز بىلەن ئالاقىلىشىڭ.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "پىلانىڭىز پەقەت بۇ ئۈسكۈنىدە ئىشلەيدۇ. چىكىنگەندىن كېيىن، ئىشلىتىش ئۈچۈن مۇشۇ ئۈسكۈنىدە قايتا كىرىڭ.",
-    "Run your shop on a big screen too. Contact us to know more.": "دۇكىنىڭىزنى چوڭ ئېكراندىمۇ باشقۇرۇڭ. تېخىمۇ كۆپ بىلىش ئۈچۈن بىز بىلەن ئالاقىلىشىڭ."
+    "Run your shop on a big screen too. Contact us to know more.": "دۇكىنىڭىزنى چوڭ ئېكراندىمۇ باشقۇرۇڭ. تېخىمۇ كۆپ بىلىش ئۈچۈن بىز بىلەن ئالاقىلىشىڭ.",
+    "Your plan is already on {n} devices": "پىلانىڭىز ئاللىقاچان {n} ئۈسكۈنىدە ئىشلىتىلىۋاتىدۇ",
+    "Sign out one of these devices to use it here.": "بۇ يەردە ئىشلىتىش ئۈچۈن بۇ ئۈسكۈنىلەرنىڭ بىرىدىن چېكىنىڭ.",
+    "Ask the shop owner to sign out one of these devices.": "دۇكان ئىگىسىدىن بۇ ئۈسكۈنىلەرنىڭ بىرىدىن چېكىنىشنى سوراڭ.",
+    "Sign out on this device": "بۇ ئۈسكۈنىدىن چېكىنىش",
+    "This device was signed out from another device. Your shop data is still here.": "بۇ ئۈسكۈنە باشقا ئۈسكۈنىدىن چېكىندۈرۈلدى. دۇكىنىڭىزنىڭ سانلىق مەلۇماتى يەنىلا بۇ يەردە.",
+    "The shop data stays on the device.": "دۇكان سانلىق مەلۇماتى ئۈسكۈنىدە قالىدۇ."
   }
 }

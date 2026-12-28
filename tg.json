@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Танҳо барои 1 дастгоҳ. Агар ин дастгоҳро иваз ё гум кунед, бояд аз нав харед, ҳатто бо ҳамон почта.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Нақшаи шумо дар дастгоҳи дигар истифода мешавад ва танҳо дар 1 дастгоҳ кор мекунад. Барои истифода дар ин ҷо бо мо тамос гиред.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Нақшаи шумо танҳо дар ин дастгоҳ кор мекунад. Пас аз баромадан, барои истифода дар ҳамин дастгоҳ дубора ворид шавед.",
-    "Run your shop on a big screen too. Contact us to know more.": "Мағозаи худро дар экрани калон низ идора кунед. Барои маълумоти бештар бо мо тамос гиред."
+    "Run your shop on a big screen too. Contact us to know more.": "Мағозаи худро дар экрани калон низ идора кунед. Барои маълумоти бештар бо мо тамос гиред.",
+    "Your plan is already on {n} devices": "Нақшаи шумо аллакай дар {n} дастгоҳ аст",
+    "Sign out one of these devices to use it here.": "Барои истифода дар ин ҷо аз яке аз ин дастгоҳҳо бароед.",
+    "Ask the shop owner to sign out one of these devices.": "Аз соҳиби мағоза хоҳиш кунед, ки аз яке аз ин дастгоҳҳо барояд.",
+    "Sign out on this device": "Баромадан дар ин дастгоҳ",
+    "This device was signed out from another device. Your shop data is still here.": "Аз ин дастгоҳ тавассути дастгоҳи дигар баромад карда шуд. Маълумоти мағозаи шумо ҳанӯз дар ин ҷост.",
+    "The shop data stays on the device.": "Маълумоти мағоза дар дастгоҳ мемонад."
   }
 }

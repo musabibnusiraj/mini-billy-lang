@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Tik 1 įrenginiui. Jei pakeisite ar pamesite šį įrenginį, turėsite pirkti iš naujo, net ir su tuo pačiu el. paštu.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Jūsų planas naudojamas kitame įrenginyje ir veikia tik 1 įrenginyje. Norėdami naudoti čia, susisiekite su mumis.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Jūsų planas veikia tik šiame įrenginyje. Atsijungę vėl prisijunkite šiame įrenginyje, kad galėtumėte jį naudoti.",
-    "Run your shop on a big screen too. Contact us to know more.": "Valdykite savo parduotuvę ir dideliame ekrane. Susisiekite su mumis ir sužinokite daugiau."
+    "Run your shop on a big screen too. Contact us to know more.": "Valdykite savo parduotuvę ir dideliame ekrane. Susisiekite su mumis ir sužinokite daugiau.",
+    "Your plan is already on {n} devices": "Jūsų planas jau naudojamas, įrenginių: {n}",
+    "Sign out one of these devices to use it here.": "Kad naudotumėte jį čia, atsijunkite viename iš šių įrenginių.",
+    "Ask the shop owner to sign out one of these devices.": "Paprašykite parduotuvės savininko atsijungti viename iš šių įrenginių.",
+    "Sign out on this device": "Atsijungti šiame įrenginyje",
+    "This device was signed out from another device. Your shop data is still here.": "Šis įrenginys buvo atjungtas iš kito įrenginio. Jūsų parduotuvės duomenys tebėra čia.",
+    "The shop data stays on the device.": "Parduotuvės duomenys lieka įrenginyje."
   }
 }

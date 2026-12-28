@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "ለ1 መሳሪያ ብቻ። ይህን መሳሪያ ከቀየሩ ወይም ከጠፋብዎት በተመሳሳይ ኢሜይልም ቢሆን እንደገና መግዛት ያስፈልግዎታል።",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "እቅድዎ በሌላ መሳሪያ ላይ እየሰራ ነው፤ የሚሰራውም በ1 መሳሪያ ላይ ብቻ ነው። በዚህ መሳሪያ ለመጠቀም ያግኙን።",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "እቅድዎ የሚሰራው በዚህ መሳሪያ ላይ ብቻ ነው። ከወጡ በኋላ ለመጠቀም በዚሁ መሳሪያ እንደገና ይግቡ።",
-    "Run your shop on a big screen too. Contact us to know more.": "ሱቅዎን በትልቅ ስክሪንም ያስተዳድሩ። ለበለጠ መረጃ ያግኙን።"
+    "Run your shop on a big screen too. Contact us to know more.": "ሱቅዎን በትልቅ ስክሪንም ያስተዳድሩ። ለበለጠ መረጃ ያግኙን።",
+    "Your plan is already on {n} devices": "እቅድዎ አስቀድሞ በ{n} መሳሪያዎች ላይ ነው",
+    "Sign out one of these devices to use it here.": "እዚህ ለመጠቀም ከእነዚህ መሳሪያዎች አንዱን ዘግተው ያስወጡ።",
+    "Ask the shop owner to sign out one of these devices.": "ከእነዚህ መሳሪያዎች አንዱን ዘግቶ እንዲያስወጣ የሱቁን ባለቤት ይጠይቁ።",
+    "Sign out on this device": "በዚህ መሳሪያ ላይ ዘግተህ ውጣ",
+    "This device was signed out from another device. Your shop data is still here.": "ይህ መሳሪያ ከሌላ መሳሪያ ተዘግቶ ወጥቷል። የሱቅዎ ውሂብ አሁንም እዚህ አለ።",
+    "The shop data stays on the device.": "የሱቁ ውሂብ በመሳሪያው ላይ ይቆያል።"
   }
 }

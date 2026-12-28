@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Tarayıcı ağ yazıcılarına ulaşamaz. Tarayıcıdan yazdırmayı ya da bir USB veya Bluetooth yazıcı kullanın.",
     "The printer did not accept the receipt": "Yazıcı fişi kabul etmedi",
     "The USB printer is not connected": "USB yazıcı bağlı değil",
-    "This USB device is not a receipt printer": "Bu USB cihazı bir fiş yazıcısı değil"
+    "This USB device is not a receipt printer": "Bu USB cihazı bir fiş yazıcısı değil",
+    "Your plan is already on {n} devices": "Planınız zaten {n} cihazda kullanılıyor",
+    "Sign out one of these devices to use it here.": "Burada kullanmak için bu cihazlardan birinin oturumunu kapatın.",
+    "Ask the shop owner to sign out one of these devices.": "Mağaza sahibinden bu cihazlardan birinin oturumunu kapatmasını isteyin.",
+    "Sign out on this device": "Bu cihazda oturumu kapat",
+    "This device was signed out from another device. Your shop data is still here.": "Bu cihazın oturumu başka bir cihazdan kapatıldı. Mağaza verileriniz hâlâ burada.",
+    "The shop data stays on the device.": "Mağaza verileri cihazda kalır."
   }
 }

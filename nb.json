@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Kun for 1 enhet. Hvis du bytter eller mister denne enheten, må du kjøpe på nytt, også med samme e-post.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planen din brukes på en annen enhet og virker bare på 1 enhet. Kontakt oss for å bruke den her.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planen din virker bare på denne enheten. Når du har logget ut, må du logge inn igjen på denne enheten for å bruke den.",
-    "Run your shop on a big screen too. Contact us to know more.": "Driv butikken din på en stor skjerm også. Kontakt oss for å vite mer."
+    "Run your shop on a big screen too. Contact us to know more.": "Driv butikken din på en stor skjerm også. Kontakt oss for å vite mer.",
+    "Your plan is already on {n} devices": "Planen din er allerede på {n} enheter",
+    "Sign out one of these devices to use it here.": "Logg ut en av disse enhetene for å bruke den her.",
+    "Ask the shop owner to sign out one of these devices.": "Be butikkeieren om å logge ut en av disse enhetene.",
+    "Sign out on this device": "Logg ut på denne enheten",
+    "This device was signed out from another device. Your shop data is still here.": "Denne enheten ble logget ut fra en annen enhet. Butikkdataene dine er fortsatt her.",
+    "The shop data stays on the device.": "Butikkdataene blir på enheten."
   }
 }

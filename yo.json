@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Fun ẹrọ 1 nikan. Ti o ba yi ẹrọ yii pada tabi o sọnu, o gbọdọ ra lẹẹkansi, paapaa pẹlu imeeli kanna.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Eto rẹ wa ni lilo lori ẹrọ miiran, o si n ṣiṣẹ lori ẹrọ 1 nikan. Lati lo o nibi, kan si wa.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Eto rẹ n ṣiṣẹ lori ẹrọ yii nikan. Lẹhin ti o ba jade, wọle lẹẹkansi lori ẹrọ yii lati lo o.",
-    "Run your shop on a big screen too. Contact us to know more.": "Ṣakoso ile itaja rẹ lori iboju nla pẹlu. Kan si wa lati mọ siwaju sii."
+    "Run your shop on a big screen too. Contact us to know more.": "Ṣakoso ile itaja rẹ lori iboju nla pẹlu. Kan si wa lati mọ siwaju sii.",
+    "Your plan is already on {n} devices": "Eto rẹ ti wà lórí ẹrọ {n} tẹ́lẹ̀",
+    "Sign out one of these devices to use it here.": "Jáde kúrò lórí ọ̀kan nínú àwọn ẹrọ wọ̀nyí láti lò ó níbí.",
+    "Ask the shop owner to sign out one of these devices.": "Sọ fún oní ṣọ́ọ̀bù kí ó jáde kúrò lórí ọ̀kan nínú àwọn ẹrọ wọ̀nyí.",
+    "Sign out on this device": "Jáde lórí ẹrọ yìí",
+    "This device was signed out from another device. Your shop data is still here.": "A ti yọ ẹrọ yìí jáde láti orí ẹrọ mìíràn. Dátà ṣọ́ọ̀bù rẹ ṣì wà níbí.",
+    "The shop data stays on the device.": "Dátà ṣọ́ọ̀bù máa ń wà lórí ẹrọ náà."
   }
 }

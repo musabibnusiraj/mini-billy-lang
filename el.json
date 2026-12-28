@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Μόνο για 1 συσκευή. Αν αλλάξετε ή χάσετε αυτή τη συσκευή, πρέπει να αγοράσετε ξανά, ακόμη και με το ίδιο email.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Το πρόγραμμά σας χρησιμοποιείται σε άλλη συσκευή και λειτουργεί μόνο σε 1 συσκευή. Για να το χρησιμοποιήσετε εδώ, επικοινωνήστε μαζί μας.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Το πρόγραμμά σας λειτουργεί μόνο σε αυτή τη συσκευή. Μετά την αποσύνδεση, συνδεθείτε ξανά σε αυτή τη συσκευή για να το χρησιμοποιήσετε.",
-    "Run your shop on a big screen too. Contact us to know more.": "Διαχειριστείτε το κατάστημά σας και σε μεγάλη οθόνη. Επικοινωνήστε μαζί μας για να μάθετε περισσότερα."
+    "Run your shop on a big screen too. Contact us to know more.": "Διαχειριστείτε το κατάστημά σας και σε μεγάλη οθόνη. Επικοινωνήστε μαζί μας για να μάθετε περισσότερα.",
+    "Your plan is already on {n} devices": "Το πρόγραμμά σας είναι ήδη σε {n} συσκευές",
+    "Sign out one of these devices to use it here.": "Αποσυνδέστε μία από αυτές τις συσκευές για να το χρησιμοποιήσετε εδώ.",
+    "Ask the shop owner to sign out one of these devices.": "Ζητήστε από τον ιδιοκτήτη του καταστήματος να αποσυνδέσει μία από αυτές τις συσκευές.",
+    "Sign out on this device": "Αποσύνδεση σε αυτή τη συσκευή",
+    "This device was signed out from another device. Your shop data is still here.": "Αυτή η συσκευή αποσυνδέθηκε από άλλη συσκευή. Τα δεδομένα του καταστήματός σας είναι ακόμα εδώ.",
+    "The shop data stays on the device.": "Τα δεδομένα του καταστήματος μένουν στη συσκευή."
   }
 }

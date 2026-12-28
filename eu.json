@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Gailu 1erako bakarrik. Gailu hau aldatu edo galtzen baduzu, berriro erosi beharko duzu, posta helbide berarekin ere.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Zure plana beste gailu batean erabiltzen ari da eta gailu 1ean bakarrik dabil. Hemen erabiltzeko, jarri gurekin harremanetan.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Zure plana gailu honetan bakarrik dabil. Saioa itxi ondoren, hasi saioa berriro gailu honetan erabiltzeko.",
-    "Run your shop on a big screen too. Contact us to know more.": "Kudeatu zure denda pantaila handi batean ere. Jarri gurekin harremanetan gehiago jakiteko."
+    "Run your shop on a big screen too. Contact us to know more.": "Kudeatu zure denda pantaila handi batean ere. Jarri gurekin harremanetan gehiago jakiteko.",
+    "Your plan is already on {n} devices": "Zure plana {n} gailutan dago dagoeneko",
+    "Sign out one of these devices to use it here.": "Hemen erabiltzeko, amaitu saioa gailu hauetako batean.",
+    "Ask the shop owner to sign out one of these devices.": "Eskatu dendaren jabeari gailu hauetako batean saioa amaitzeko.",
+    "Sign out on this device": "Amaitu saioa gailu honetan",
+    "This device was signed out from another device. Your shop data is still here.": "Gailu honen saioa beste gailu batetik amaitu da. Zure dendako datuak hemen daude oraindik.",
+    "The shop data stays on the device.": "Dendako datuak gailuan geratzen dira."
   }
 }

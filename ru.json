@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Только для 1 устройства. Если вы смените или потеряете это устройство, нужно купить снова, даже с той же почтой.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ваш план используется на другом устройстве и работает только на 1 устройстве. Чтобы пользоваться им здесь, свяжитесь с нами.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ваш план работает только на этом устройстве. После выхода войдите снова на этом устройстве, чтобы пользоваться им.",
-    "Run your shop on a big screen too. Contact us to know more.": "Управляйте магазином и на большом экране. Свяжитесь с нами, чтобы узнать больше."
+    "Run your shop on a big screen too. Contact us to know more.": "Управляйте магазином и на большом экране. Свяжитесь с нами, чтобы узнать больше.",
+    "Your plan is already on {n} devices": "Ваш план уже используется, устройств: {n}",
+    "Sign out one of these devices to use it here.": "Чтобы пользоваться им здесь, выйдите на одном из этих устройств.",
+    "Ask the shop owner to sign out one of these devices.": "Попросите владельца магазина выйти на одном из этих устройств.",
+    "Sign out on this device": "Выйти на этом устройстве",
+    "This device was signed out from another device. Your shop data is still here.": "На этом устройстве выполнили выход с другого устройства. Данные вашего магазина по-прежнему здесь.",
+    "The shop data stays on the device.": "Данные магазина остаются на устройстве."
   }
 }

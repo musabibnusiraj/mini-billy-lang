@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 పరికరానికి మాత్రమే. ఈ పరికరాన్ని మార్చినా లేదా పోగొట్టుకున్నా, అదే ఇమెయిల్‌తో అయినా మళ్లీ కొనాలి.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "మీ ప్లాన్ మరో పరికరంలో వాడుకలో ఉంది, 1 పరికరంలో మాత్రమే పనిచేస్తుంది. ఇక్కడ వాడటానికి మమ్మల్ని సంప్రదించండి.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "మీ ప్లాన్ ఈ పరికరంలో మాత్రమే పనిచేస్తుంది. సైన్ అవుట్ చేసిన తర్వాత, వాడటానికి ఇదే పరికరంలో మళ్లీ సైన్ ఇన్ చేయండి.",
-    "Run your shop on a big screen too. Contact us to know more.": "మీ దుకాణాన్ని పెద్ద స్క్రీన్‌పై కూడా నడపండి. మరింత తెలుసుకోవడానికి మమ్మల్ని సంప్రదించండి."
+    "Run your shop on a big screen too. Contact us to know more.": "మీ దుకాణాన్ని పెద్ద స్క్రీన్‌పై కూడా నడపండి. మరింత తెలుసుకోవడానికి మమ్మల్ని సంప్రదించండి.",
+    "Your plan is already on {n} devices": "మీ ప్లాన్ ఇప్పటికే {n} పరికరాల్లో ఉంది",
+    "Sign out one of these devices to use it here.": "ఇక్కడ వాడటానికి ఈ పరికరాల్లో ఒకదాన్ని సైన్ అవుట్ చేయండి.",
+    "Ask the shop owner to sign out one of these devices.": "ఈ పరికరాల్లో ఒకదాన్ని సైన్ అవుట్ చేయమని షాపు యజమానిని అడగండి.",
+    "Sign out on this device": "ఈ పరికరంలో సైన్ అవుట్ చేయండి",
+    "This device was signed out from another device. Your shop data is still here.": "ఈ పరికరాన్ని మరో పరికరం నుండి సైన్ అవుట్ చేశారు. మీ షాపు డేటా ఇంకా ఇక్కడే ఉంది.",
+    "The shop data stays on the device.": "షాపు డేటా పరికరంలోనే ఉంటుంది."
   }
 }

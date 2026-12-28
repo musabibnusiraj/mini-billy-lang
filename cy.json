@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Ar gyfer 1 ddyfais yn unig. Os byddwch yn newid neu'n colli'r ddyfais hon, bydd angen prynu eto, hyd yn oed gyda'r un e-bost.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Mae eich cynllun yn cael ei ddefnyddio ar ddyfais arall ac yn gweithio ar 1 ddyfais yn unig. I'w ddefnyddio yma, cysylltwch â ni.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Mae eich cynllun yn gweithio ar y ddyfais hon yn unig. Ar ôl allgofnodi, mewngofnodwch eto ar y ddyfais hon i'w ddefnyddio.",
-    "Run your shop on a big screen too. Contact us to know more.": "Rhedwch eich siop ar sgrin fawr hefyd. Cysylltwch â ni i wybod mwy."
+    "Run your shop on a big screen too. Contact us to know more.": "Rhedwch eich siop ar sgrin fawr hefyd. Cysylltwch â ni i wybod mwy.",
+    "Your plan is already on {n} devices": "Mae eich cynllun eisoes ar {n} dyfais",
+    "Sign out one of these devices to use it here.": "Allgofnodwch un o'r dyfeisiau hyn i'w ddefnyddio yma.",
+    "Ask the shop owner to sign out one of these devices.": "Gofynnwch i berchennog y siop allgofnodi un o'r dyfeisiau hyn.",
+    "Sign out on this device": "Allgofnodi ar y ddyfais hon",
+    "This device was signed out from another device. Your shop data is still here.": "Allgofnodwyd y ddyfais hon o ddyfais arall. Mae data eich siop yma o hyd.",
+    "The shop data stays on the device.": "Mae data'r siop yn aros ar y ddyfais."
   }
 }

@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "សម្រាប់ឧបករណ៍ 1 ប៉ុណ្ណោះ។ ប្រសិនបើអ្នកប្តូរ ឬបាត់ឧបករណ៍នេះ អ្នកត្រូវទិញម្តងទៀត ទោះបីជាប្រើអ៊ីមែលដដែលក៏ដោយ។",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "គម្រោងរបស់អ្នកកំពុងប្រើនៅលើឧបករណ៍ផ្សេង ហើយដំណើរការលើឧបករណ៍ 1 ប៉ុណ្ណោះ។ ដើម្បីប្រើនៅទីនេះ សូមទាក់ទងមកយើងខ្ញុំ។",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "គម្រោងរបស់អ្នកដំណើរការលើឧបករណ៍នេះប៉ុណ្ណោះ។ បន្ទាប់ពីចាកចេញ សូមចូលម្តងទៀតលើឧបករណ៍នេះ ដើម្បីប្រើវា។",
-    "Run your shop on a big screen too. Contact us to know more.": "គ្រប់គ្រងហាងរបស់អ្នកលើអេក្រង់ធំផងដែរ។ ទាក់ទងមកយើងខ្ញុំ ដើម្បីដឹងបន្ថែម។"
+    "Run your shop on a big screen too. Contact us to know more.": "គ្រប់គ្រងហាងរបស់អ្នកលើអេក្រង់ធំផងដែរ។ ទាក់ទងមកយើងខ្ញុំ ដើម្បីដឹងបន្ថែម។",
+    "Your plan is already on {n} devices": "គម្រោងរបស់អ្នកកំពុងប្រើលើឧបករណ៍ {n} រួចហើយ",
+    "Sign out one of these devices to use it here.": "ចេញពីឧបករណ៍មួយក្នុងចំណោមនេះ ដើម្បីប្រើនៅទីនេះ។",
+    "Ask the shop owner to sign out one of these devices.": "សូមឱ្យម្ចាស់ហាងចេញពីឧបករណ៍មួយក្នុងចំណោមនេះ។",
+    "Sign out on this device": "ចេញពីឧបករណ៍នេះ",
+    "This device was signed out from another device. Your shop data is still here.": "ឧបករណ៍នេះត្រូវបានចេញពីឧបករណ៍ផ្សេង។ ទិន្នន័យហាងរបស់អ្នកនៅទីនេះដដែល។",
+    "The shop data stays on the device.": "ទិន្នន័យហាងនៅលើឧបករណ៍ដដែល។"
   }
 }

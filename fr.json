@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Un navigateur ne peut pas atteindre les imprimantes réseau. Utilisez l’impression du navigateur, ou une imprimante USB ou Bluetooth.",
     "The printer did not accept the receipt": "L’imprimante n’a pas accepté le reçu",
     "The USB printer is not connected": "L’imprimante USB n’est pas connectée",
-    "This USB device is not a receipt printer": "Cet appareil USB n’est pas une imprimante de reçus"
+    "This USB device is not a receipt printer": "Cet appareil USB n’est pas une imprimante de reçus",
+    "Your plan is already on {n} devices": "Votre forfait est déjà sur {n} appareils",
+    "Sign out one of these devices to use it here.": "Déconnectez l’un de ces appareils pour l’utiliser ici.",
+    "Ask the shop owner to sign out one of these devices.": "Demandez au propriétaire de la boutique de déconnecter l’un de ces appareils.",
+    "Sign out on this device": "Se déconnecter sur cet appareil",
+    "This device was signed out from another device. Your shop data is still here.": "Cet appareil a été déconnecté depuis un autre appareil. Les données de votre boutique sont toujours ici.",
+    "The shop data stays on the device.": "Les données de la boutique restent sur l’appareil."
   }
 }

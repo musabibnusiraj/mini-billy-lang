@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "உலாவியால் நெட்வொர்க் அச்சுப்பொறிகளை அணுக முடியாது. உலாவி அச்சிடலை, அல்லது USB அல்லது Bluetooth அச்சுப்பொறியைப் பயன்படுத்துங்கள்.",
     "The printer did not accept the receipt": "அச்சுப்பொறி ரசீதை ஏற்கவில்லை",
     "The USB printer is not connected": "USB அச்சுப்பொறி இணைக்கப்படவில்லை",
-    "This USB device is not a receipt printer": "இந்த USB சாதனம் ரசீது அச்சுப்பொறி அல்ல"
+    "This USB device is not a receipt printer": "இந்த USB சாதனம் ரசீது அச்சுப்பொறி அல்ல",
+    "Your plan is already on {n} devices": "உங்கள் திட்டம் ஏற்கனவே {n} சாதனங்களில் உள்ளது",
+    "Sign out one of these devices to use it here.": "இங்கே பயன்படுத்த, இந்தச் சாதனங்களில் ஒன்றிலிருந்து வெளியேறவும்.",
+    "Ask the shop owner to sign out one of these devices.": "இந்தச் சாதனங்களில் ஒன்றிலிருந்து வெளியேறும்படி கடை உரிமையாளரிடம் கேளுங்கள்.",
+    "Sign out on this device": "இந்தச் சாதனத்தில் வெளியேறு",
+    "This device was signed out from another device. Your shop data is still here.": "இந்தச் சாதனம் வேறொரு சாதனத்திலிருந்து வெளியேற்றப்பட்டது. உங்கள் கடைத் தரவு இன்னும் இங்கே உள்ளது.",
+    "The shop data stays on the device.": "கடைத் தரவு சாதனத்திலேயே இருக்கும்."
   }
 }

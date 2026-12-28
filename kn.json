@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 ಸಾಧನಕ್ಕೆ ಮಾತ್ರ. ಈ ಸಾಧನವನ್ನು ಬದಲಾಯಿಸಿದರೆ ಅಥವಾ ಕಳೆದುಕೊಂಡರೆ, ಅದೇ ಇಮೇಲ್ ಆದರೂ ಮತ್ತೆ ಖರೀದಿಸಬೇಕು.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ನಿಮ್ಮ ಪ್ಲಾನ್ ಬೇರೆ ಸಾಧನದಲ್ಲಿ ಬಳಕೆಯಲ್ಲಿದೆ ಮತ್ತು 1 ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಇಲ್ಲಿ ಬಳಸಲು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ನಿಮ್ಮ ಪ್ಲಾನ್ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಸೈನ್ ಔಟ್ ಆದ ನಂತರ, ಬಳಸಲು ಇದೇ ಸಾಧನದಲ್ಲಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.",
-    "Run your shop on a big screen too. Contact us to know more.": "ನಿಮ್ಮ ಅಂಗಡಿಯನ್ನು ದೊಡ್ಡ ಪರದೆಯಲ್ಲೂ ನಡೆಸಿ. ಇನ್ನಷ್ಟು ತಿಳಿಯಲು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    "Run your shop on a big screen too. Contact us to know more.": "ನಿಮ್ಮ ಅಂಗಡಿಯನ್ನು ದೊಡ್ಡ ಪರದೆಯಲ್ಲೂ ನಡೆಸಿ. ಇನ್ನಷ್ಟು ತಿಳಿಯಲು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "Your plan is already on {n} devices": "ನಿಮ್ಮ ಪ್ಲಾನ್ ಈಗಾಗಲೇ {n} ಸಾಧನಗಳಲ್ಲಿದೆ",
+    "Sign out one of these devices to use it here.": "ಇಲ್ಲಿ ಬಳಸಲು ಈ ಸಾಧನಗಳಲ್ಲಿ ಒಂದನ್ನು ಸೈನ್ ಔಟ್ ಮಾಡಿ.",
+    "Ask the shop owner to sign out one of these devices.": "ಈ ಸಾಧನಗಳಲ್ಲಿ ಒಂದನ್ನು ಸೈನ್ ಔಟ್ ಮಾಡಲು ಅಂಗಡಿ ಮಾಲೀಕರಿಗೆ ಹೇಳಿ.",
+    "Sign out on this device": "ಈ ಸಾಧನದಲ್ಲಿ ಸೈನ್ ಔಟ್ ಮಾಡಿ",
+    "This device was signed out from another device. Your shop data is still here.": "ಈ ಸಾಧನವನ್ನು ಮತ್ತೊಂದು ಸಾಧನದಿಂದ ಸೈನ್ ಔಟ್ ಮಾಡಲಾಗಿದೆ. ನಿಮ್ಮ ಅಂಗಡಿಯ ಡೇಟಾ ಇನ್ನೂ ಇಲ್ಲಿದೆ.",
+    "The shop data stays on the device.": "ಅಂಗಡಿಯ ಡೇಟಾ ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತದೆ."
   }
 }

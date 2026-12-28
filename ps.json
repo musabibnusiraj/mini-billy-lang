@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "یوازې د ۱ وسیلې لپاره. که دا وسیله بدله یا ورکه کړئ، باید بیا یې واخلئ، حتی په هماغه ایمیل.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ستاسو پلان په بله وسیله کارول کېږي او یوازې په ۱ وسیله کار کوي. دلته د کارولو لپاره موږ سره اړیکه ونیسئ.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ستاسو پلان یوازې په دې وسیله کار کوي. له وتلو وروسته، د کارولو لپاره په همدې وسیله بیا ننوځئ.",
-    "Run your shop on a big screen too. Contact us to know more.": "خپل دوکان په لویه پرده هم وچلوئ. د نورو معلوماتو لپاره موږ سره اړیکه ونیسئ."
+    "Run your shop on a big screen too. Contact us to know more.": "خپل دوکان په لویه پرده هم وچلوئ. د نورو معلوماتو لپاره موږ سره اړیکه ونیسئ.",
+    "Your plan is already on {n} devices": "ستاسو پلان لا دمخه په {n} وسیلو کې دی",
+    "Sign out one of these devices to use it here.": "دلته د کارولو لپاره له دې وسیلو څخه له یوې ووځئ.",
+    "Ask the shop owner to sign out one of these devices.": "د پلورنځي له مالک څخه وغواړئ چې له دې وسیلو څخه یوه وباسي.",
+    "Sign out on this device": "په دې وسیله کې ووځئ",
+    "This device was signed out from another device. Your shop data is still here.": "دا وسیله له بلې وسیلې څخه وایستل شوه. ستاسو د پلورنځي معلومات لا هم دلته دي.",
+    "The shop data stays on the device.": "د پلورنځي معلومات په وسیله کې پاتې کېږي."
   }
 }

@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "စက် 1 လုံးအတွက်သာ။ ဤစက်ကို ပြောင်းလျှင် သို့မဟုတ် ပျောက်လျှင် အီးမေးလ်တူသော်လည်း ထပ်မံဝယ်ယူရပါမည်။",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "သင့်အစီအစဉ်ကို အခြားစက်တွင် အသုံးပြုနေပြီး စက် 1 လုံးတွင်သာ အလုပ်လုပ်သည်။ ဤစက်တွင် သုံးရန် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "သင့်အစီအစဉ်သည် ဤစက်တွင်သာ အလုပ်လုပ်သည်။ ထွက်ပြီးနောက် အသုံးပြုရန် ဤစက်တွင် ပြန်ဝင်ပါ။",
-    "Run your shop on a big screen too. Contact us to know more.": "သင့်ဆိုင်ကို စခရင်အကြီးပေါ်တွင်လည်း စီမံပါ။ ပိုမိုသိရှိရန် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
+    "Run your shop on a big screen too. Contact us to know more.": "သင့်ဆိုင်ကို စခရင်အကြီးပေါ်တွင်လည်း စီမံပါ။ ပိုမိုသိရှိရန် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။",
+    "Your plan is already on {n} devices": "သင့်အစီအစဉ်ကို စက် {n} လုံးတွင် သုံးနေပြီးဖြစ်သည်",
+    "Sign out one of these devices to use it here.": "ဤနေရာတွင် သုံးရန် ဤစက်များထဲမှ တစ်လုံးကို ထွက်ပါ။",
+    "Ask the shop owner to sign out one of these devices.": "ဤစက်များထဲမှ တစ်လုံးကို ထွက်ပေးရန် ဆိုင်ပိုင်ရှင်ကို ပြောပါ။",
+    "Sign out on this device": "ဤစက်တွင် ထွက်ပါ",
+    "This device was signed out from another device. Your shop data is still here.": "ဤစက်ကို အခြားစက်မှ ထွက်လိုက်သည်။ သင့်ဆိုင်ဒေတာ ဤနေရာတွင် ရှိနေဆဲဖြစ်သည်။",
+    "The shop data stays on the device.": "ဆိုင်ဒေတာသည် စက်တွင် ကျန်ရှိနေမည်။"
   }
 }

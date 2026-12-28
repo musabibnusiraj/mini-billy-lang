@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "බ්‍රව්සරයකට ජාල මුද්‍රක වෙත ළඟා විය නොහැක. බ්‍රව්සර මුද්‍රණය, නැතහොත් USB හෝ Bluetooth මුද්‍රකයක් භාවිත කරන්න.",
     "The printer did not accept the receipt": "මුද්‍රකය රිසිට්පත පිළිගත්තේ නැත",
     "The USB printer is not connected": "USB මුද්‍රකය සම්බන්ධ වී නැත",
-    "This USB device is not a receipt printer": "මෙම USB උපාංගය රිසිට්පත් මුද්‍රකයක් නොවේ"
+    "This USB device is not a receipt printer": "මෙම USB උපාංගය රිසිට්පත් මුද්‍රකයක් නොවේ",
+    "Your plan is already on {n} devices": "ඔබේ සැලැස්ම දැනටමත් උපාංග {n}ක භාවිතයේ ඇත",
+    "Sign out one of these devices to use it here.": "මෙහි භාවිතා කිරීමට මෙම උපාංගවලින් එකකින් පිටවන්න.",
+    "Ask the shop owner to sign out one of these devices.": "මෙම උපාංගවලින් එකකින් පිටවන ලෙස සාප්පු හිමිකරුගෙන් ඉල්ලන්න.",
+    "Sign out on this device": "මෙම උපාංගයෙන් පිටවන්න",
+    "This device was signed out from another device. Your shop data is still here.": "වෙනත් උපාංගයකින් මෙම උපාංගය පිටකර ඇත. ඔබේ සාප්පු දත්ත තවමත් මෙහි ඇත.",
+    "The shop data stays on the device.": "සාප්පු දත්ත උපාංගයේම පවතී."
   }
 }

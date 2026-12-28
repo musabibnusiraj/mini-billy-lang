@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "浏览器无法连接网络打印机。请使用浏览器打印，或使用 USB 或蓝牙打印机。",
     "The printer did not accept the receipt": "打印机没有接受小票",
     "The USB printer is not connected": "USB 打印机未连接",
-    "This USB device is not a receipt printer": "此 USB 设备不是小票打印机"
+    "This USB device is not a receipt printer": "此 USB 设备不是小票打印机",
+    "Your plan is already on {n} devices": "您的套餐已在 {n} 台设备上使用",
+    "Sign out one of these devices to use it here.": "退出其中一台设备，即可在此使用。",
+    "Ask the shop owner to sign out one of these devices.": "请店主退出其中一台设备。",
+    "Sign out on this device": "在此设备上退出",
+    "This device was signed out from another device. Your shop data is still here.": "此设备已被另一台设备退出登录。您的店铺数据仍在这里。",
+    "The shop data stays on the device.": "店铺数据保留在设备上。"
   }
 }

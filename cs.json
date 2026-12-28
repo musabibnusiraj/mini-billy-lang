@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Pouze pro 1 zařízení. Pokud toto zařízení vyměníte nebo ztratíte, musíte plán koupit znovu, i se stejným e-mailem.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Váš plán se používá na jiném zařízení a funguje jen na 1 zařízení. Chcete-li ho používat zde, kontaktujte nás.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Váš plán funguje jen na tomto zařízení. Po odhlášení se na tomto zařízení znovu přihlaste, abyste ho mohli používat.",
-    "Run your shop on a big screen too. Contact us to know more.": "Provozujte svůj obchod i na velké obrazovce. Kontaktujte nás a dozvíte se více."
+    "Run your shop on a big screen too. Contact us to know more.": "Provozujte svůj obchod i na velké obrazovce. Kontaktujte nás a dozvíte se více.",
+    "Your plan is already on {n} devices": "Váš plán se už používá, zařízení: {n}",
+    "Sign out one of these devices to use it here.": "Chcete-li ho používat zde, odhlaste jedno z těchto zařízení.",
+    "Ask the shop owner to sign out one of these devices.": "Požádejte majitele obchodu, aby odhlásil jedno z těchto zařízení.",
+    "Sign out on this device": "Odhlásit se na tomto zařízení",
+    "This device was signed out from another device. Your shop data is still here.": "Toto zařízení bylo odhlášeno z jiného zařízení. Data vašeho obchodu jsou stále zde.",
+    "The shop data stays on the device.": "Data obchodu zůstávají v zařízení."
   }
 }

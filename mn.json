@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Зөвхөн 1 төхөөрөмжид. Энэ төхөөрөмжийг солих эсвэл алдвал ижил имэйлтэй ч дахин худалдаж авах шаардлагатай.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Таны багц өөр төхөөрөмж дээр ашиглагдаж байгаа бөгөөд зөвхөн 1 төхөөрөмж дээр ажиллана. Энд ашиглахын тулд бидэнтэй холбоо барина уу.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Таны багц зөвхөн энэ төхөөрөмж дээр ажиллана. Гарсны дараа ашиглахын тулд энэ төхөөрөмж дээр дахин нэвтэрнэ үү.",
-    "Run your shop on a big screen too. Contact us to know more.": "Дэлгүүрээ том дэлгэц дээр ч удирдаарай. Дэлгэрэнгүйг мэдэх бол бидэнтэй холбоо барина уу."
+    "Run your shop on a big screen too. Contact us to know more.": "Дэлгүүрээ том дэлгэц дээр ч удирдаарай. Дэлгэрэнгүйг мэдэх бол бидэнтэй холбоо барина уу.",
+    "Your plan is already on {n} devices": "Таны багц аль хэдийн {n} төхөөрөмж дээр байна",
+    "Sign out one of these devices to use it here.": "Энд ашиглахын тулд эдгээр төхөөрөмжийн нэгээс гарна уу.",
+    "Ask the shop owner to sign out one of these devices.": "Дэлгүүрийн эзнээс эдгээр төхөөрөмжийн нэгээс гарахыг хүснэ үү.",
+    "Sign out on this device": "Энэ төхөөрөмжөөс гарах",
+    "This device was signed out from another device. Your shop data is still here.": "Энэ төхөөрөмжийг өөр төхөөрөмжөөс гаргасан. Таны дэлгүүрийн мэдээлэл энд хэвээр байна.",
+    "The shop data stays on the device.": "Дэлгүүрийн мэдээлэл төхөөрөмж дээр үлдэнэ."
   }
 }

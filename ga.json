@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Do 1 ghléas amháin. Má athraíonn nó má chailleann tú an gléas seo, ní mór duit ceannach arís, fiú leis an ríomhphost céanna.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tá do phlean in úsáid ar ghléas eile agus ní oibríonn sé ach ar 1 ghléas. Chun é a úsáid anseo, déan teagmháil linn.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ní oibríonn do phlean ach ar an ngléas seo. Tar éis duit logáil amach, logáil isteach arís ar an ngléas seo chun é a úsáid.",
-    "Run your shop on a big screen too. Contact us to know more.": "Reáchtáil do shiopa ar scáileán mór freisin. Déan teagmháil linn chun tuilleadh a fháil amach."
+    "Run your shop on a big screen too. Contact us to know more.": "Reáchtáil do shiopa ar scáileán mór freisin. Déan teagmháil linn chun tuilleadh a fháil amach.",
+    "Your plan is already on {n} devices": "Tá do phlean ar {n} gléas cheana",
+    "Sign out one of these devices to use it here.": "Sínigh amach ceann de na gléasanna seo chun é a úsáid anseo.",
+    "Ask the shop owner to sign out one of these devices.": "Iarr ar úinéir an tsiopa ceann de na gléasanna seo a shíniú amach.",
+    "Sign out on this device": "Sínigh amach ar an ngléas seo",
+    "This device was signed out from another device. Your shop data is still here.": "Síníodh an gléas seo amach ó ghléas eile. Tá sonraí do shiopa anseo fós.",
+    "The shop data stays on the device.": "Fanann sonraí an tsiopa ar an ngléas."
   }
 }

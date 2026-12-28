@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Nume für 1 Gerät. Wenn du das Grät wächslisch oder verlüürsch, muesch neu chaufe, au mit de gliiche E-Mail.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Din Plan wird uf eme andere Grät bruucht und lauft nume uf 1 Grät. Zum en do bruuche, kontaktier eus.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Din Plan lauft nume uf dem Grät. Nach em Abmälde mäld di wieder uf dem Grät aa, zum en bruuche.",
-    "Run your shop on a big screen too. Contact us to know more.": "Füehr dis Gschäft au uf eme grosse Bildschirm. Kontaktier eus, zum meh z erfahre."
+    "Run your shop on a big screen too. Contact us to know more.": "Füehr dis Gschäft au uf eme grosse Bildschirm. Kontaktier eus, zum meh z erfahre.",
+    "Your plan is already on {n} devices": "Dii Plan isch scho uf {n} Grät",
+    "Sign out one of these devices to use it here.": "Mäld eis vo dene Grät ab, zum en da z bruuche.",
+    "Ask the shop owner to sign out one of these devices.": "Bitt de Ladebsitzer, eis vo dene Grät abzmälde.",
+    "Sign out on this device": "Uf dem Grät abmälde",
+    "This device was signed out from another device. Your shop data is still here.": "Das Grät isch vomene andere Grät us abgmäldet worde. Dini Ladedate sind no da.",
+    "The shop data stays on the device.": "D Ladedate bliibed uf em Grät."
   }
 }

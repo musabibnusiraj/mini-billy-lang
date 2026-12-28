@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "تەنها بۆ ١ ئامێر. ئەگەر ئەم ئامێرە بگۆڕیت یان ونی بکەیت، دەبێت دووبارە بیکڕیتەوە، تەنانەت بە هەمان ئیمەیڵ.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "پلانەکەت لە ئامێرێکی تر بەکاردێت و تەنها لەسەر ١ ئامێر کاردەکات. بۆ بەکارهێنانی لێرە پەیوەندیمان پێوە بکەن.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "پلانەکەت تەنها لەسەر ئەم ئامێرە کاردەکات. دوای چوونەدەرەوە، بۆ بەکارهێنانی دووبارە لەم ئامێرە بچۆ ژوورەوە.",
-    "Run your shop on a big screen too. Contact us to know more.": "دوکانەکەت لەسەر شاشەی گەورەش بەڕێوە ببە. بۆ زانیاری زیاتر پەیوەندیمان پێوە بکە."
+    "Run your shop on a big screen too. Contact us to know more.": "دوکانەکەت لەسەر شاشەی گەورەش بەڕێوە ببە. بۆ زانیاری زیاتر پەیوەندیمان پێوە بکە.",
+    "Your plan is already on {n} devices": "پلانەکەت پێشتر لەسەر {n} ئامێرە",
+    "Sign out one of these devices to use it here.": "بۆ بەکارهێنانی لێرە، لە یەکێک لەم ئامێرانە بچۆ دەرەوە.",
+    "Ask the shop owner to sign out one of these devices.": "داوا لە خاوەنی دوکانەکە بکە لە یەکێک لەم ئامێرانە بچێتە دەرەوە.",
+    "Sign out on this device": "لەم ئامێرە بچۆ دەرەوە",
+    "This device was signed out from another device. Your shop data is still here.": "ئەم ئامێرە لە ئامێرێکی ترەوە دەرکرا. داتای دوکانەکەت هێشتا لێرەیە.",
+    "The shop data stays on the device.": "داتای دوکانەکە لەسەر ئامێرەکە دەمێنێتەوە."
   }
 }

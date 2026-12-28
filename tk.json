@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Diňe 1 enjam üçin. Bu enjamy çalyşsaňyz ýa-da ýitirseňiz, şol bir e-poçta bilen hem täzeden satyn almaly.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Meýilnamaňyz başga enjamda ulanylýar we diňe 1 enjamda işleýär. Bu ýerde ulanmak üçin biz bilen habarlaşyň.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Meýilnamaňyz diňe bu enjamda işleýär. Çykanyňyzdan soň ulanmak üçin şu enjamda gaýtadan giriň.",
-    "Run your shop on a big screen too. Contact us to know more.": "Dükanyňyzy uly ekranda hem dolandyryň. Has köp bilmek üçin biz bilen habarlaşyň."
+    "Run your shop on a big screen too. Contact us to know more.": "Dükanyňyzy uly ekranda hem dolandyryň. Has köp bilmek üçin biz bilen habarlaşyň.",
+    "Your plan is already on {n} devices": "Meýilnamaňyz eýýäm {n} enjamda",
+    "Sign out one of these devices to use it here.": "Bu ýerde ulanmak üçin şu enjamlaryň birinden çykyň.",
+    "Ask the shop owner to sign out one of these devices.": "Dükanyň eýesinden şu enjamlaryň birinden çykmagyny haýyş ediň.",
+    "Sign out on this device": "Bu enjamdan çykyň",
+    "This device was signed out from another device. Your shop data is still here.": "Bu enjamdan başga enjamyň üsti bilen çykyldy. Dükanyňyzyň maglumatlary henizem şu ýerde.",
+    "The shop data stays on the device.": "Dükanyň maglumatlary enjamda galýar."
   }
 }

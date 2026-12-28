@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Para sa 1 device lang. Kung papalitan o mawawala mo ang device na ito, kailangan mong bumili ulit, kahit pareho ang email.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ginagamit ang iyong plan sa ibang device at gumagana lang sa 1 device. Para magamit ito rito, makipag-ugnayan sa amin.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Gumagana lang ang iyong plan sa device na ito. Pagkatapos mag-sign out, mag-sign in ulit sa device na ito para magamit ito.",
-    "Run your shop on a big screen too. Contact us to know more.": "Patakbuhin din ang iyong tindahan sa malaking screen. Makipag-ugnayan sa amin para malaman ang higit pa."
+    "Run your shop on a big screen too. Contact us to know more.": "Patakbuhin din ang iyong tindahan sa malaking screen. Makipag-ugnayan sa amin para malaman ang higit pa.",
+    "Your plan is already on {n} devices": "Nasa {n} na device na ang iyong plan",
+    "Sign out one of these devices to use it here.": "Mag-sign out sa isa sa mga device na ito para magamit ito rito.",
+    "Ask the shop owner to sign out one of these devices.": "Hilingin sa may-ari ng tindahan na mag-sign out sa isa sa mga device na ito.",
+    "Sign out on this device": "Mag-sign out sa device na ito",
+    "This device was signed out from another device. Your shop data is still here.": "Na-sign out ang device na ito mula sa ibang device. Narito pa rin ang data ng iyong tindahan.",
+    "The shop data stays on the device.": "Mananatili sa device ang data ng tindahan."
   }
 }

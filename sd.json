@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "صرف 1 ڊوائيس لاءِ. جيڪڏهن توهان هي ڊوائيس بدلايو يا وڃايو، ته ساڳي اي ميل سان به ٻيهر خريد ڪرڻو پوندو.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "توهان جو پلان ٻي ڊوائيس تي استعمال ٿي رهيو آهي ۽ صرف 1 ڊوائيس تي هلي ٿو. هتي استعمال ڪرڻ لاءِ اسان سان رابطو ڪريو.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "توهان جو پلان صرف هن ڊوائيس تي هلي ٿو. سائن آئوٽ ٿيڻ کان پوءِ، استعمال لاءِ هن ئي ڊوائيس تي ٻيهر سائن ان ڪريو.",
-    "Run your shop on a big screen too. Contact us to know more.": "پنهنجو دڪان وڏي اسڪرين تي به هلايو. وڌيڪ ڄاڻڻ لاءِ اسان سان رابطو ڪريو."
+    "Run your shop on a big screen too. Contact us to know more.": "پنهنجو دڪان وڏي اسڪرين تي به هلايو. وڌيڪ ڄاڻڻ لاءِ اسان سان رابطو ڪريو.",
+    "Your plan is already on {n} devices": "توهان جو پلان اڳ ۾ ئي {n} ڊوائيسن تي آهي",
+    "Sign out one of these devices to use it here.": "هتي استعمال ڪرڻ لاءِ انهن مان هڪ ڊوائيس کي سائن آئوٽ ڪريو.",
+    "Ask the shop owner to sign out one of these devices.": "دڪان جي مالڪ کي چئو ته انهن مان هڪ ڊوائيس کي سائن آئوٽ ڪري.",
+    "Sign out on this device": "هن ڊوائيس تي سائن آئوٽ ڪريو",
+    "This device was signed out from another device. Your shop data is still here.": "هن ڊوائيس کي ٻي ڊوائيس تان سائن آئوٽ ڪيو ويو. توهان جي دڪان جو ڊيٽا اڃا هتي آهي.",
+    "The shop data stays on the device.": "دڪان جو ڊيٽا ڊوائيس تي رهي ٿو."
   }
 }

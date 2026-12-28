@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "फकत 1 साधना खातीर. हें साधन बदल्यार वा शेणल्यार, तेच ईमेल आसलें तरी परतून विकतें घेवचें पडटलें.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "तुमचो प्लान दुसऱ्या साधनाचेर वापरांत आसा आनी फकत 1 साधनाचेर चलता. हांगा वापरपा खातीर आमकां संपर्क सादचो.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "तुमचो प्लान फकत ह्या साधनाचेर चलता. सायन आवट केल्या उपरांत, वापरपा खातीर ह्याच साधनाचेर परत सायन इन करचें.",
-    "Run your shop on a big screen too. Contact us to know more.": "तुमचें दुकान व्हड स्क्रीनाचेर लेगीत चलयात. चड जाणून घेवपाक आमकां संपर्क सादचो."
+    "Run your shop on a big screen too. Contact us to know more.": "तुमचें दुकान व्हड स्क्रीनाचेर लेगीत चलयात. चड जाणून घेवपाक आमकां संपर्क सादचो.",
+    "Your plan is already on {n} devices": "तुमचो प्लान आदींच {n} साधनांचेर आसा",
+    "Sign out one of these devices to use it here.": "हांगा वापरूंक ह्या साधनां मदलें एक सायन आउट करात.",
+    "Ask the shop owner to sign out one of these devices.": "ह्या साधनां मदलें एक सायन आउट करपाक दुकानाच्या मालकाक सांगात.",
+    "Sign out on this device": "ह्या साधनाचेर सायन आउट करात",
+    "This device was signed out from another device. Your shop data is still here.": "हें साधन दुसऱ्या साधनावयल्यान सायन आउट केलां. तुमच्या दुकानाचो डेटा अजून हांगाच आसा.",
+    "The shop data stays on the device.": "दुकानाचो डेटा साधनाचेर उरता."
   }
 }

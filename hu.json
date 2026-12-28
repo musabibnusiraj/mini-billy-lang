@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Csak 1 eszközre. Ha lecseréli vagy elveszíti ezt az eszközt, újra meg kell vásárolnia, ugyanazzal az e-mail-címmel is.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Csomagját egy másik eszközön használják, és csak 1 eszközön működik. Ha itt szeretné használni, vegye fel velünk a kapcsolatot.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Csomagja csak ezen az eszközön működik. Kijelentkezés után ezen az eszközön jelentkezzen be újra a használatához.",
-    "Run your shop on a big screen too. Contact us to know more.": "Vezesse üzletét nagy képernyőn is. További információért vegye fel velünk a kapcsolatot."
+    "Run your shop on a big screen too. Contact us to know more.": "Vezesse üzletét nagy képernyőn is. További információért vegye fel velünk a kapcsolatot.",
+    "Your plan is already on {n} devices": "A csomagja már {n} eszközön használatban van",
+    "Sign out one of these devices to use it here.": "Az itteni használathoz jelentkeztesse ki az egyik eszközt.",
+    "Ask the shop owner to sign out one of these devices.": "Kérje meg az üzlet tulajdonosát, hogy jelentkeztesse ki az egyik eszközt.",
+    "Sign out on this device": "Kijelentkezés ezen az eszközön",
+    "This device was signed out from another device. Your shop data is still here.": "Ezt az eszközt egy másik eszközről kijelentkeztették. Az üzlet adatai továbbra is itt vannak.",
+    "The shop data stays on the device.": "Az üzlet adatai az eszközön maradnak."
   }
 }

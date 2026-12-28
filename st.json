@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Bakeng sa sesebelisoa se 1 feela. Haeba u fetola kapa u lahleheloa ke sesebelisoa sena, u tla tlameha ho reka hape, le ka imeile e tšoanang.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Moralo oa hau o sebelisoa sesebelisoeng se seng 'me o sebetsa sesebelisoeng se 1 feela. Ho o sebelisa mona, ikopanye le rona.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Moralo oa hau o sebetsa sesebelisoeng sena feela. Ha u qeta ho tsoa, kena hape sesebelisoeng sena ho o sebelisa.",
-    "Run your shop on a big screen too. Contact us to know more.": "Tsamaisa lebenkele la hau skrineng se seholo hape. Ikopanye le rona ho tseba haholoanyane."
+    "Run your shop on a big screen too. Contact us to know more.": "Tsamaisa lebenkele la hau skrineng se seholo hape. Ikopanye le rona ho tseba haholoanyane.",
+    "Your plan is already on {n} devices": "Moralo oa hau o se o ntse o le lisebelisoa tse {n}",
+    "Sign out one of these devices to use it here.": "Tsoa ho se seng sa lisebelisoa tsee hore o e sebelise mona.",
+    "Ask the shop owner to sign out one of these devices.": "Kopa mong'a lebenkele hore a tsoe ho se seng sa lisebelisoa tsee.",
+    "Sign out on this device": "Tsoa sesebelisoeng sena",
+    "This device was signed out from another device. Your shop data is still here.": "Sesebelisoa sena se ntšitsoe ho tsoa sesebelisoeng se seng. Lintlha tsa lebenkele la hau li ntse li le mona.",
+    "The shop data stays on the device.": "Lintlha tsa lebenkele li sala sesebelisoeng."
   }
 }

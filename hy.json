@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Միայն 1 սարքի համար։ Եթե փոխեք կամ կորցնեք այս սարքը, պետք է նորից գնեք, նույնիսկ նույն էլ. հասցեով։",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ձեր պլանն օգտագործվում է այլ սարքում և աշխատում է միայն 1 սարքում։ Այստեղ օգտագործելու համար կապվեք մեզ հետ։",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ձեր պլանն աշխատում է միայն այս սարքում։ Դուրս գալուց հետո նորից մուտք գործեք այս սարքում՝ այն օգտագործելու համար։",
-    "Run your shop on a big screen too. Contact us to know more.": "Կառավարեք ձեր խանութը նաև մեծ էկրանին։ Ավելին իմանալու համար կապվեք մեզ հետ։"
+    "Run your shop on a big screen too. Contact us to know more.": "Կառավարեք ձեր խանութը նաև մեծ էկրանին։ Ավելին իմանալու համար կապվեք մեզ հետ։",
+    "Your plan is already on {n} devices": "Ձեր պլանն արդեն {n} սարքի վրա է",
+    "Sign out one of these devices to use it here.": "Այստեղ օգտագործելու համար դուրս եկեք այս սարքերից մեկից։",
+    "Ask the shop owner to sign out one of these devices.": "Խնդրեք խանութի տիրոջը դուրս գալ այս սարքերից մեկից։",
+    "Sign out on this device": "Դուրս գալ այս սարքից",
+    "This device was signed out from another device. Your shop data is still here.": "Այս սարքից դուրս են եկել մեկ այլ սարքի միջոցով։ Ձեր խանութի տվյալները դեռ այստեղ են։",
+    "The shop data stays on the device.": "Խանութի տվյալները մնում են սարքում։"
   }
 }

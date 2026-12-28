@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Aðeins fyrir 1 tæki. Ef þú skiptir um eða týnir þessu tæki þarftu að kaupa aftur, jafnvel með sama netfangi.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Áskriftin þín er í notkun á öðru tæki og virkar aðeins á 1 tæki. Hafðu samband við okkur til að nota hana hér.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Áskriftin þín virkar aðeins á þessu tæki. Eftir útskráningu skaltu skrá þig aftur inn á þessu tæki til að nota hana.",
-    "Run your shop on a big screen too. Contact us to know more.": "Rektu verslunina þína líka á stórum skjá. Hafðu samband við okkur til að vita meira."
+    "Run your shop on a big screen too. Contact us to know more.": "Rektu verslunina þína líka á stórum skjá. Hafðu samband við okkur til að vita meira.",
+    "Your plan is already on {n} devices": "Áskriftin þín er þegar á {n} tækjum",
+    "Sign out one of these devices to use it here.": "Skráðu eitt þessara tækja út til að nota hana hér.",
+    "Ask the shop owner to sign out one of these devices.": "Biddu eiganda verslunarinnar að skrá eitt þessara tækja út.",
+    "Sign out on this device": "Skrá út á þessu tæki",
+    "This device was signed out from another device. Your shop data is still here.": "Þetta tæki var skráð út úr öðru tæki. Gögn verslunarinnar eru enn hér.",
+    "The shop data stays on the device.": "Gögn verslunarinnar verða áfram á tækinu."
   }
 }

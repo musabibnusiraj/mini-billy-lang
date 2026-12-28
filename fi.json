@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Vain 1 laitteelle. Jos vaihdat tai kadotat tämän laitteen, sinun on ostettava uudelleen, myös samalla sähköpostilla.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tilauksesi on käytössä toisessa laitteessa ja toimii vain 1 laitteessa. Jos haluat käyttää sitä tässä, ota yhteyttä.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Tilauksesi toimii vain tässä laitteessa. Uloskirjautumisen jälkeen kirjaudu uudelleen tässä laitteessa käyttääksesi sitä.",
-    "Run your shop on a big screen too. Contact us to know more.": "Hoida kauppaasi myös suurella näytöllä. Ota yhteyttä, niin kerromme lisää."
+    "Run your shop on a big screen too. Contact us to know more.": "Hoida kauppaasi myös suurella näytöllä. Ota yhteyttä, niin kerromme lisää.",
+    "Your plan is already on {n} devices": "Tilauksesi on jo käytössä {n} laitteella",
+    "Sign out one of these devices to use it here.": "Kirjaa yksi näistä laitteista ulos, jotta voit käyttää sitä tässä.",
+    "Ask the shop owner to sign out one of these devices.": "Pyydä kaupan omistajaa kirjaamaan yksi näistä laitteista ulos.",
+    "Sign out on this device": "Kirjaudu ulos tällä laitteella",
+    "This device was signed out from another device. Your shop data is still here.": "Tämä laite kirjattiin ulos toiselta laitteelta. Kauppasi tiedot ovat yhä täällä.",
+    "The shop data stays on the device.": "Kaupan tiedot jäävät laitteelle."
   }
 }

@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Толькі для 1 прылады. Калі вы зменіце або страціце гэту прыладу, трэба купіць зноў, нават з той жа поштай.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Ваш план выкарыстоўваецца на іншай прыладзе і працуе толькі на 1 прыладзе. Каб карыстацца ім тут, звяжыцеся з намі.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Ваш план працуе толькі на гэтай прыладзе. Пасля выхаду ўвайдзіце зноў на гэтай прыладзе, каб карыстацца ім.",
-    "Run your shop on a big screen too. Contact us to know more.": "Кіруйце крамай і на вялікім экране. Звяжыцеся з намі, каб даведацца больш."
+    "Run your shop on a big screen too. Contact us to know more.": "Кіруйце крамай і на вялікім экране. Звяжыцеся з намі, каб даведацца больш.",
+    "Your plan is already on {n} devices": "Ваш план ужо выкарыстоўваецца, прылад: {n}",
+    "Sign out one of these devices to use it here.": "Каб карыстацца ім тут, выйдзіце на адной з гэтых прылад.",
+    "Ask the shop owner to sign out one of these devices.": "Папрасіце ўладальніка крамы выйсці на адной з гэтых прылад.",
+    "Sign out on this device": "Выйсці на гэтай прыладзе",
+    "This device was signed out from another device. Your shop data is still here.": "На гэтай прыладзе выканалі выхад з іншай прылады. Даныя вашай крамы па-ранейшаму тут.",
+    "The shop data stays on the device.": "Даныя крамы застаюцца на прыладзе."
   }
 }

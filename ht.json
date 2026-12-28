@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Pou 1 sèl aparèy. Si ou chanje oswa pèdi aparèy sa a, ou dwe achte ankò, menm ak menm imèl la.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Plan ou a ap itilize sou yon lòt aparèy epi li mache sou 1 sèl aparèy. Pou itilize li isit la, kontakte nou.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Plan ou a mache sou aparèy sa a sèlman. Apre ou dekonekte, konekte ankò sou aparèy sa a pou itilize li.",
-    "Run your shop on a big screen too. Contact us to know more.": "Jere boutik ou sou yon gwo ekran tou. Kontakte nou pou konnen plis."
+    "Run your shop on a big screen too. Contact us to know more.": "Jere boutik ou sou yon gwo ekran tou. Kontakte nou pou konnen plis.",
+    "Your plan is already on {n} devices": "Plan ou a deja sou {n} aparèy",
+    "Sign out one of these devices to use it here.": "Dekonekte youn nan aparèy sa yo pou itilize l isit la.",
+    "Ask the shop owner to sign out one of these devices.": "Mande mèt boutik la dekonekte youn nan aparèy sa yo.",
+    "Sign out on this device": "Siyen soti sou aparèy sa a",
+    "This device was signed out from another device. Your shop data is still here.": "Yo dekonekte aparèy sa a apati yon lòt aparèy. Done boutik ou a toujou la.",
+    "The shop data stays on the device.": "Done boutik la rete sou aparèy la."
   }
 }

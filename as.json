@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "কেৱল ১টা ডিভাইচৰ বাবে। এই ডিভাইচ সলনি কৰিলে বা হেৰুৱালে একে ইমেইল হ'লেও আকৌ কিনিব লাগিব।",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "আপোনাৰ প্লেন আন এটা ডিভাইচত ব্যৱহৃত হৈ আছে আৰু ই কেৱল ১টা ডিভাইচত কাম কৰে। ইয়াত ব্যৱহাৰ কৰিবলৈ আমাৰ সৈতে যোগাযোগ কৰক।",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "আপোনাৰ প্লেন কেৱল এই ডিভাইচত কাম কৰে। ছাইন আউট কৰাৰ পিছত ব্যৱহাৰ কৰিবলৈ এই ডিভাইচতে আকৌ ছাইন ইন কৰক।",
-    "Run your shop on a big screen too. Contact us to know more.": "আপোনাৰ দোকান ডাঙৰ স্ক্ৰীনতো চলাওক। অধিক জানিবলৈ আমাৰ সৈতে যোগাযোগ কৰক।"
+    "Run your shop on a big screen too. Contact us to know more.": "আপোনাৰ দোকান ডাঙৰ স্ক্ৰীনতো চলাওক। অধিক জানিবলৈ আমাৰ সৈতে যোগাযোগ কৰক।",
+    "Your plan is already on {n} devices": "আপোনাৰ প্লেন ইতিমধ্যে {n}টা ডিভাইচত আছে",
+    "Sign out one of these devices to use it here.": "ইয়াত ব্যৱহাৰ কৰিবলৈ এই ডিভাইচবোৰৰ এটা চাইন আউট কৰক।",
+    "Ask the shop owner to sign out one of these devices.": "এই ডিভাইচবোৰৰ এটা চাইন আউট কৰিবলৈ দোকানৰ মালিকক কওক।",
+    "Sign out on this device": "এই ডিভাইচত চাইন আউট কৰক",
+    "This device was signed out from another device. Your shop data is still here.": "এই ডিভাইচটো আন এটা ডিভাইচৰ পৰা চাইন আউট কৰা হৈছে। আপোনাৰ দোকানৰ তথ্য এতিয়াও ইয়াত আছে।",
+    "The shop data stays on the device.": "দোকানৰ তথ্য ডিভাইচত থাকে।"
   }
 }

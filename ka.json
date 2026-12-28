@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "მხოლოდ 1 მოწყობილობისთვის. თუ ამ მოწყობილობას შეცვლით ან დაკარგავთ, ხელახლა უნდა იყიდოთ, იმავე ელფოსტითაც კი.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "თქვენი გეგმა სხვა მოწყობილობაზე გამოიყენება და მხოლოდ 1 მოწყობილობაზე მუშაობს. აქ გამოსაყენებლად დაგვიკავშირდით.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "თქვენი გეგმა მხოლოდ ამ მოწყობილობაზე მუშაობს. გასვლის შემდეგ გამოსაყენებლად ხელახლა შედით ამავე მოწყობილობაზე.",
-    "Run your shop on a big screen too. Contact us to know more.": "მართეთ თქვენი მაღაზია დიდ ეკრანზეც. მეტის გასაგებად დაგვიკავშირდით."
+    "Run your shop on a big screen too. Contact us to know more.": "მართეთ თქვენი მაღაზია დიდ ეკრანზეც. მეტის გასაგებად დაგვიკავშირდით.",
+    "Your plan is already on {n} devices": "თქვენი გეგმა უკვე {n} მოწყობილობაზეა",
+    "Sign out one of these devices to use it here.": "აქ გამოსაყენებლად გამოდით ერთ-ერთი ამ მოწყობილობიდან.",
+    "Ask the shop owner to sign out one of these devices.": "სთხოვეთ მაღაზიის მფლობელს, გამოვიდეს ერთ-ერთი ამ მოწყობილობიდან.",
+    "Sign out on this device": "გასვლა ამ მოწყობილობაზე",
+    "This device was signed out from another device. Your shop data is still here.": "ამ მოწყობილობიდან გამოსვლა სხვა მოწყობილობიდან მოხდა. თქვენი მაღაზიის მონაცემები კვლავ აქ არის.",
+    "The shop data stays on the device.": "მაღაზიის მონაცემები მოწყობილობაზე რჩება."
   }
 }

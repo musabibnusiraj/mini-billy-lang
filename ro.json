@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Doar pentru 1 dispozitiv. Dacă schimbați sau pierdeți acest dispozitiv, trebuie să cumpărați din nou, chiar și cu același e-mail.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planul dvs. este folosit pe alt dispozitiv și funcționează doar pe 1 dispozitiv. Pentru a-l folosi aici, contactați-ne.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planul dvs. funcționează doar pe acest dispozitiv. După deconectare, conectați-vă din nou pe acest dispozitiv pentru a-l folosi.",
-    "Run your shop on a big screen too. Contact us to know more.": "Administrați-vă magazinul și pe un ecran mare. Contactați-ne pentru a afla mai multe."
+    "Run your shop on a big screen too. Contact us to know more.": "Administrați-vă magazinul și pe un ecran mare. Contactați-ne pentru a afla mai multe.",
+    "Your plan is already on {n} devices": "Planul dvs. este deja pe {n} dispozitive",
+    "Sign out one of these devices to use it here.": "Deconectați unul dintre aceste dispozitive pentru a-l folosi aici.",
+    "Ask the shop owner to sign out one of these devices.": "Rugați proprietarul magazinului să deconecteze unul dintre aceste dispozitive.",
+    "Sign out on this device": "Deconectare pe acest dispozitiv",
+    "This device was signed out from another device. Your shop data is still here.": "Acest dispozitiv a fost deconectat de pe alt dispozitiv. Datele magazinului dvs. sunt încă aici.",
+    "The shop data stays on the device.": "Datele magazinului rămân pe dispozitiv."
   }
 }

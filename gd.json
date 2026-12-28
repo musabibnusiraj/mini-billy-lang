@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Airson 1 inneal a-mhàin. Ma dh'atharraicheas no ma chailleas tu an t-inneal seo, feumaidh tu ceannach a-rithist, fiù 's leis an aon phost-d.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tha am plana agad ga chleachdadh air inneal eile agus obraichidh e air 1 inneal a-mhàin. Gus a chleachdadh an-seo, cuir fios thugainn.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Obraichidh am plana agad air an inneal seo a-mhàin. An dèidh clàradh a-mach, clàraich a-steach a-rithist air an inneal seo gus a chleachdadh.",
-    "Run your shop on a big screen too. Contact us to know more.": "Ruith do bhùth air sgrìn mhòr cuideachd. Cuir fios thugainn airson barrachd fiosrachaidh."
+    "Run your shop on a big screen too. Contact us to know more.": "Ruith do bhùth air sgrìn mhòr cuideachd. Cuir fios thugainn airson barrachd fiosrachaidh.",
+    "Your plan is already on {n} devices": "Tha am plana agad air innealan mu thràth: {n}",
+    "Sign out one of these devices to use it here.": "Clàraich a-mach fear de na h-innealan seo gus a chleachdadh an-seo.",
+    "Ask the shop owner to sign out one of these devices.": "Iarr air sealbhadair na bùtha fear de na h-innealan seo a chlàradh a-mach.",
+    "Sign out on this device": "Clàraich a-mach air an inneal seo",
+    "This device was signed out from another device. Your shop data is still here.": "Chaidh an t-inneal seo a chlàradh a-mach o inneal eile. Tha dàta na bùtha agad an-seo fhathast.",
+    "The shop data stays on the device.": "Fuirichidh dàta na bùtha air an inneal."
   }
 }

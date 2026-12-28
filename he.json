@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "למכשיר אחד בלבד. אם תחליף או תאבד את המכשיר הזה, יהיה עליך לקנות שוב, גם עם אותה כתובת דוא\"ל.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "התוכנית שלך בשימוש במכשיר אחר ופועלת במכשיר אחד בלבד. כדי להשתמש בה כאן, צור איתנו קשר.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "התוכנית שלך פועלת רק במכשיר הזה. לאחר היציאה, היכנס שוב במכשיר הזה כדי להשתמש בה.",
-    "Run your shop on a big screen too. Contact us to know more.": "נהל את החנות שלך גם על מסך גדול. צור איתנו קשר כדי לדעת עוד."
+    "Run your shop on a big screen too. Contact us to know more.": "נהל את החנות שלך גם על מסך גדול. צור איתנו קשר כדי לדעת עוד.",
+    "Your plan is already on {n} devices": "התוכנית שלך כבר פועלת על {n} מכשירים",
+    "Sign out one of these devices to use it here.": "כדי להשתמש בה כאן, יש לנתק אחד מהמכשירים האלה.",
+    "Ask the shop owner to sign out one of these devices.": "יש לבקש מבעל החנות לנתק אחד מהמכשירים האלה.",
+    "Sign out on this device": "יציאה במכשיר הזה",
+    "This device was signed out from another device. Your shop data is still here.": "המכשיר הזה נותק ממכשיר אחר. נתוני החנות שלך עדיין כאן.",
+    "The shop data stays on the device.": "נתוני החנות נשארים במכשיר."
   }
 }

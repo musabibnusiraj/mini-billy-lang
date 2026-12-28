@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Tikai 1 ierīcei. Ja nomaināt vai pazaudējat šo ierīci, jāpērk vēlreiz, arī ar to pašu e-pastu.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Jūsu plāns tiek lietots citā ierīcē un darbojas tikai 1 ierīcē. Lai to lietotu šeit, sazinieties ar mums.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Jūsu plāns darbojas tikai šajā ierīcē. Pēc izrakstīšanās pierakstieties vēlreiz šajā ierīcē, lai to lietotu.",
-    "Run your shop on a big screen too. Contact us to know more.": "Vadiet savu veikalu arī uz liela ekrāna. Sazinieties ar mums, lai uzzinātu vairāk."
+    "Run your shop on a big screen too. Contact us to know more.": "Vadiet savu veikalu arī uz liela ekrāna. Sazinieties ar mums, lai uzzinātu vairāk.",
+    "Your plan is already on {n} devices": "Jūsu plāns jau tiek lietots, ierīces: {n}",
+    "Sign out one of these devices to use it here.": "Lai to lietotu šeit, izrakstieties vienā no šīm ierīcēm.",
+    "Ask the shop owner to sign out one of these devices.": "Palūdziet veikala īpašniekam izrakstīties vienā no šīm ierīcēm.",
+    "Sign out on this device": "Izrakstīties šajā ierīcē",
+    "This device was signed out from another device. Your shop data is still here.": "Šī ierīce tika izrakstīta no citas ierīces. Jūsu veikala dati joprojām ir šeit.",
+    "The shop data stays on the device.": "Veikala dati paliek ierīcē."
   }
 }

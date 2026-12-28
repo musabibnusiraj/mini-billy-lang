@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Pa 1 aparato so. Si bo kambia òf pèrdè e aparato aki, bo mester kumpra di nobo, asta ku e mesun email.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Bo plan ta na uso riba un otro aparato i ta traha riba 1 aparato so. Pa us'é akinan, tuma kontakto ku nos.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Bo plan ta traha riba e aparato aki so. Despues di sali, drenta bèk riba e aparato aki pa us'é.",
-    "Run your shop on a big screen too. Contact us to know more.": "Manehá bo tienda riba un pantaya grandi tambe. Tuma kontakto ku nos pa sa mas."
+    "Run your shop on a big screen too. Contact us to know more.": "Manehá bo tienda riba un pantaya grandi tambe. Tuma kontakto ku nos pa sa mas.",
+    "Your plan is already on {n} devices": "Bo plan ta riba {n} aparato kaba",
+    "Sign out one of these devices to use it here.": "Sali pafó na un di e aparatonan aki pa us'é aki.",
+    "Ask the shop owner to sign out one of these devices.": "Pidi doño di e tienda pa sali pafó na un di e aparatonan aki.",
+    "Sign out on this device": "Sali pafó riba e aparato aki",
+    "This device was signed out from another device. Your shop data is still here.": "A sera e seshon di e aparato aki for di un otro aparato. E datonan di bo tienda ta aki ainda.",
+    "The shop data stays on the device.": "E datonan di e tienda ta keda riba e aparato."
   }
 }

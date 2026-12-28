@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Només per a 1 dispositiu. Si canvieu o perdeu aquest dispositiu, l'haureu de tornar a comprar, fins i tot amb el mateix correu.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "El vostre pla s'utilitza en un altre dispositiu i només funciona en 1 dispositiu. Per utilitzar-lo aquí, contacteu amb nosaltres.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "El vostre pla només funciona en aquest dispositiu. Després de tancar la sessió, torneu-la a iniciar en aquest dispositiu per utilitzar-lo.",
-    "Run your shop on a big screen too. Contact us to know more.": "Porteu la vostra botiga també en una pantalla gran. Contacteu amb nosaltres per saber-ne més."
+    "Run your shop on a big screen too. Contact us to know more.": "Porteu la vostra botiga també en una pantalla gran. Contacteu amb nosaltres per saber-ne més.",
+    "Your plan is already on {n} devices": "El vostre pla ja és en {n} dispositius",
+    "Sign out one of these devices to use it here.": "Tanqueu la sessió en un d'aquests dispositius per utilitzar-lo aquí.",
+    "Ask the shop owner to sign out one of these devices.": "Demaneu al propietari de la botiga que tanqui la sessió en un d'aquests dispositius.",
+    "Sign out on this device": "Tanca la sessió en aquest dispositiu",
+    "This device was signed out from another device. Your shop data is still here.": "S'ha tancat la sessió d'aquest dispositiu des d'un altre. Les dades de la vostra botiga encara són aquí.",
+    "The shop data stays on the device.": "Les dades de la botiga es queden al dispositiu."
   }
 }

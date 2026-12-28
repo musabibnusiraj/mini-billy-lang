@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Ainult 1 seadmele. Kui vahetate selle seadme või kaotate selle, tuleb uuesti osta, isegi sama e-postiga.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Teie pakett on kasutusel teises seadmes ja töötab ainult 1 seadmes. Siin kasutamiseks võtke meiega ühendust.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Teie pakett töötab ainult selles seadmes. Pärast väljalogimist logige selle kasutamiseks samas seadmes uuesti sisse.",
-    "Run your shop on a big screen too. Contact us to know more.": "Juhtige oma poodi ka suurel ekraanil. Lisateabe saamiseks võtke meiega ühendust."
+    "Run your shop on a big screen too. Contact us to know more.": "Juhtige oma poodi ka suurel ekraanil. Lisateabe saamiseks võtke meiega ühendust.",
+    "Your plan is already on {n} devices": "Teie pakett on juba {n} seadmes",
+    "Sign out one of these devices to use it here.": "Siin kasutamiseks logige üks neist seadmetest välja.",
+    "Ask the shop owner to sign out one of these devices.": "Paluge poe omanikul üks neist seadmetest välja logida.",
+    "Sign out on this device": "Logi selles seadmes välja",
+    "This device was signed out from another device. Your shop data is still here.": "See seade logiti välja teisest seadmest. Teie poe andmed on endiselt siin.",
+    "The shop data stays on the device.": "Poe andmed jäävad seadmesse."
   }
 }

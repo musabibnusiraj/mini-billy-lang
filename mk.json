@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Само за 1 уред. Ако го смените или изгубите овој уред, треба да купите повторно, дури и со истата е-пошта.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Вашиот план се користи на друг уред и работи само на 1 уред. За да го користите тука, контактирајте нѐ.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Вашиот план работи само на овој уред. По одјавувањето, најавете се повторно на овој уред за да го користите.",
-    "Run your shop on a big screen too. Contact us to know more.": "Водете ја вашата продавница и на голем екран. Контактирајте нѐ за да дознаете повеќе."
+    "Run your shop on a big screen too. Contact us to know more.": "Водете ја вашата продавница и на голем екран. Контактирајте нѐ за да дознаете повеќе.",
+    "Your plan is already on {n} devices": "Вашиот план веќе е на {n} уреди",
+    "Sign out one of these devices to use it here.": "Одјавете еден од овие уреди за да го користите тука.",
+    "Ask the shop owner to sign out one of these devices.": "Замолете го сопственикот на продавницата да одјави еден од овие уреди.",
+    "Sign out on this device": "Одјавете се на овој уред",
+    "This device was signed out from another device. Your shop data is still here.": "Овој уред е одјавен од друг уред. Податоците на вашата продавница сè уште се тука.",
+    "The shop data stays on the device.": "Податоците на продавницата остануваат на уредот."
   }
 }

@@ -2604,6 +2604,12 @@
     "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "ব্রাউজার নেটওয়ার্ক প্রিন্টারে পৌঁছাতে পারে না। ব্রাউজার প্রিন্টিং, অথবা USB বা Bluetooth প্রিন্টার ব্যবহার করুন।",
     "The printer did not accept the receipt": "প্রিন্টার রসিদটি গ্রহণ করেনি",
     "The USB printer is not connected": "USB প্রিন্টার সংযুক্ত নেই",
-    "This USB device is not a receipt printer": "এই USB ডিভাইসটি রসিদ প্রিন্টার নয়"
+    "This USB device is not a receipt printer": "এই USB ডিভাইসটি রসিদ প্রিন্টার নয়",
+    "Your plan is already on {n} devices": "আপনার প্ল্যান ইতিমধ্যে {n}টি ডিভাইসে আছে",
+    "Sign out one of these devices to use it here.": "এখানে ব্যবহার করতে এই ডিভাইসগুলোর একটি সাইন আউট করুন।",
+    "Ask the shop owner to sign out one of these devices.": "এই ডিভাইসগুলোর একটি সাইন আউট করতে দোকানের মালিককে বলুন।",
+    "Sign out on this device": "এই ডিভাইসে সাইন আউট করুন",
+    "This device was signed out from another device. Your shop data is still here.": "এই ডিভাইসটি অন্য একটি ডিভাইস থেকে সাইন আউট করা হয়েছে। আপনার দোকানের তথ্য এখনও এখানে আছে।",
+    "The shop data stays on the device.": "দোকানের তথ্য ডিভাইসেই থাকে।"
   }
 }

@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1台のデバイス専用です。このデバイスを変更または紛失した場合は、同じメールアドレスでも再度購入が必要です。",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ご利用のプランは別のデバイスで使用中で、1台のデバイスでのみ使えます。このデバイスで使うには、お問い合わせください。",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ご利用のプランはこのデバイスでのみ使えます。ログアウト後に使うには、このデバイスで再度ログインしてください。",
-    "Run your shop on a big screen too. Contact us to know more.": "大きな画面でもお店を運営できます。詳しくはお問い合わせください。"
+    "Run your shop on a big screen too. Contact us to know more.": "大きな画面でもお店を運営できます。詳しくはお問い合わせください。",
+    "Your plan is already on {n} devices": "プランはすでに{n}台のデバイスで使用中です",
+    "Sign out one of these devices to use it here.": "ここで使うには、次のデバイスのどれか1台をサインアウトしてください。",
+    "Ask the shop owner to sign out one of these devices.": "次のデバイスのどれか1台をサインアウトするよう、店のオーナーに頼んでください。",
+    "Sign out on this device": "このデバイスでサインアウト",
+    "This device was signed out from another device. Your shop data is still here.": "このデバイスは別のデバイスからサインアウトされました。お店のデータはここに残っています。",
+    "The shop data stays on the device.": "お店のデータはデバイスに残ります。"
   }
 }

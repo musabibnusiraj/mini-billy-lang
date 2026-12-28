@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Solo per 1 dispositivo. Se cambi o perdi questo dispositivo, devi acquistare di nuovo, anche con la stessa e-mail.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Il tuo piano è in uso su un altro dispositivo e funziona solo su 1 dispositivo. Per usarlo qui, contattaci.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Il tuo piano funziona solo su questo dispositivo. Dopo essere uscito, accedi di nuovo su questo dispositivo per usarlo.",
-    "Run your shop on a big screen too. Contact us to know more.": "Gestisci il tuo negozio anche su un grande schermo. Contattaci per saperne di più."
+    "Run your shop on a big screen too. Contact us to know more.": "Gestisci il tuo negozio anche su un grande schermo. Contattaci per saperne di più.",
+    "Your plan is already on {n} devices": "Il tuo piano è già su {n} dispositivi",
+    "Sign out one of these devices to use it here.": "Esci da uno di questi dispositivi per usarlo qui.",
+    "Ask the shop owner to sign out one of these devices.": "Chiedi al proprietario del negozio di uscire da uno di questi dispositivi.",
+    "Sign out on this device": "Esci su questo dispositivo",
+    "This device was signed out from another device. Your shop data is still here.": "Questo dispositivo è stato disconnesso da un altro dispositivo. I dati del tuo negozio sono ancora qui.",
+    "The shop data stays on the device.": "I dati del negozio restano sul dispositivo."
   }
 }

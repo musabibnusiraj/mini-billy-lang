@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 түзмөк үчүн гана. Бул түзмөктү алмаштырсаңыз же жоготсоңуз, ошол эле почта менен да кайра сатып алышыңыз керек.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Планыңыз башка түзмөктө колдонулууда жана 1 түзмөктө гана иштейт. Бул жерде колдонуу үчүн биз менен байланышыңыз.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Планыңыз ушул түзмөктө гана иштейт. Чыккандан кийин колдонуу үчүн ушул түзмөктө кайра кириңиз.",
-    "Run your shop on a big screen too. Contact us to know more.": "Дүкөнүңүздү чоң экранда да башкарыңыз. Көбүрөөк билүү үчүн биз менен байланышыңыз."
+    "Run your shop on a big screen too. Contact us to know more.": "Дүкөнүңүздү чоң экранда да башкарыңыз. Көбүрөөк билүү үчүн биз менен байланышыңыз.",
+    "Your plan is already on {n} devices": "Планыңыз мурунтан эле {n} түзмөктө",
+    "Sign out one of these devices to use it here.": "Бул жерде колдонуу үчүн ушул түзмөктөрдүн биринен чыгыңыз.",
+    "Ask the shop owner to sign out one of these devices.": "Дүкөндүн ээсинен ушул түзмөктөрдүн биринен чыгууну сураныңыз.",
+    "Sign out on this device": "Бул түзмөктөн чыгуу",
+    "This device was signed out from another device. Your shop data is still here.": "Бул түзмөктөн башка түзмөк аркылуу чыгарылды. Дүкөнүңүздүн маалыматы дагы эле ушул жерде.",
+    "The shop data stays on the device.": "Дүкөндүн маалыматы түзмөктө калат."
   }
 }

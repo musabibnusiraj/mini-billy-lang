@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Bara til 1 tól. Um tú skiftir ella missir hetta tólið, mást tú keypa av nýggjum, eisini við somu teldupostadressu.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Tín ætlan verður nýtt á einum øðrum tóli og virkar bara á 1 tóli. Set teg í samband við okkum fyri at nýta hana her.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Tín ætlan virkar bara á hesum tólinum. Tá tú hevur ritað út, rita inn aftur á hesum tólinum fyri at nýta hana.",
-    "Run your shop on a big screen too. Contact us to know more.": "Rek handil tín á einum stórum skíggja eisini. Set teg í samband við okkum fyri at vita meira."
+    "Run your shop on a big screen too. Contact us to know more.": "Rek handil tín á einum stórum skíggja eisini. Set teg í samband við okkum fyri at vita meira.",
+    "Your plan is already on {n} devices": "Tín ætlan er longu á {n} tólum",
+    "Sign out one of these devices to use it here.": "Rita út á einum av hesum tólum fyri at brúka hana her.",
+    "Ask the shop owner to sign out one of these devices.": "Bið eigaran av handlinum rita út á einum av hesum tólum.",
+    "Sign out on this device": "Rita út á hesum tóli",
+    "This device was signed out from another device. Your shop data is still here.": "Hetta tólið varð ritað út frá einum øðrum tóli. Dáturnar hjá handli tínum eru her enn.",
+    "The shop data stays on the device.": "Dáturnar hjá handlinum verða verandi á tólinum."
   }
 }

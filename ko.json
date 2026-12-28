@@ -1990,6 +1990,12 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "기기 1대 전용입니다. 이 기기를 바꾸거나 분실하면 같은 이메일이라도 다시 구매해야 합니다.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "요금제가 다른 기기에서 사용 중이며 기기 1대에서만 작동합니다. 이 기기에서 사용하려면 문의해 주세요.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "요금제는 이 기기에서만 작동합니다. 로그아웃한 후 사용하려면 이 기기에서 다시 로그인하세요.",
-    "Run your shop on a big screen too. Contact us to know more.": "큰 화면에서도 매장을 운영하세요. 자세한 내용은 문의해 주세요."
+    "Run your shop on a big screen too. Contact us to know more.": "큰 화면에서도 매장을 운영하세요. 자세한 내용은 문의해 주세요.",
+    "Your plan is already on {n} devices": "요금제가 이미 기기 {n}대에서 사용 중입니다",
+    "Sign out one of these devices to use it here.": "여기서 사용하려면 이 기기 중 하나를 로그아웃하세요.",
+    "Ask the shop owner to sign out one of these devices.": "매장 주인에게 이 기기 중 하나를 로그아웃해 달라고 요청하세요.",
+    "Sign out on this device": "이 기기에서 로그아웃",
+    "This device was signed out from another device. Your shop data is still here.": "다른 기기에서 이 기기를 로그아웃했습니다. 매장 데이터는 여기에 그대로 있습니다.",
+    "The shop data stays on the device.": "매장 데이터는 기기에 남습니다."
   }
 }
