@@ -924,9 +924,9 @@
     "Plans": "پلانەکان",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "بەخۆڕایی و ئۆفلاین پڕۆ و کلاود پرۆ و کلاود تیم",
     "Free": "بەخۆڕایی",
-    "Rs 10,000 one time": "یەک جار ١٠ هەزار ڕوپیە",
-    "Rs 10,000 per year": "ساڵانە ١٠ هەزار ڕوپیە",
-    "Rs 30,000 per year": "ساڵانە ٣٠ هەزار ڕوپیە",
+    "Rs 10,000 one time": "یەک جار ٩,٩٠٠ ڕوپیە",
+    "Rs 10,000 per year": "ساڵانە ١١,٥٠٠ ڕوپیە",
+    "Rs 30,000 per year": "ساڵانە ٢٩,٩٠٠ ڕوپیە",
     "Up to 100 products": "تا ١٠٠ بەرهەم",
     "Unlimited sales": "فرۆشتنی بێ سنوور",
     "Backup to a file or your Drive": "پاشەکەوتکردن بۆ فایلێک یان Drive ـەکەت",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "داوا لە خاوەنی دوکانەکە بکە لە یەکێک لەم ئامێرانە بچێتە دەرەوە.",
     "Sign out on this device": "لەم ئامێرە بچۆ دەرەوە",
     "This device was signed out from another device. Your shop data is still here.": "ئەم ئامێرە لە ئامێرێکی ترەوە دەرکرا. داتای دوکانەکەت هێشتا لێرەیە.",
-    "The shop data stays on the device.": "داتای دوکانەکە لەسەر ئامێرەکە دەمێنێتەوە."
+    "The shop data stays on the device.": "داتای دوکانەکە لەسەر ئامێرەکە دەمێنێتەوە.",
+    "Rs 9,900 one time": "یەک جار ٩,٩٠٠ ڕوپیە",
+    "Rs 11,500 per year": "ساڵانە ١١,٥٠٠ ڕوپیە",
+    "Rs 29,900 per year": "ساڵانە ٢٩,٩٠٠ ڕوپیە"
   }
 }

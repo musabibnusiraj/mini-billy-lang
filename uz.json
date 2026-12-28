@@ -924,9 +924,9 @@
     "Plans": "Rejalar",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Bepul, Offline Pro, Cloud Pro va Cloud Team",
     "Free": "Bepul",
-    "Rs 10,000 one time": "Bir martalik 10 000 rupiy",
-    "Rs 10,000 per year": "Yiliga 10 000 rupiy",
-    "Rs 30,000 per year": "Yiliga 30 000 rupiy",
+    "Rs 10,000 one time": "Bir martalik 9 900 rupiy",
+    "Rs 10,000 per year": "Yiliga 11 500 rupiy",
+    "Rs 30,000 per year": "Yiliga 29 900 rupiy",
     "Up to 100 products": "100 tagacha mahsulot",
     "Unlimited sales": "Cheksiz savdo",
     "Backup to a file or your Drive": "Fayl yoki Drive-ga zaxiralang",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Do'kon egasidan shu qurilmalardan biridan chiqishni so'rang.",
     "Sign out on this device": "Bu qurilmadan chiqish",
     "This device was signed out from another device. Your shop data is still here.": "Bu qurilmadan boshqa qurilma orqali chiqarildi. Do'koningiz ma'lumotlari hali ham shu yerda.",
-    "The shop data stays on the device.": "Do'kon ma'lumotlari qurilmada qoladi."
+    "The shop data stays on the device.": "Do'kon ma'lumotlari qurilmada qoladi.",
+    "Rs 9,900 one time": "Bir martalik 9 900 rupiy",
+    "Rs 11,500 per year": "Yiliga 11 500 rupiy",
+    "Rs 29,900 per year": "Yiliga 29 900 rupiy"
   }
 }

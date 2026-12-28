@@ -924,9 +924,9 @@
     "Plans": "پىلانلار",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ھەقسىز ، Offline Pro ، Cloud Pro ۋە بۇلۇت گۇرۇپپىسى",
     "Free": "ھەقسىز",
-    "Rs 10,000 one time": "بىر قېتىمدا 10 مىڭ يۈەن",
-    "Rs 10,000 per year": "ھەر يىلى 10 مىڭ يۈەن",
-    "Rs 30,000 per year": "ھەر يىلى 30 مىڭ يۈەن",
+    "Rs 10,000 one time": "بىر قېتىمدا 9,900 رۇپىيە",
+    "Rs 10,000 per year": "ھەر يىلى 11,500 رۇپىيە",
+    "Rs 30,000 per year": "ھەر يىلى 29,900 رۇپىيە",
     "Up to 100 products": "100 خىل مەھسۇلات",
     "Unlimited sales": "چەكلىمىسىز سېتىش",
     "Backup to a file or your Drive": "ھۆججەت ياكى دىسكىڭىزغا زاپاسلاڭ",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "دۇكان ئىگىسىدىن بۇ ئۈسكۈنىلەرنىڭ بىرىدىن چېكىنىشنى سوراڭ.",
     "Sign out on this device": "بۇ ئۈسكۈنىدىن چېكىنىش",
     "This device was signed out from another device. Your shop data is still here.": "بۇ ئۈسكۈنە باشقا ئۈسكۈنىدىن چېكىندۈرۈلدى. دۇكىنىڭىزنىڭ سانلىق مەلۇماتى يەنىلا بۇ يەردە.",
-    "The shop data stays on the device.": "دۇكان سانلىق مەلۇماتى ئۈسكۈنىدە قالىدۇ."
+    "The shop data stays on the device.": "دۇكان سانلىق مەلۇماتى ئۈسكۈنىدە قالىدۇ.",
+    "Rs 9,900 one time": "بىر قېتىمدا 9,900 رۇپىيە",
+    "Rs 11,500 per year": "ھەر يىلى 11,500 رۇپىيە",
+    "Rs 29,900 per year": "ھەر يىلى 29,900 رۇپىيە"
   }
 }

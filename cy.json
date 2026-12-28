@@ -924,9 +924,9 @@
     "Plans": "Cynlluniau",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Am ddim, Offline Pro, Cloud Pro a Cloud Team",
     "Free": "Rhad ac am ddim",
-    "Rs 10,000 one time": "Rs 10,000 un tro",
-    "Rs 10,000 per year": "Rs 10,000 y flwyddyn",
-    "Rs 30,000 per year": "Rs 30,000 y flwyddyn",
+    "Rs 10,000 one time": "Rs 9,900 un tro",
+    "Rs 10,000 per year": "Rs 11,500 y flwyddyn",
+    "Rs 30,000 per year": "Rs 29,900 y flwyddyn",
     "Up to 100 products": "Hyd at 100 o gynhyrchion",
     "Unlimited sales": "Gwerthiant diderfyn",
     "Backup to a file or your Drive": "Gwneud copi wrth gefn o ffeil neu'ch Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Gofynnwch i berchennog y siop allgofnodi un o'r dyfeisiau hyn.",
     "Sign out on this device": "Allgofnodi ar y ddyfais hon",
     "This device was signed out from another device. Your shop data is still here.": "Allgofnodwyd y ddyfais hon o ddyfais arall. Mae data eich siop yma o hyd.",
-    "The shop data stays on the device.": "Mae data'r siop yn aros ar y ddyfais."
+    "The shop data stays on the device.": "Mae data'r siop yn aros ar y ddyfais.",
+    "Rs 9,900 one time": "Rs 9,900 un tro",
+    "Rs 11,500 per year": "Rs 11,500 y flwyddyn",
+    "Rs 29,900 per year": "Rs 29,900 y flwyddyn"
   }
 }

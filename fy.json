@@ -924,9 +924,9 @@
     "Plans": "Plannen",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Fergees, Offline Pro, Cloud Pro en Cloud Team",
     "Free": "Fergees",
-    "Rs 10,000 one time": "Rs 10.000 ien kear",
-    "Rs 10,000 per year": "Rs 10.000 per jier",
-    "Rs 30,000 per year": "Rs 30.000 per jier",
+    "Rs 10,000 one time": "Rs 9.900 ien kear",
+    "Rs 10,000 per year": "Rs 11.500 per jier",
+    "Rs 30,000 per year": "Rs 29.900 per jier",
     "Up to 100 products": "Oant 100 produkten",
     "Unlimited sales": "Unbeheinde ferkeap",
     "Backup to a file or your Drive": "Reservekopy nei in bestân of jo Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Freegje de winkeleigner om ien fan dizze apparaten ôf te melden.",
     "Sign out on this device": "Ofmelde op dit apparaat",
     "This device was signed out from another device. Your shop data is still here.": "Dit apparaat is fan in oar apparaat ôf ôfmeld. Jo winkelgegevens binne hjir noch.",
-    "The shop data stays on the device.": "De winkelgegevens bliuwe op it apparaat."
+    "The shop data stays on the device.": "De winkelgegevens bliuwe op it apparaat.",
+    "Rs 9,900 one time": "Rs 9.900 ien kear",
+    "Rs 11,500 per year": "Rs 11.500 per jier",
+    "Rs 29,900 per year": "Rs 29.900 per jier"
   }
 }

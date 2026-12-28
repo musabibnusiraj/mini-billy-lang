@@ -924,9 +924,9 @@
     "Plans": "გეგმები",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "უფასო, Offline Pro, Cloud Pro და Cloud Team",
     "Free": "უფასო",
-    "Rs 10,000 one time": "10000 ლარი ერთჯერადად",
-    "Rs 10,000 per year": "წელიწადში 10000 რუბლი",
-    "Rs 30,000 per year": "წელიწადში 30000 რუბლი",
+    "Rs 10,000 one time": "9900 რუპია ერთჯერადად",
+    "Rs 10,000 per year": "წელიწადში 11500 რუპია",
+    "Rs 30,000 per year": "წელიწადში 29900 რუპია",
     "Up to 100 products": "100-მდე პროდუქტი",
     "Unlimited sales": "შეუზღუდავი გაყიდვები",
     "Backup to a file or your Drive": "სარეზერვო ასლი ფაილზე ან თქვენს Drive-ზე",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "სთხოვეთ მაღაზიის მფლობელს, გამოვიდეს ერთ-ერთი ამ მოწყობილობიდან.",
     "Sign out on this device": "გასვლა ამ მოწყობილობაზე",
     "This device was signed out from another device. Your shop data is still here.": "ამ მოწყობილობიდან გამოსვლა სხვა მოწყობილობიდან მოხდა. თქვენი მაღაზიის მონაცემები კვლავ აქ არის.",
-    "The shop data stays on the device.": "მაღაზიის მონაცემები მოწყობილობაზე რჩება."
+    "The shop data stays on the device.": "მაღაზიის მონაცემები მოწყობილობაზე რჩება.",
+    "Rs 9,900 one time": "9900 რუპია ერთჯერადად",
+    "Rs 11,500 per year": "წელიწადში 11500 რუპია",
+    "Rs 29,900 per year": "წელიწადში 29900 რუპია"
   }
 }

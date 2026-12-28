@@ -924,9 +924,9 @@
     "Plans": "Планы",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Бясплатна, Offline Pro, Cloud Pro і Cloud Team",
     "Free": "Бясплатна",
-    "Rs 10,000 one time": "10 000 рупій аднаразова",
-    "Rs 10,000 per year": "10 000 рупій у год",
-    "Rs 30,000 per year": "30 000 рупій у год",
+    "Rs 10,000 one time": "9 900 рупій аднаразова",
+    "Rs 10,000 per year": "11 500 рупій у год",
+    "Rs 30,000 per year": "29 900 рупій у год",
     "Up to 100 products": "Да 100 прадуктаў",
     "Unlimited sales": "Неабмежаваныя продажу",
     "Backup to a file or your Drive": "Рэзервовае капіраванне ў файл або на ваш Дыск",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Папрасіце ўладальніка крамы выйсці на адной з гэтых прылад.",
     "Sign out on this device": "Выйсці на гэтай прыладзе",
     "This device was signed out from another device. Your shop data is still here.": "На гэтай прыладзе выканалі выхад з іншай прылады. Даныя вашай крамы па-ранейшаму тут.",
-    "The shop data stays on the device.": "Даныя крамы застаюцца на прыладзе."
+    "The shop data stays on the device.": "Даныя крамы застаюцца на прыладзе.",
+    "Rs 9,900 one time": "9 900 рупій аднаразова",
+    "Rs 11,500 per year": "11 500 рупій у год",
+    "Rs 29,900 per year": "29 900 рупій у год"
   }
 }

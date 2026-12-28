@@ -924,9 +924,9 @@
     "Plans": "Pläne",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Kostenlos, Offline Pro, Cloud Pro und Cloud Team",
     "Free": "Kostenlos",
-    "Rs 10,000 one time": "Einmalig 10.000 Rupien",
-    "Rs 10,000 per year": "10.000 Rupien pro Jahr",
-    "Rs 30,000 per year": "30.000 Rupien pro Jahr",
+    "Rs 10,000 one time": "Einmalig 9.900 Rupien",
+    "Rs 10,000 per year": "11.500 Rupien pro Jahr",
+    "Rs 30,000 per year": "29.900 Rupien pro Jahr",
     "Up to 100 products": "Bis zu 100 Produkte",
     "Unlimited sales": "Unbegrenzter Verkauf",
     "Backup to a file or your Drive": "Sichern Sie in einer Datei oder auf Ihrem Laufwerk",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Bitten Sie den Ladeninhaber, eines dieser Geräte abzumelden.",
     "Sign out on this device": "Auf diesem Gerät abmelden",
     "This device was signed out from another device. Your shop data is still here.": "Dieses Gerät wurde von einem anderen Gerät aus abgemeldet. Ihre Ladendaten sind noch hier.",
-    "The shop data stays on the device.": "Die Ladendaten bleiben auf dem Gerät."
+    "The shop data stays on the device.": "Die Ladendaten bleiben auf dem Gerät.",
+    "Rs 9,900 one time": "Einmalig 9.900 Rupien",
+    "Rs 11,500 per year": "11.500 Rupien pro Jahr",
+    "Rs 29,900 per year": "29.900 Rupien pro Jahr"
   }
 }

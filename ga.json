@@ -924,9 +924,9 @@
     "Plans": "Pleananna",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Saor in aisce, Offline Pro, Cloud Pro agus Cloud Team",
     "Free": "Saor",
-    "Rs 10,000 one time": "Rs 10,000 uair amháin",
-    "Rs 10,000 per year": "Rs 10,000 in aghaidh na bliana",
-    "Rs 30,000 per year": "Rs 30,000 in aghaidh na bliana",
+    "Rs 10,000 one time": "Rs 9,900 uair amháin",
+    "Rs 10,000 per year": "Rs 11,500 in aghaidh na bliana",
+    "Rs 30,000 per year": "Rs 29,900 in aghaidh na bliana",
     "Up to 100 products": "Suas le 100 táirge",
     "Unlimited sales": "Díolacháin gan teorainn",
     "Backup to a file or your Drive": "Cúltaca le comhad nó le do Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Iarr ar úinéir an tsiopa ceann de na gléasanna seo a shíniú amach.",
     "Sign out on this device": "Sínigh amach ar an ngléas seo",
     "This device was signed out from another device. Your shop data is still here.": "Síníodh an gléas seo amach ó ghléas eile. Tá sonraí do shiopa anseo fós.",
-    "The shop data stays on the device.": "Fanann sonraí an tsiopa ar an ngléas."
+    "The shop data stays on the device.": "Fanann sonraí an tsiopa ar an ngléas.",
+    "Rs 9,900 one time": "Rs 9,900 uair amháin",
+    "Rs 11,500 per year": "Rs 11,500 in aghaidh na bliana",
+    "Rs 29,900 per year": "Rs 29,900 in aghaidh na bliana"
   }
 }

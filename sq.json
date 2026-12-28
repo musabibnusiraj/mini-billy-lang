@@ -924,9 +924,9 @@
     "Plans": "Planet",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Falas, Offline Pro, Cloud Pro dhe Cloud Team",
     "Free": "Falas",
-    "Rs 10,000 one time": "10,000 Rs një herë",
-    "Rs 10,000 per year": "10,000 Rs në vit",
-    "Rs 30,000 per year": "30,000 Rs në vit",
+    "Rs 10,000 one time": "9,900 Rs një herë",
+    "Rs 10,000 per year": "11,500 Rs në vit",
+    "Rs 30,000 per year": "29,900 Rs në vit",
     "Up to 100 products": "Deri në 100 produkte",
     "Unlimited sales": "Shitje të pakufizuara",
     "Backup to a file or your Drive": "Rezervoni në një skedar ose në diskun tuaj",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Kërkojini pronarit të dyqanit të dalë nga njëra prej këtyre pajisjeve.",
     "Sign out on this device": "Dilni në këtë pajisje",
     "This device was signed out from another device. Your shop data is still here.": "Kjo pajisje u nxor nga një pajisje tjetër. Të dhënat e dyqanit tuaj janë ende këtu.",
-    "The shop data stays on the device.": "Të dhënat e dyqanit mbeten në pajisje."
+    "The shop data stays on the device.": "Të dhënat e dyqanit mbeten në pajisje.",
+    "Rs 9,900 one time": "9,900 Rs një herë",
+    "Rs 11,500 per year": "11,500 Rs në vit",
+    "Rs 29,900 per year": "29,900 Rs në vit"
   }
 }

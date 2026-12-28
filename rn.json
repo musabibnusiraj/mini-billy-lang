@@ -924,9 +924,9 @@
     "Plans": "Imigambi",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Ubuntu, Pro itari kuri interineti, Igicu Pro n'Ikipe y'Igicu",
     "Free": "Ku buntu",
-    "Rs 10,000 one time": "10.000 igihe kimwe",
-    "Rs 10,000 per year": "10.000 ku mwaka",
-    "Rs 30,000 per year": "30.000 ku mwaka",
+    "Rs 10,000 one time": "9.900 igihe kimwe",
+    "Rs 10,000 per year": "11.500 ku mwaka",
+    "Rs 30,000 per year": "29.900 ku mwaka",
     "Up to 100 products": "Ibintu bishika 100",
     "Unlimited sales": "Ugurisha kutagira aho guhera",
     "Backup to a file or your Drive": "Gusubiza inyuma kuri dosiye canke kuri Drive yawe",
@@ -1733,6 +1733,9 @@
     "Document scanning": "Gusikana impapuro",
     "Laminating & binding": "Gupurasitika no guteranya ibitabo",
     "Typing & design": "Kwandika n'ugushushanya",
-    "Phone top-ups": "Kugura amayinite ya telefone"
+    "Phone top-ups": "Kugura amayinite ya telefone",
+    "Rs 9,900 one time": "9.900 igihe kimwe",
+    "Rs 11,500 per year": "11.500 ku mwaka",
+    "Rs 29,900 per year": "29.900 ku mwaka"
   }
 }

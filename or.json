@@ -924,9 +924,9 @@
     "Plans": "ଯୋଜନାଗୁଡିକ",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ମାଗଣା, ଅଫଲାଇନ୍ ପ୍ରୋ, କ୍ଲାଉଡ୍ ପ୍ରୋ ଏବଂ କ୍ଲାଉଡ୍ ଟିମ୍",
     "Free": "ମାଗଣା",
-    "Rs 10,000 one time": "ଥରେ 10,000 ଟଙ୍କା",
-    "Rs 10,000 per year": "ବର୍ଷକୁ 10,000 ଟଙ୍କା",
-    "Rs 30,000 per year": "ବର୍ଷକୁ 30,000 ଟଙ୍କା",
+    "Rs 10,000 one time": "ଥରେ 9,900 ଟଙ୍କା",
+    "Rs 10,000 per year": "ବର୍ଷକୁ 11,500 ଟଙ୍କା",
+    "Rs 30,000 per year": "ବର୍ଷକୁ 29,900 ଟଙ୍କା",
     "Up to 100 products": "100 ପର୍ଯ୍ୟନ୍ତ ଉତ୍ପାଦ",
     "Unlimited sales": "ଅସୀମିତ ବିକ୍ରୟ",
     "Backup to a file or your Drive": "ଏକ ଫାଇଲ୍ କିମ୍ବା ଆପଣଙ୍କର ଡ୍ରାଇଭ୍କୁ ବ୍ୟାକଅପ୍ କରନ୍ତୁ",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "ଏହି ଉପକରଣଗୁଡ଼ିକରୁ ଗୋଟିଏ ସାଇନ୍ ଆଉଟ୍ କରିବାକୁ ଦୋକାନ ମାଲିକଙ୍କୁ କୁହନ୍ତୁ।",
     "Sign out on this device": "ଏହି ଉପକରଣରେ ସାଇନ୍ ଆଉଟ୍ କରନ୍ତୁ",
     "This device was signed out from another device. Your shop data is still here.": "ଏହି ଉପକରଣକୁ ଅନ୍ୟ ଏକ ଉପକରଣରୁ ସାଇନ୍ ଆଉଟ୍ କରାଗଲା। ଆପଣଙ୍କ ଦୋକାନର ଡାଟା ଏବେ ବି ଏଠାରେ ଅଛି।",
-    "The shop data stays on the device.": "ଦୋକାନର ଡାଟା ଉପକରଣରେ ରହେ।"
+    "The shop data stays on the device.": "ଦୋକାନର ଡାଟା ଉପକରଣରେ ରହେ।",
+    "Rs 9,900 one time": "ଥରେ 9,900 ଟଙ୍କା",
+    "Rs 11,500 per year": "ବର୍ଷକୁ 11,500 ଟଙ୍କା",
+    "Rs 29,900 per year": "ବର୍ଷକୁ 29,900 ଟଙ୍କା"
   }
 }

@@ -924,9 +924,9 @@
     "Plans": "Plan",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro ak Cloud Ekip",
     "Free": "Gratis",
-    "Rs 10,000 one time": "Rs 10,000 yon sèl fwa",
-    "Rs 10,000 per year": "Rs 10,000 pa ane",
-    "Rs 30,000 per year": "Rs 30,000 pa ane",
+    "Rs 10,000 one time": "Rs 9,900 yon sèl fwa",
+    "Rs 10,000 per year": "Rs 11,500 pa ane",
+    "Rs 30,000 per year": "Rs 29,900 pa ane",
     "Up to 100 products": "Jiska 100 pwodwi",
     "Unlimited sales": "Lavant san limit",
     "Backup to a file or your Drive": "Sovgad nan yon dosye oswa Drive ou",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Mande mèt boutik la dekonekte youn nan aparèy sa yo.",
     "Sign out on this device": "Siyen soti sou aparèy sa a",
     "This device was signed out from another device. Your shop data is still here.": "Yo dekonekte aparèy sa a apati yon lòt aparèy. Done boutik ou a toujou la.",
-    "The shop data stays on the device.": "Done boutik la rete sou aparèy la."
+    "The shop data stays on the device.": "Done boutik la rete sou aparèy la.",
+    "Rs 9,900 one time": "Rs 9,900 yon sèl fwa",
+    "Rs 11,500 per year": "Rs 11,500 pa ane",
+    "Rs 29,900 per year": "Rs 29,900 pa ane"
   }
 }

@@ -924,9 +924,9 @@
     "Plans": "Các gói",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Miễn phí, Ngoại tuyến Pro, Cloud Pro và Cloud Team",
     "Free": "Miễn phí",
-    "Rs 10,000 one time": "10.000 Rs một lần",
-    "Rs 10,000 per year": "10.000 Rs mỗi năm",
-    "Rs 30,000 per year": "30.000 Rs mỗi năm",
+    "Rs 10,000 one time": "9.900 Rs một lần",
+    "Rs 10,000 per year": "11.500 Rs mỗi năm",
+    "Rs 30,000 per year": "29.900 Rs mỗi năm",
     "Up to 100 products": "Lên tới 100 sản phẩm",
     "Unlimited sales": "Bán hàng không giới hạn",
     "Backup to a file or your Drive": "Sao lưu vào một tệp hoặc Drive của bạn",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Nhờ chủ cửa hàng đăng xuất một trong các thiết bị này.",
     "Sign out on this device": "Đăng xuất trên thiết bị này",
     "This device was signed out from another device. Your shop data is still here.": "Thiết bị này đã bị đăng xuất từ một thiết bị khác. Dữ liệu cửa hàng của bạn vẫn còn ở đây.",
-    "The shop data stays on the device.": "Dữ liệu cửa hàng vẫn ở trên thiết bị."
+    "The shop data stays on the device.": "Dữ liệu cửa hàng vẫn ở trên thiết bị.",
+    "Rs 9,900 one time": "9.900 Rs một lần",
+    "Rs 11,500 per year": "11.500 Rs mỗi năm",
+    "Rs 29,900 per year": "29.900 Rs mỗi năm"
   }
 }

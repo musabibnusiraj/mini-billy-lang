@@ -924,9 +924,9 @@
     "Plans": "အစီအစဉ်များ",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "အခမဲ့၊ အော့ဖ်လိုင်း Pro၊ Cloud Pro နှင့် Cloud အဖွဲ့",
     "Free": "အခမဲ့",
-    "Rs 10,000 one time": "တစ်ကြိမ်လျှင် ၁၀၀၀၀ ကျပ်",
-    "Rs 10,000 per year": "တစ်နှစ်လျှင် Rs 10,000",
-    "Rs 30,000 per year": "တစ်နှစ်လျှင် 30,000 ရူပီး",
+    "Rs 10,000 one time": "တစ်ကြိမ်လျှင် ၉၉၀၀ ရူပီး",
+    "Rs 10,000 per year": "တစ်နှစ်လျှင် Rs 11,500",
+    "Rs 30,000 per year": "တစ်နှစ်လျှင် 29,900 ရူပီး",
     "Up to 100 products": "ထုတ်ကုန် 100 အထိ",
     "Unlimited sales": "အကန့်အသတ်မရှိရောင်းချခြင်း။",
     "Backup to a file or your Drive": "ဖိုင် သို့မဟုတ် သင်၏ Drive သို့ အရန်ကူးယူပါ။",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "ဤစက်များထဲမှ တစ်လုံးကို ထွက်ပေးရန် ဆိုင်ပိုင်ရှင်ကို ပြောပါ။",
     "Sign out on this device": "ဤစက်တွင် ထွက်ပါ",
     "This device was signed out from another device. Your shop data is still here.": "ဤစက်ကို အခြားစက်မှ ထွက်လိုက်သည်။ သင့်ဆိုင်ဒေတာ ဤနေရာတွင် ရှိနေဆဲဖြစ်သည်။",
-    "The shop data stays on the device.": "ဆိုင်ဒေတာသည် စက်တွင် ကျန်ရှိနေမည်။"
+    "The shop data stays on the device.": "ဆိုင်ဒေတာသည် စက်တွင် ကျန်ရှိနေမည်။",
+    "Rs 9,900 one time": "တစ်ကြိမ်လျှင် ၉၉၀၀ ရူပီး",
+    "Rs 11,500 per year": "တစ်နှစ်လျှင် Rs 11,500",
+    "Rs 29,900 per year": "တစ်နှစ်လျှင် 29,900 ရူပီး"
   }
 }

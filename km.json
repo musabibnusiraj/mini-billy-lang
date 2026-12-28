@@ -924,9 +924,9 @@
     "Plans": "គម្រោង",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ឥតគិតថ្លៃ, Offline Pro, Cloud Pro និង Cloud Team",
     "Free": "ឥតគិតថ្លៃ",
-    "Rs 10,000 one time": "មួយដង ១០,០០០៛",
-    "Rs 10,000 per year": "10,000 Rs ក្នុងមួយឆ្នាំ",
-    "Rs 30,000 per year": "30,000 Rs ក្នុងមួយឆ្នាំ",
+    "Rs 10,000 one time": "មួយដង ៩,៩០០ Rs",
+    "Rs 10,000 per year": "11,500 Rs ក្នុងមួយឆ្នាំ",
+    "Rs 30,000 per year": "29,900 Rs ក្នុងមួយឆ្នាំ",
     "Up to 100 products": "ផលិតផលរហូតដល់ 100",
     "Unlimited sales": "ការលក់គ្មានដែនកំណត់",
     "Backup to a file or your Drive": "បម្រុងទុកទៅឯកសារ ឬថាសរបស់អ្នក។",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "សូមឱ្យម្ចាស់ហាងចេញពីឧបករណ៍មួយក្នុងចំណោមនេះ។",
     "Sign out on this device": "ចេញពីឧបករណ៍នេះ",
     "This device was signed out from another device. Your shop data is still here.": "ឧបករណ៍នេះត្រូវបានចេញពីឧបករណ៍ផ្សេង។ ទិន្នន័យហាងរបស់អ្នកនៅទីនេះដដែល។",
-    "The shop data stays on the device.": "ទិន្នន័យហាងនៅលើឧបករណ៍ដដែល។"
+    "The shop data stays on the device.": "ទិន្នន័យហាងនៅលើឧបករណ៍ដដែល។",
+    "Rs 9,900 one time": "មួយដង ៩,៩០០ Rs",
+    "Rs 11,500 per year": "11,500 Rs ក្នុងមួយឆ្នាំ",
+    "Rs 29,900 per year": "29,900 Rs ក្នុងមួយឆ្នាំ"
   }
 }

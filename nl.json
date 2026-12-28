@@ -924,9 +924,9 @@
     "Plans": "Abonnementen",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro en Cloud Team",
     "Free": "Gratis",
-    "Rs 10,000 one time": "Eenmalig 10.000,-",
-    "Rs 10,000 per year": "Rs 10.000,- per jaar",
-    "Rs 30,000 per year": "Rs 30.000 per jaar",
+    "Rs 10,000 one time": "Eenmalig 9.900,-",
+    "Rs 10,000 per year": "Rs 11.500,- per jaar",
+    "Rs 30,000 per year": "Rs 29.900 per jaar",
     "Up to 100 products": "Maximaal 100 producten",
     "Unlimited sales": "Onbeperkte verkoop",
     "Backup to a file or your Drive": "Maak een back-up naar een bestand of uw schijf",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Vraag de winkeleigenaar om een van deze apparaten af te melden.",
     "Sign out on this device": "Afmelden op dit apparaat",
     "This device was signed out from another device. Your shop data is still here.": "Dit apparaat is vanaf een ander apparaat afgemeld. Je winkelgegevens staan hier nog.",
-    "The shop data stays on the device.": "De winkelgegevens blijven op het apparaat."
+    "The shop data stays on the device.": "De winkelgegevens blijven op het apparaat.",
+    "Rs 9,900 one time": "Eenmalig 9.900,-",
+    "Rs 11,500 per year": "Rs 11.500,- per jaar",
+    "Rs 29,900 per year": "Rs 29.900 per jaar"
   }
 }

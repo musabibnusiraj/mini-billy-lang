@@ -924,9 +924,9 @@
     "Plans": "योजना",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "फ्री, ऑफलाइन प्रो, क्लाउड प्रो आ क्लाउड टीम",
     "Free": "निःशुल्क",
-    "Rs 10,000 one time": "एक बेर 10 हजार रुपैया",
-    "Rs 10,000 per year": "10 हजार रुपैया प्रति वर्ष",
-    "Rs 30,000 per year": "30 हजार रुपैया प्रति वर्ष",
+    "Rs 10,000 one time": "एक बेर 9,900 रुपैया",
+    "Rs 10,000 per year": "11,500 रुपैया प्रति वर्ष",
+    "Rs 30,000 per year": "29,900 रुपैया प्रति वर्ष",
     "Up to 100 products": "100 उत्पाद तक",
     "Unlimited sales": "असीमित बिक्री",
     "Backup to a file or your Drive": "कोनो फाइल अथवा अपन ड्राइव पर बैकअप करू",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "दोकानक मालिक सँ एहि मे सँ एकटा डिवाइस केँ साइन आउट करबाक लेल कहू।",
     "Sign out on this device": "एहि डिवाइस पर साइन आउट करू",
     "This device was signed out from another device. Your shop data is still here.": "एहि डिवाइस केँ दोसर डिवाइस सँ साइन आउट कएल गेल। अहाँक दोकानक डेटा एखनहु एतय अछि।",
-    "The shop data stays on the device.": "दोकानक डेटा डिवाइस पर रहैत अछि।"
+    "The shop data stays on the device.": "दोकानक डेटा डिवाइस पर रहैत अछि।",
+    "Rs 9,900 one time": "एक बेर 9,900 रुपैया",
+    "Rs 11,500 per year": "11,500 रुपैया प्रति वर्ष",
+    "Rs 29,900 per year": "29,900 रुपैया प्रति वर्ष"
   }
 }

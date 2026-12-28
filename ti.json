@@ -924,9 +924,9 @@
     "Plans": "መደባት",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ነጻ፣ ካብ መስመር ወጻኢ ፕሮ፣ ክላውድ ፕሮን ክላውድ ቲምን",
     "Free": "ነጻ",
-    "Rs 10,000 one time": "ሓደ ግዜ 10 ሽሕ ሩፒ",
-    "Rs 10,000 per year": "ኣብ ዓመት 10 ሽሕ ሩፒ",
-    "Rs 30,000 per year": "ኣብ ዓመት 30 ሽሕ ሩፒ",
+    "Rs 10,000 one time": "ሓደ ግዜ 9,900 ሩፒ",
+    "Rs 10,000 per year": "ኣብ ዓመት 11,500 ሩፒ",
+    "Rs 30,000 per year": "ኣብ ዓመት 29,900 ሩፒ",
     "Up to 100 products": "ክሳብ 100 ፍርያት",
     "Unlimited sales": "ደረት ኣልቦ መሸጣ",
     "Backup to a file or your Drive": "ናብ ፋይል ወይ ድራይቭካ ምትሕብባር",
@@ -1733,6 +1733,9 @@
     "Document scanning": "ስካን ሰነድ",
     "Laminating & binding": "ላሚኔሽንን ጥራዝን",
     "Typing & design": "ጽሕፈትን ዲዛይንን",
-    "Phone top-ups": "ምምላእ ሒሳብ ተሌፎን"
+    "Phone top-ups": "ምምላእ ሒሳብ ተሌፎን",
+    "Rs 9,900 one time": "ሓደ ግዜ 9,900 ሩፒ",
+    "Rs 11,500 per year": "ኣብ ዓመት 11,500 ሩፒ",
+    "Rs 29,900 per year": "ኣብ ዓመት 29,900 ሩፒ"
   }
 }

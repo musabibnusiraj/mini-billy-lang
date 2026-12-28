@@ -924,9 +924,9 @@
     "Plans": "Paketid",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Tasuta, võrguühenduseta Pro, Cloud Pro ja pilvemeeskond",
     "Free": "Tasuta",
-    "Rs 10,000 one time": "10 000 Rs üks kord",
-    "Rs 10,000 per year": "10 000 Rs aastas",
-    "Rs 30,000 per year": "30 000 Rs aastas",
+    "Rs 10,000 one time": "9 900 Rs üks kord",
+    "Rs 10,000 per year": "11 500 Rs aastas",
+    "Rs 30,000 per year": "29 900 Rs aastas",
     "Up to 100 products": "Kuni 100 toodet",
     "Unlimited sales": "Piiramatu müük",
     "Backup to a file or your Drive": "Varunda faili või Drive'i",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Paluge poe omanikul üks neist seadmetest välja logida.",
     "Sign out on this device": "Logi selles seadmes välja",
     "This device was signed out from another device. Your shop data is still here.": "See seade logiti välja teisest seadmest. Teie poe andmed on endiselt siin.",
-    "The shop data stays on the device.": "Poe andmed jäävad seadmesse."
+    "The shop data stays on the device.": "Poe andmed jäävad seadmesse.",
+    "Rs 9,900 one time": "9 900 Rs üks kord",
+    "Rs 11,500 per year": "11 500 Rs aastas",
+    "Rs 29,900 per year": "29 900 Rs aastas"
   }
 }

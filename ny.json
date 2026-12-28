@@ -924,9 +924,9 @@
     "Plans": "Mapulani",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Free, Offline Pro, Cloud Pro ndi Cloud Team",
     "Free": "Kwaulere",
-    "Rs 10,000 one time": "Rs 10,000 nthawi imodzi",
-    "Rs 10,000 per year": "Rs 10,000 pachaka",
-    "Rs 30,000 per year": "Rs 30,000 pachaka",
+    "Rs 10,000 one time": "Rs 9,900 nthawi imodzi",
+    "Rs 10,000 per year": "Rs 11,500 pachaka",
+    "Rs 30,000 per year": "Rs 29,900 pachaka",
     "Up to 100 products": "Mpaka 100 mankhwala",
     "Unlimited sales": "Zogulitsa zopanda malire",
     "Backup to a file or your Drive": "Sungani ku fayilo kapena Drive yanu",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Pemphani mwini shopu kuti atulutse chimodzi mwa zipangizo izi.",
     "Sign out on this device": "Tulukani pa chipangizo ichi",
     "This device was signed out from another device. Your shop data is still here.": "Chipangizo ichi chinatulutsidwa kuchokera pa chipangizo china. Deta ya shopu yanu ikadali pano.",
-    "The shop data stays on the device.": "Deta ya shopu imakhalabe pa chipangizo."
+    "The shop data stays on the device.": "Deta ya shopu imakhalabe pa chipangizo.",
+    "Rs 9,900 one time": "Rs 9,900 nthawi imodzi",
+    "Rs 11,500 per year": "Rs 11,500 pachaka",
+    "Rs 29,900 per year": "Rs 29,900 pachaka"
   }
 }

@@ -924,9 +924,9 @@
     "Plans": "ᐸᕐᓇᐅᑏᑦ",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ᐊᑭᖃᙱᑦᑐᖅ, ᖃᕆᑕᐅᔭᒃᑯᑦ Pro, ᖃᕆᑕᐅᔭᒃᑯᑦ Pro ᐊᒻᒪ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑲᑐᔾᔨᖃᑎᒌᑦ",
     "Free": "ᐊᑭᖃᙱᑦᑐᖅ",
-    "Rs 10,000 one time": "10,000 ᐊᑕᐅᓯᐊᕐᓗᓂ",
-    "Rs 10,000 per year": "10,000 ᐊᕐᕌᒍᑕᒫᑦ",
-    "Rs 30,000 per year": "30,000 ᐊᕐᕌᒍᑕᒫᑦ",
+    "Rs 10,000 one time": "9,900 ᐊᑕᐅᓯᐊᕐᓗᓂ",
+    "Rs 10,000 per year": "11,500 ᐊᕐᕌᒍᑕᒫᑦ",
+    "Rs 30,000 per year": "29,900 ᐊᕐᕌᒍᑕᒫᑦ",
     "Up to 100 products": "ᑎᑭᓪᓗᒍ 100 ᓂᐅᕕᐊᒃᓴᐃᑦ",
     "Unlimited sales": "ᐃᓱᓕᕝᕕᖃᙱᑦᑐᑦ ᓂᐅᕐᕈᑕᐅᓂᖏᑦ",
     "Backup to a file or your Drive": "ᓇᓪᓕᐅᒃᑯᒫᖅ ᑎᑎᖅᑲᒃᑯᕕᖕᒧᑦ ᐅᕝᕙᓘᓐᓃᑦ ᖃᕆᑕᐅᔭᕐᓄᑦ",
@@ -1733,6 +1733,9 @@
     "Document scanning": "ᑎᑎᖅᑲᓂᒃ ᑕᕐᕋᓕᐅᕐᓂᖅ",
     "Laminating & binding": "ᐳᐊᖅᓯᓂᖅ ᐊᒻᒪ ᕿᓚᖅᓱᕐᓂᖅ",
     "Typing & design": "ᑎᑎᕋᕐᓂᖅ ᐊᒻᒪ ᓴᓇᓂᖅ",
-    "Phone top-ups": "ᐅᖄᓚᐅᑎᒧᑦ ᑮᓇᐅᔭᓕᐅᑎᓂᖅ"
+    "Phone top-ups": "ᐅᖄᓚᐅᑎᒧᑦ ᑮᓇᐅᔭᓕᐅᑎᓂᖅ",
+    "Rs 9,900 one time": "9,900 ᐊᑕᐅᓯᐊᕐᓗᓂ",
+    "Rs 11,500 per year": "11,500 ᐊᕐᕌᒍᑕᒫᑦ",
+    "Rs 29,900 per year": "29,900 ᐊᕐᕌᒍᑕᒫᑦ"
   }
 }

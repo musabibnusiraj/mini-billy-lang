@@ -924,9 +924,9 @@
     "Plans": "Áskriftir",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Ókeypis, Offline Pro, Cloud Pro og Cloud Team",
     "Free": "Ókeypis",
-    "Rs 10,000 one time": "10.000 kr einu sinni",
-    "Rs 10,000 per year": "Rs 10.000 á ári",
-    "Rs 30,000 per year": "Rs 30.000 á ári",
+    "Rs 10,000 one time": "9.900 Rs einu sinni",
+    "Rs 10,000 per year": "Rs 11.500 á ári",
+    "Rs 30,000 per year": "Rs 29.900 á ári",
     "Up to 100 products": "Allt að 100 vörur",
     "Unlimited sales": "Ótakmörkuð sala",
     "Backup to a file or your Drive": "Afritaðu í skrá eða Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Biddu eiganda verslunarinnar að skrá eitt þessara tækja út.",
     "Sign out on this device": "Skrá út á þessu tæki",
     "This device was signed out from another device. Your shop data is still here.": "Þetta tæki var skráð út úr öðru tæki. Gögn verslunarinnar eru enn hér.",
-    "The shop data stays on the device.": "Gögn verslunarinnar verða áfram á tækinu."
+    "The shop data stays on the device.": "Gögn verslunarinnar verða áfram á tækinu.",
+    "Rs 9,900 one time": "9.900 Rs einu sinni",
+    "Rs 11,500 per year": "Rs 11.500 á ári",
+    "Rs 29,900 per year": "Rs 29.900 á ári"
   }
 }

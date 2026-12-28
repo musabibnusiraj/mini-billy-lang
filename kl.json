@@ -924,9 +924,9 @@
     "Plans": "Pilersaarutit",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro aamma Cloud Team",
     "Free": "Akeqanngilaq",
-    "Rs 10,000 one time": "Rs 10.000 ataasiaannarluni",
-    "Rs 10,000 per year": "Ukiumut 10.000 koruuninik",
-    "Rs 30,000 per year": "Ukiumut 30.000 koruuninik",
+    "Rs 10,000 one time": "Rs 9.900 ataasiaannarluni",
+    "Rs 10,000 per year": "Ukiumut 11.500 Rs",
+    "Rs 30,000 per year": "Ukiumut 29.900 Rs",
     "Up to 100 products": "Nioqqutissat 100-t tungaanut",
     "Unlimited sales": "Killilersugaanngitsumik tuniniaaneq",
     "Backup to a file or your Drive": "Filemut imaluunniit Drive-imut sillimmaserneq",
@@ -1733,6 +1733,9 @@
     "Document scanning": "Allakkianik skannerineq",
     "Laminating & binding": "Laminerineq imminnullu katiterineq",
     "Typing & design": "Allanneq ilusilersuinerlu",
-    "Phone top-ups": "Oqarasuaammut immiineq"
+    "Phone top-ups": "Oqarasuaammut immiineq",
+    "Rs 9,900 one time": "Rs 9.900 ataasiaannarluni",
+    "Rs 11,500 per year": "Ukiumut 11.500 Rs",
+    "Rs 29,900 per year": "Ukiumut 29.900 Rs"
   }
 }

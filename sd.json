@@ -924,9 +924,9 @@
     "Plans": "منصوبا",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "مفت، آف لائن پرو، Cloud Pro ۽ Cloud ٽيم",
     "Free": "مفت",
-    "Rs 10,000 one time": "10,000 روپيا هڪ ڀيري",
-    "Rs 10,000 per year": "10,000 رپيا في سال",
-    "Rs 30,000 per year": "30,000 رپيا في سال",
+    "Rs 10,000 one time": "9,900 روپيا هڪ ڀيري",
+    "Rs 10,000 per year": "11,500 رپيا في سال",
+    "Rs 30,000 per year": "29,900 رپيا في سال",
     "Up to 100 products": "100 مصنوعات تائين",
     "Unlimited sales": "لامحدود وڪرو",
     "Backup to a file or your Drive": "هڪ فائل يا توهان جي ڊرائيو ڏانهن بيڪ اپ",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "دڪان جي مالڪ کي چئو ته انهن مان هڪ ڊوائيس کي سائن آئوٽ ڪري.",
     "Sign out on this device": "هن ڊوائيس تي سائن آئوٽ ڪريو",
     "This device was signed out from another device. Your shop data is still here.": "هن ڊوائيس کي ٻي ڊوائيس تان سائن آئوٽ ڪيو ويو. توهان جي دڪان جو ڊيٽا اڃا هتي آهي.",
-    "The shop data stays on the device.": "دڪان جو ڊيٽا ڊوائيس تي رهي ٿو."
+    "The shop data stays on the device.": "دڪان جو ڊيٽا ڊوائيس تي رهي ٿو.",
+    "Rs 9,900 one time": "9,900 روپيا هڪ ڀيري",
+    "Rs 11,500 per year": "11,500 رپيا في سال",
+    "Rs 29,900 per year": "29,900 رپيا في سال"
   }
 }

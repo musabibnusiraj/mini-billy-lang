@@ -924,9 +924,9 @@
     "Plans": "پلانز",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "مفت، آف لائن پرو، کلاؤڈ پرو اور کلاؤڈ ٹیم",
     "Free": "مفت",
-    "Rs 10,000 one time": "ایک بار 10،000 روپے",
-    "Rs 10,000 per year": "10,000 روپے سالانہ",
-    "Rs 30,000 per year": "30,000 روپے سالانہ",
+    "Rs 10,000 one time": "ایک بار 9،900 روپے",
+    "Rs 10,000 per year": "11,500 روپے سالانہ",
+    "Rs 30,000 per year": "29,900 روپے سالانہ",
     "Up to 100 products": "100 مصنوعات تک",
     "Unlimited sales": "لامحدود فروخت",
     "Backup to a file or your Drive": "کسی فائل یا اپنی ڈرائیو میں بیک اپ لیں۔",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "دکان کے مالک سے کہیں کہ ان میں سے ایک ڈیوائس کو سائن آؤٹ کریں۔",
     "Sign out on this device": "اس ڈیوائس پر سائن آؤٹ کریں",
     "This device was signed out from another device. Your shop data is still here.": "اس ڈیوائس کو دوسری ڈیوائس سے سائن آؤٹ کیا گیا۔ آپ کی دکان کا ڈیٹا اب بھی یہاں ہے۔",
-    "The shop data stays on the device.": "دکان کا ڈیٹا ڈیوائس پر ہی رہتا ہے۔"
+    "The shop data stays on the device.": "دکان کا ڈیٹا ڈیوائس پر ہی رہتا ہے۔",
+    "Rs 9,900 one time": "ایک بار 9،900 روپے",
+    "Rs 11,500 per year": "11,500 روپے سالانہ",
+    "Rs 29,900 per year": "29,900 روپے سالانہ"
   }
 }

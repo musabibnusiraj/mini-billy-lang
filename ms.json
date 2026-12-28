@@ -924,9 +924,9 @@
     "Plans": "Pelan",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Percuma, Luar Talian Pro, Cloud Pro dan Pasukan Awan",
     "Free": "Percuma",
-    "Rs 10,000 one time": "Rs 10,000 sekali",
-    "Rs 10,000 per year": "Rs 10,000 setahun",
-    "Rs 30,000 per year": "Rs 30,000 setahun",
+    "Rs 10,000 one time": "Rs 9,900 sekali",
+    "Rs 10,000 per year": "Rs 11,500 setahun",
+    "Rs 30,000 per year": "Rs 29,900 setahun",
     "Up to 100 products": "Sehingga 100 produk",
     "Unlimited sales": "Jualan tanpa had",
     "Backup to a file or your Drive": "Sandarkan ke fail atau Drive anda",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "Minta pemilik kedai log keluar salah satu peranti ini.",
     "Sign out on this device": "Log keluar pada peranti ini",
     "This device was signed out from another device. Your shop data is still here.": "Peranti ini telah dilog keluar dari peranti lain. Data kedai anda masih ada di sini.",
-    "The shop data stays on the device.": "Data kedai kekal pada peranti."
+    "The shop data stays on the device.": "Data kedai kekal pada peranti.",
+    "Rs 9,900 one time": "Rs 9,900 sekali",
+    "Rs 11,500 per year": "Rs 11,500 setahun",
+    "Rs 29,900 per year": "Rs 29,900 setahun"
   }
 }

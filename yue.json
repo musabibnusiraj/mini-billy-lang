@@ -924,9 +924,9 @@
     "Plans": "計劃",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "免費、離線專業、雲端專業同雲端團隊",
     "Free": "免費",
-    "Rs 10,000 one time": "一次10，000盧比",
-    "Rs 10,000 per year": "每年一萬盧比",
-    "Rs 30,000 per year": "每年三萬盧比",
+    "Rs 10,000 one time": "一次9，900盧比",
+    "Rs 10,000 per year": "每年11,500盧比",
+    "Rs 30,000 per year": "每年29,900盧比",
     "Up to 100 products": "多達 100 種產品",
     "Unlimited sales": "無限銷售",
     "Backup to a file or your Drive": "備份去檔案或者你嘅雲端硬碟",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "請店主登出其中一部裝置。",
     "Sign out on this device": "喺呢部裝置登出",
     "This device was signed out from another device. Your shop data is still here.": "呢部裝置已經由另一部裝置登出。你嘅店舖資料仲喺度。",
-    "The shop data stays on the device.": "店舖資料會留喺裝置上。"
+    "The shop data stays on the device.": "店舖資料會留喺裝置上。",
+    "Rs 9,900 one time": "一次9，900盧比",
+    "Rs 11,500 per year": "每年11,500盧比",
+    "Rs 29,900 per year": "每年29,900盧比"
   }
 }

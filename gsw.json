@@ -924,9 +924,9 @@
     "Plans": "Plän",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro und Cloud Team",
     "Free": "Gratis",
-    "Rs 10,000 one time": "Rs 10,000 eimalig",
-    "Rs 10,000 per year": "Rs 10,000 pro Jahr",
-    "Rs 30,000 per year": "Rs 30,000 pro Jahr",
+    "Rs 10,000 one time": "Rs 9,900 eimalig",
+    "Rs 10,000 per year": "Rs 11,500 pro Jahr",
+    "Rs 30,000 per year": "Rs 29,900 pro Jahr",
     "Up to 100 products": "Bis zu 100 Produkt",
     "Unlimited sales": "Unbegränzti Verchäuf",
     "Backup to a file or your Drive": "Backup in e Datei oder uf dis Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Bitt de Ladebsitzer, eis vo dene Grät abzmälde.",
     "Sign out on this device": "Uf dem Grät abmälde",
     "This device was signed out from another device. Your shop data is still here.": "Das Grät isch vomene andere Grät us abgmäldet worde. Dini Ladedate sind no da.",
-    "The shop data stays on the device.": "D Ladedate bliibed uf em Grät."
+    "The shop data stays on the device.": "D Ladedate bliibed uf em Grät.",
+    "Rs 9,900 one time": "Rs 9,900 eimalig",
+    "Rs 11,500 per year": "Rs 11,500 pro Jahr",
+    "Rs 29,900 per year": "Rs 29,900 pro Jahr"
   }
 }

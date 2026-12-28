@@ -924,9 +924,9 @@
     "Plans": "Προγράμματα",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Δωρεάν, Offline Pro, Cloud Pro και Cloud Team",
     "Free": "Δωρεάν",
-    "Rs 10,000 one time": "10.000 Rs μία φορά",
-    "Rs 10,000 per year": "10.000 Rs ετησίως",
-    "Rs 30,000 per year": "30.000 Rs ετησίως",
+    "Rs 10,000 one time": "9.900 Rs μία φορά",
+    "Rs 10,000 per year": "11.500 Rs ετησίως",
+    "Rs 30,000 per year": "29.900 Rs ετησίως",
     "Up to 100 products": "Έως 100 προϊόντα",
     "Unlimited sales": "Απεριόριστες πωλήσεις",
     "Backup to a file or your Drive": "Δημιουργία αντιγράφων ασφαλείας σε ένα αρχείο ή στο Drive σας",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Ζητήστε από τον ιδιοκτήτη του καταστήματος να αποσυνδέσει μία από αυτές τις συσκευές.",
     "Sign out on this device": "Αποσύνδεση σε αυτή τη συσκευή",
     "This device was signed out from another device. Your shop data is still here.": "Αυτή η συσκευή αποσυνδέθηκε από άλλη συσκευή. Τα δεδομένα του καταστήματός σας είναι ακόμα εδώ.",
-    "The shop data stays on the device.": "Τα δεδομένα του καταστήματος μένουν στη συσκευή."
+    "The shop data stays on the device.": "Τα δεδομένα του καταστήματος μένουν στη συσκευή.",
+    "Rs 9,900 one time": "9.900 Rs μία φορά",
+    "Rs 11,500 per year": "11.500 Rs ετησίως",
+    "Rs 29,900 per year": "29.900 Rs ετησίως"
   }
 }

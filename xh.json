@@ -924,9 +924,9 @@
     "Plans": "Izicwangciso",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Mahala, ngaphandle kwe-intanethi Pro, Cloud Pro kunye neQela leLifu",
     "Free": "Mahala",
-    "Rs 10,000 one time": "I-Rs 10,000 ngexesha elinye",
-    "Rs 10,000 per year": "Rs 10,000 ngonyaka",
-    "Rs 30,000 per year": "Rs 30,000 ngonyaka",
+    "Rs 10,000 one time": "I-Rs 9,900 ngexesha elinye",
+    "Rs 10,000 per year": "Rs 11,500 ngonyaka",
+    "Rs 30,000 per year": "Rs 29,900 ngonyaka",
     "Up to 100 products": "Ukuya kuthi ga kwiimveliso ze-100",
     "Unlimited sales": "Iintengiso ezingenamkhawulo",
     "Backup to a file or your Drive": "Gcina ifayile okanye iDrive yakho",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Cela umnini-venkile ukuba aphume kwesinye sezi zixhobo.",
     "Sign out on this device": "Phuma kwesi sixhobo",
     "This device was signed out from another device. Your shop data is still here.": "Esi sixhobo sikhutshwe sisuka kwesinye isixhobo. Idatha yevenkile yakho isekhona apha.",
-    "The shop data stays on the device.": "Idatha yevenkile ihlala kwisixhobo."
+    "The shop data stays on the device.": "Idatha yevenkile ihlala kwisixhobo.",
+    "Rs 9,900 one time": "I-Rs 9,900 ngexesha elinye",
+    "Rs 11,500 per year": "Rs 11,500 ngonyaka",
+    "Rs 29,900 per year": "Rs 29,900 ngonyaka"
   }
 }

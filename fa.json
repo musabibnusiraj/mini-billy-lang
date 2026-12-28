@@ -924,9 +924,9 @@
     "Plans": "طرح‌ها",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "رایگان، Offline Pro، Cloud Pro و Cloud Team",
     "Free": "رایگان",
-    "Rs 10,000 one time": "یکبار 10000 تومان",
-    "Rs 10,000 per year": "10000 روپیه در سال",
-    "Rs 30,000 per year": "30000 روپیه در سال",
+    "Rs 10,000 one time": "یکبار 9900 روپیه",
+    "Rs 10,000 per year": "11500 روپیه در سال",
+    "Rs 30,000 per year": "29900 روپیه در سال",
     "Up to 100 products": "تا 100 محصول",
     "Unlimited sales": "فروش نامحدود",
     "Backup to a file or your Drive": "پشتیبان گیری در یک فایل یا Drive خود",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "از صاحب فروشگاه بخواهید از یکی از این دستگاه‌ها خارج شود.",
     "Sign out on this device": "خروج از این دستگاه",
     "This device was signed out from another device. Your shop data is still here.": "این دستگاه از دستگاه دیگری خارج شد. داده‌های فروشگاه شما هنوز اینجاست.",
-    "The shop data stays on the device.": "داده‌های فروشگاه روی دستگاه می‌ماند."
+    "The shop data stays on the device.": "داده‌های فروشگاه روی دستگاه می‌ماند.",
+    "Rs 9,900 one time": "یکبار 9900 روپیه",
+    "Rs 11,500 per year": "11500 روپیه در سال",
+    "Rs 29,900 per year": "29900 روپیه در سال"
   }
 }

@@ -924,9 +924,9 @@
     "Plans": "Tilaukset",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Ilmainen, Offline Pro, Cloud Pro ja Cloud Team",
     "Free": "Ilmainen",
-    "Rs 10,000 one time": "10 000 ruplaa kerran",
-    "Rs 10,000 per year": "10 000 ruplaa vuodessa",
-    "Rs 30,000 per year": "30 000 ruplaa vuodessa",
+    "Rs 10,000 one time": "9 900 ruplaa kerran",
+    "Rs 10,000 per year": "11 500 ruplaa vuodessa",
+    "Rs 30,000 per year": "29 900 ruplaa vuodessa",
     "Up to 100 products": "Jopa 100 tuotetta",
     "Unlimited sales": "Rajoittamaton myynti",
     "Backup to a file or your Drive": "Varmuuskopioi tiedostoon tai Driveen",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Pyydä kaupan omistajaa kirjaamaan yksi näistä laitteista ulos.",
     "Sign out on this device": "Kirjaudu ulos tällä laitteella",
     "This device was signed out from another device. Your shop data is still here.": "Tämä laite kirjattiin ulos toiselta laitteelta. Kauppasi tiedot ovat yhä täällä.",
-    "The shop data stays on the device.": "Kaupan tiedot jäävät laitteelle."
+    "The shop data stays on the device.": "Kaupan tiedot jäävät laitteelle.",
+    "Rs 9,900 one time": "9 900 ruplaa kerran",
+    "Rs 11,500 per year": "11 500 ruplaa vuodessa",
+    "Rs 29,900 per year": "29 900 ruplaa vuodessa"
   }
 }

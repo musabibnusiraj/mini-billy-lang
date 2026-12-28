@@ -924,9 +924,9 @@
     "Plans": "Csomagok",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Ingyenes, Offline Pro, Cloud Pro és Cloud Team",
     "Free": "Ingyenes",
-    "Rs 10,000 one time": "10 000 Rs egyszer",
-    "Rs 10,000 per year": "10 ezer rúpia évente",
-    "Rs 30,000 per year": "30 ezer rúpia évente",
+    "Rs 10,000 one time": "9 900 Rs egyszer",
+    "Rs 10,000 per year": "11,500 rúpia évente",
+    "Rs 30,000 per year": "29,900 rúpia évente",
     "Up to 100 products": "Akár 100 termék",
     "Unlimited sales": "Korlátlan értékesítés",
     "Backup to a file or your Drive": "Biztonsági mentés egy fájlba vagy a meghajtóra",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Kérje meg az üzlet tulajdonosát, hogy jelentkeztesse ki az egyik eszközt.",
     "Sign out on this device": "Kijelentkezés ezen az eszközön",
     "This device was signed out from another device. Your shop data is still here.": "Ezt az eszközt egy másik eszközről kijelentkeztették. Az üzlet adatai továbbra is itt vannak.",
-    "The shop data stays on the device.": "Az üzlet adatai az eszközön maradnak."
+    "The shop data stays on the device.": "Az üzlet adatai az eszközön maradnak.",
+    "Rs 9,900 one time": "9 900 Rs egyszer",
+    "Rs 11,500 per year": "11,500 rúpia évente",
+    "Rs 29,900 per year": "29,900 rúpia évente"
   }
 }

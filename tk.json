@@ -924,9 +924,9 @@
     "Plans": "Tarifler",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Mugt, Offline Pro, Cloud Pro we Cloud Team",
     "Free": "Mugt",
-    "Rs 10,000 one time": "Rs 10,000 bir gezek",
-    "Rs 10,000 per year": "Ýylda Rs 10,000",
-    "Rs 30,000 per year": "Ýylda Rs 30,000",
+    "Rs 10,000 one time": "Rs 9,900 bir gezek",
+    "Rs 10,000 per year": "Ýylda Rs 11,500",
+    "Rs 30,000 per year": "Ýylda Rs 29,900",
     "Up to 100 products": "Iň köp 100 haryt",
     "Unlimited sales": "Çäksiz satuw",
     "Backup to a file or your Drive": "Faýla ýa-da Drive-a ätiýaçlyk nusga",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Dükanyň eýesinden şu enjamlaryň birinden çykmagyny haýyş ediň.",
     "Sign out on this device": "Bu enjamdan çykyň",
     "This device was signed out from another device. Your shop data is still here.": "Bu enjamdan başga enjamyň üsti bilen çykyldy. Dükanyňyzyň maglumatlary henizem şu ýerde.",
-    "The shop data stays on the device.": "Dükanyň maglumatlary enjamda galýar."
+    "The shop data stays on the device.": "Dükanyň maglumatlary enjamda galýar.",
+    "Rs 9,900 one time": "Rs 9,900 bir gezek",
+    "Rs 11,500 per year": "Ýylda Rs 11,500",
+    "Rs 29,900 per year": "Ýylda Rs 29,900"
   }
 }

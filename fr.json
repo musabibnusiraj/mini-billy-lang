@@ -924,9 +924,9 @@
     "Plans": "Forfaits",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratuit, Offline Pro, Cloud Pro et Cloud Team",
     "Free": "Gratuit",
-    "Rs 10,000 one time": "Rs 10 000 une fois",
-    "Rs 10,000 per year": "Rs 10 000 par an",
-    "Rs 30,000 per year": "Rs 30 000 par an",
+    "Rs 10,000 one time": "Rs 9 900 une fois",
+    "Rs 10,000 per year": "Rs 11 500 par an",
+    "Rs 30,000 per year": "Rs 29 900 par an",
     "Up to 100 products": "Jusqu'à 100 produits",
     "Unlimited sales": "Ventes illimitées",
     "Backup to a file or your Drive": "Sauvegarder dans un fichier ou sur votre Drive",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "Demandez au propriétaire de la boutique de déconnecter l’un de ces appareils.",
     "Sign out on this device": "Se déconnecter sur cet appareil",
     "This device was signed out from another device. Your shop data is still here.": "Cet appareil a été déconnecté depuis un autre appareil. Les données de votre boutique sont toujours ici.",
-    "The shop data stays on the device.": "Les données de la boutique restent sur l’appareil."
+    "The shop data stays on the device.": "Les données de la boutique restent sur l’appareil.",
+    "Rs 9,900 one time": "Rs 9 900 une fois",
+    "Rs 11,500 per year": "Rs 11 500 par an",
+    "Rs 29,900 per year": "Rs 29 900 par an"
   }
 }

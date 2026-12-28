@@ -924,9 +924,9 @@
     "Plans": "套餐",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "免费、离线专业版、云专业版和云团队",
     "Free": "免费",
-    "Rs 10,000 one time": "10,000卢比一次",
-    "Rs 10,000 per year": "每年 10,000 卢比",
-    "Rs 30,000 per year": "每年 30,000 卢比",
+    "Rs 10,000 one time": "9,900卢比一次",
+    "Rs 10,000 per year": "每年 11,500 卢比",
+    "Rs 30,000 per year": "每年 29,900 卢比",
     "Up to 100 products": "最多 100 个商品",
     "Unlimited sales": "无限销售",
     "Backup to a file or your Drive": "备份到文件或您的云端硬盘",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "请店主退出其中一台设备。",
     "Sign out on this device": "在此设备上退出",
     "This device was signed out from another device. Your shop data is still here.": "此设备已被另一台设备退出登录。您的店铺数据仍在这里。",
-    "The shop data stays on the device.": "店铺数据保留在设备上。"
+    "The shop data stays on the device.": "店铺数据保留在设备上。",
+    "Rs 9,900 one time": "9,900卢比一次",
+    "Rs 11,500 per year": "每年 11,500 卢比",
+    "Rs 29,900 per year": "每年 29,900 卢比"
   }
 }

@@ -924,9 +924,9 @@
     "Plans": "Mipango",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Bure, Offline Pro, Cloud Pro na Cloud Team",
     "Free": "Bure",
-    "Rs 10,000 one time": "10,000 mara moja",
-    "Rs 10,000 per year": "10,000 kwa mwaka",
-    "Rs 30,000 per year": "30,000 kwa mwaka",
+    "Rs 10,000 one time": "9,900 mara moja",
+    "Rs 10,000 per year": "11,500 kwa mwaka",
+    "Rs 30,000 per year": "29,900 kwa mwaka",
     "Up to 100 products": "Hadi bidhaa 100",
     "Unlimited sales": "Mauzo yasiyo na kikomo",
     "Backup to a file or your Drive": "Hifadhi nakala kwenye faili au Hifadhi yako",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "Mwombe mwenye duka aondoe kimoja cha vifaa hivi.",
     "Sign out on this device": "Ondoka kwenye kifaa hiki",
     "This device was signed out from another device. Your shop data is still here.": "Kifaa hiki kiliondolewa kutoka kifaa kingine. Data ya duka lako bado iko hapa.",
-    "The shop data stays on the device.": "Data ya duka inabaki kwenye kifaa."
+    "The shop data stays on the device.": "Data ya duka inabaki kwenye kifaa.",
+    "Rs 9,900 one time": "9,900 mara moja",
+    "Rs 11,500 per year": "11,500 kwa mwaka",
+    "Rs 29,900 per year": "29,900 kwa mwaka"
   }
 }

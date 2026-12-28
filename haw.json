@@ -924,9 +924,9 @@
     "Plans": "Nā papahana",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Free, Offline Pro, Cloud Pro a me Cloud Team",
     "Free": "Kuokoa",
-    "Rs 10,000 one time": "Rs 10,000 hoʻokahi manawa",
-    "Rs 10,000 per year": "Rs 10,000 i kēlā me kēia makahiki",
-    "Rs 30,000 per year": "Rs 30,000 i kēlā me kēia makahiki",
+    "Rs 10,000 one time": "Rs 9,900 hoʻokahi manawa",
+    "Rs 10,000 per year": "Rs 11,500 i kēlā me kēia makahiki",
+    "Rs 30,000 per year": "Rs 29,900 i kēlā me kēia makahiki",
     "Up to 100 products": "A hiki i 100 huahana",
     "Unlimited sales": "Kūʻai palena ʻole",
     "Backup to a file or your Drive": "Hoʻihoʻi i kahi faila a i kāu Drive",
@@ -1733,6 +1733,9 @@
     "Document scanning": "Scan palapala",
     "Laminating & binding": "Uhi ʻea a hoʻopaʻa puke",
     "Typing & design": "Kikokiko a hoʻolālā",
-    "Phone top-ups": "Hoʻopiha kālā kelepona"
+    "Phone top-ups": "Hoʻopiha kālā kelepona",
+    "Rs 9,900 one time": "Rs 9,900 hoʻokahi manawa",
+    "Rs 11,500 per year": "Rs 11,500 i kēlā me kēia makahiki",
+    "Rs 29,900 per year": "Rs 29,900 i kēlā me kēia makahiki"
   }
 }

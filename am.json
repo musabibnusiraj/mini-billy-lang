@@ -924,9 +924,9 @@
     "Plans": "ዕቅዶች",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ነፃ፣ ከመስመር ውጭ ፕሮ፣ ክላውድ ፕሮ እና የክላውድ ቡድን",
     "Free": "ነፃ",
-    "Rs 10,000 one time": "አንድ ጊዜ 10,000 ብር",
-    "Rs 10,000 per year": "በዓመት 10,000 ሩብልስ",
-    "Rs 30,000 per year": "በዓመት 30,000 ሩብልስ",
+    "Rs 10,000 one time": "አንድ ጊዜ 9,900 ሩፒ",
+    "Rs 10,000 per year": "በዓመት 11,500 ሩፒ",
+    "Rs 30,000 per year": "በዓመት 29,900 ሩፒ",
     "Up to 100 products": "እስከ 100 ምርቶች",
     "Unlimited sales": "ያልተገደበ ሽያጭ",
     "Backup to a file or your Drive": "ወደ ፋይል ወይም የእርስዎ Drive ምትኬ ያስቀምጡ",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "ከእነዚህ መሳሪያዎች አንዱን ዘግቶ እንዲያስወጣ የሱቁን ባለቤት ይጠይቁ።",
     "Sign out on this device": "በዚህ መሳሪያ ላይ ዘግተህ ውጣ",
     "This device was signed out from another device. Your shop data is still here.": "ይህ መሳሪያ ከሌላ መሳሪያ ተዘግቶ ወጥቷል። የሱቅዎ ውሂብ አሁንም እዚህ አለ።",
-    "The shop data stays on the device.": "የሱቁ ውሂብ በመሳሪያው ላይ ይቆያል።"
+    "The shop data stays on the device.": "የሱቁ ውሂብ በመሳሪያው ላይ ይቆያል።",
+    "Rs 9,900 one time": "አንድ ጊዜ 9,900 ሩፒ",
+    "Rs 11,500 per year": "በዓመት 11,500 ሩፒ",
+    "Rs 29,900 per year": "በዓመት 29,900 ሩፒ"
   }
 }

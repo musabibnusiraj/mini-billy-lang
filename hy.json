@@ -924,9 +924,9 @@
     "Plans": "Պլաններ",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Անվճար, Offline Pro, Cloud Pro և Cloud Team",
     "Free": "Անվճար",
-    "Rs 10,000 one time": "10000 ռուբլի մեկ անգամ",
-    "Rs 10,000 per year": "Տարեկան 10000 ռուբլի",
-    "Rs 30,000 per year": "Տարեկան 30,000 ռուբլի",
+    "Rs 10,000 one time": "9900 ռուպի մեկ անգամ",
+    "Rs 10,000 per year": "Տարեկան 11500 ռուպի",
+    "Rs 30,000 per year": "Տարեկան 29,900 ռուպի",
     "Up to 100 products": "Մինչև 100 ապրանք",
     "Unlimited sales": "Անսահմանափակ վաճառք",
     "Backup to a file or your Drive": "Պահուստավորում ֆայլում կամ ձեր Drive-ում",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Խնդրեք խանութի տիրոջը դուրս գալ այս սարքերից մեկից։",
     "Sign out on this device": "Դուրս գալ այս սարքից",
     "This device was signed out from another device. Your shop data is still here.": "Այս սարքից դուրս են եկել մեկ այլ սարքի միջոցով։ Ձեր խանութի տվյալները դեռ այստեղ են։",
-    "The shop data stays on the device.": "Խանութի տվյալները մնում են սարքում։"
+    "The shop data stays on the device.": "Խանութի տվյալները մնում են սարքում։",
+    "Rs 9,900 one time": "9900 ռուպի մեկ անգամ",
+    "Rs 11,500 per year": "Տարեկան 11500 ռուպի",
+    "Rs 29,900 per year": "Տարեկան 29,900 ռուպի"
   }
 }

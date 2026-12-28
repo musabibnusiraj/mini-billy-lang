@@ -924,9 +924,9 @@
     "Plans": "Načrti",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Brezplačno, Offline Pro, Cloud Pro in Cloud Team",
     "Free": "Brezplačno",
-    "Rs 10,000 one time": "Enkrat 10.000 Rs",
-    "Rs 10,000 per year": "10.000 Rs na leto",
-    "Rs 30,000 per year": "30.000 Rs na leto",
+    "Rs 10,000 one time": "Enkrat 9.900 Rs",
+    "Rs 10,000 per year": "11.500 Rs na leto",
+    "Rs 30,000 per year": "29.900 Rs na leto",
     "Up to 100 products": "Do 100 izdelkov",
     "Unlimited sales": "Neomejena prodaja",
     "Backup to a file or your Drive": "Varnostno kopirajte v datoteko ali vaš Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Prosite lastnika trgovine, naj odjavi eno od teh naprav.",
     "Sign out on this device": "Odjava v tej napravi",
     "This device was signed out from another device. Your shop data is still here.": "Ta naprava je bila odjavljena iz druge naprave. Podatki vaše trgovine so še vedno tukaj.",
-    "The shop data stays on the device.": "Podatki trgovine ostanejo v napravi."
+    "The shop data stays on the device.": "Podatki trgovine ostanejo v napravi.",
+    "Rs 9,900 one time": "Enkrat 9.900 Rs",
+    "Rs 11,500 per year": "11.500 Rs na leto",
+    "Rs 29,900 per year": "29.900 Rs na leto"
   }
 }

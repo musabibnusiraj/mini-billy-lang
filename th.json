@@ -924,9 +924,9 @@
     "Plans": "แผน",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "ฟรี ออฟไลน์ Pro, Cloud Pro และ Cloud Team",
     "Free": "ฟรี",
-    "Rs 10,000 one time": "10,000 รูปีต่อครั้ง",
-    "Rs 10,000 per year": "10,000 รูปีต่อปี",
-    "Rs 30,000 per year": "30,000 รูปีต่อปี",
+    "Rs 10,000 one time": "9,900 รูปีต่อครั้ง",
+    "Rs 10,000 per year": "11,500 รูปีต่อปี",
+    "Rs 30,000 per year": "29,900 รูปีต่อปี",
     "Up to 100 products": "สินค้ามากถึง 100 รายการ",
     "Unlimited sales": "ยอดขายไม่จำกัด",
     "Backup to a file or your Drive": "สำรองข้อมูลเป็นไฟล์หรือไดรฟ์ของคุณ",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "ขอให้เจ้าของร้านออกจากระบบอุปกรณ์เครื่องใดเครื่องหนึ่งเหล่านี้",
     "Sign out on this device": "ออกจากระบบในอุปกรณ์นี้",
     "This device was signed out from another device. Your shop data is still here.": "อุปกรณ์นี้ถูกออกจากระบบจากอุปกรณ์อื่น ข้อมูลร้านของคุณยังอยู่ที่นี่",
-    "The shop data stays on the device.": "ข้อมูลร้านจะยังอยู่ในอุปกรณ์"
+    "The shop data stays on the device.": "ข้อมูลร้านจะยังอยู่ในอุปกรณ์",
+    "Rs 9,900 one time": "9,900 รูปีต่อครั้ง",
+    "Rs 11,500 per year": "11,500 รูปีต่อปี",
+    "Rs 29,900 per year": "29,900 รูปีต่อปี"
   }
 }

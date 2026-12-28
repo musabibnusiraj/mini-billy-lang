@@ -924,9 +924,9 @@
     "Plans": "Fuafuaga",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Free, Offline Pro, Cloud Pro ma Cloud Team",
     "Free": "Sa'oloto",
-    "Rs 10,000 one time": "Rs 10,000 tasi taimi",
-    "Rs 10,000 per year": "Rs 10,000 i le tausaga",
-    "Rs 30,000 per year": "Rs 30,000 i le tausaga",
+    "Rs 10,000 one time": "Rs 9,900 tasi taimi",
+    "Rs 10,000 per year": "Rs 11,500 i le tausaga",
+    "Rs 30,000 per year": "Rs 29,900 i le tausaga",
     "Up to 100 products": "E oo atu i le 100 oloa",
     "Unlimited sales": "Fa'atauga e le gata",
     "Backup to a file or your Drive": "Fa'aola i se faila po'o lau Drive",
@@ -1733,6 +1733,9 @@
     "Document scanning": "Sikani pepa",
     "Laminating & binding": "Laminate ma fusifusi",
     "Typing & design": "Taina ma mamanu",
-    "Phone top-ups": "Faʻaopoopo tupe telefoni"
+    "Phone top-ups": "Faʻaopoopo tupe telefoni",
+    "Rs 9,900 one time": "Rs 9,900 tasi taimi",
+    "Rs 11,500 per year": "Rs 11,500 i le tausaga",
+    "Rs 29,900 per year": "Rs 29,900 i le tausaga"
   }
 }

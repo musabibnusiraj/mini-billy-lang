@@ -924,9 +924,9 @@
     "Plans": "திட்டங்கள்",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Free, Offline Pro, Cloud Pro மற்றும் Cloud Team",
     "Free": "இலவசம்",
-    "Rs 10,000 one time": "ரூ 10,000 ஒரே முறை",
-    "Rs 10,000 per year": "ரூ 10,000 ஆண்டுக்கு",
-    "Rs 30,000 per year": "ரூ 30,000 ஆண்டுக்கு",
+    "Rs 10,000 one time": "ரூ 9,900 ஒரே முறை",
+    "Rs 10,000 per year": "ரூ 11,500 ஆண்டுக்கு",
+    "Rs 30,000 per year": "ரூ 29,900 ஆண்டுக்கு",
     "Up to 100 products": "100 பொருட்கள் வரை",
     "Unlimited sales": "வரம்பற்ற விற்பனை",
     "Backup to a file or your Drive": "கோப்பு அல்லது உங்கள் Drive-க்கு காப்புப் பிரதி",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "இந்தச் சாதனங்களில் ஒன்றிலிருந்து வெளியேறும்படி கடை உரிமையாளரிடம் கேளுங்கள்.",
     "Sign out on this device": "இந்தச் சாதனத்தில் வெளியேறு",
     "This device was signed out from another device. Your shop data is still here.": "இந்தச் சாதனம் வேறொரு சாதனத்திலிருந்து வெளியேற்றப்பட்டது. உங்கள் கடைத் தரவு இன்னும் இங்கே உள்ளது.",
-    "The shop data stays on the device.": "கடைத் தரவு சாதனத்திலேயே இருக்கும்."
+    "The shop data stays on the device.": "கடைத் தரவு சாதனத்திலேயே இருக்கும்.",
+    "Rs 9,900 one time": "ரூ 9,900 ஒரே முறை",
+    "Rs 11,500 per year": "ரூ 11,500 ஆண்டுக்கு",
+    "Rs 29,900 per year": "ரூ 29,900 ஆண்டுக்கு"
   }
 }

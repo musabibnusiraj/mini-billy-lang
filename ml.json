@@ -924,9 +924,9 @@
     "Plans": "പ്ലാനുകൾ",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "സൗജന്യ, ഓഫ്‌ലൈൻ പ്രോ, ക്ലൗഡ് പ്രോ, ക്ലൗഡ് ടീം",
     "Free": "സൗജന്യം",
-    "Rs 10,000 one time": "ഒരു തവണ 10,000 രൂപ",
-    "Rs 10,000 per year": "പ്രതിവർഷം 10,000 രൂപ",
-    "Rs 30,000 per year": "പ്രതിവർഷം 30,000 രൂപ",
+    "Rs 10,000 one time": "ഒരു തവണ 9,900 രൂപ",
+    "Rs 10,000 per year": "പ്രതിവർഷം 11,500 രൂപ",
+    "Rs 30,000 per year": "പ്രതിവർഷം 29,900 രൂപ",
     "Up to 100 products": "100 ഉൽപ്പന്നങ്ങൾ വരെ",
     "Unlimited sales": "പരിധിയില്ലാത്ത വിൽപ്പന",
     "Backup to a file or your Drive": "ഒരു ഫയലിലേക്കോ നിങ്ങളുടെ ഡ്രൈവിലേക്കോ ബാക്കപ്പ് ചെയ്യുക",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "ഈ ഉപകരണങ്ങളിൽ ഒന്ന് സൈൻ ഔട്ട് ചെയ്യാൻ കടയുടമയോട് പറയുക.",
     "Sign out on this device": "ഈ ഉപകരണത്തിൽ സൈൻ ഔട്ട് ചെയ്യുക",
     "This device was signed out from another device. Your shop data is still here.": "ഈ ഉപകരണം മറ്റൊരു ഉപകരണത്തിൽ നിന്ന് സൈൻ ഔട്ട് ചെയ്തു. നിങ്ങളുടെ കടയുടെ ഡാറ്റ ഇപ്പോഴും ഇവിടെയുണ്ട്.",
-    "The shop data stays on the device.": "കടയുടെ ഡാറ്റ ഉപകരണത്തിൽ തന്നെ നിൽക്കും."
+    "The shop data stays on the device.": "കടയുടെ ഡാറ്റ ഉപകരണത്തിൽ തന്നെ നിൽക്കും.",
+    "Rs 9,900 one time": "ഒരു തവണ 9,900 രൂപ",
+    "Rs 11,500 per year": "പ്രതിവർഷം 11,500 രൂപ",
+    "Rs 29,900 per year": "പ്രതിവർഷം 29,900 രൂപ"
   }
 }

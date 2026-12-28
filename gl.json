@@ -924,9 +924,9 @@
     "Plans": "Plans",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro e Cloud Team",
     "Free": "Libre",
-    "Rs 10,000 one time": "Rs 10.000 unha vez",
-    "Rs 10,000 per year": "Rs 10.000 ao ano",
-    "Rs 30,000 per year": "Rs 30.000 ao ano",
+    "Rs 10,000 one time": "Rs 9.900 unha vez",
+    "Rs 10,000 per year": "Rs 11.500 ao ano",
+    "Rs 30,000 per year": "Rs 29.900 ao ano",
     "Up to 100 products": "Ata 100 produtos",
     "Unlimited sales": "Vendas ilimitadas",
     "Backup to a file or your Drive": "Fai unha copia de seguranza nun ficheiro ou no teu Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Pídalle ao dono da tenda que peche a sesión nun destes dispositivos.",
     "Sign out on this device": "Pechar sesión neste dispositivo",
     "This device was signed out from another device. Your shop data is still here.": "Pechouse a sesión deste dispositivo desde outro. Os datos da súa tenda seguen aquí.",
-    "The shop data stays on the device.": "Os datos da tenda quedan no dispositivo."
+    "The shop data stays on the device.": "Os datos da tenda quedan no dispositivo.",
+    "Rs 9,900 one time": "Rs 9.900 unha vez",
+    "Rs 11,500 per year": "Rs 11.500 ao ano",
+    "Rs 29,900 per year": "Rs 29.900 ao ano"
   }
 }

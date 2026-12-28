@@ -924,9 +924,9 @@
     "Plans": "Plāni",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Bezmaksas, Offline Pro, Cloud Pro un Cloud Team",
     "Free": "Bezmaksas",
-    "Rs 10,000 one time": "Rs 10 000 vienu reizi",
-    "Rs 10,000 per year": "Rs 10 000 gadā",
-    "Rs 30,000 per year": "Rs 30 000 gadā",
+    "Rs 10,000 one time": "Rs 9 900 vienu reizi",
+    "Rs 10,000 per year": "Rs 11 500 gadā",
+    "Rs 30,000 per year": "Rs 29 900 gadā",
     "Up to 100 products": "Līdz 100 produktiem",
     "Unlimited sales": "Neierobežots pārdošanas apjoms",
     "Backup to a file or your Drive": "Dublēšana failā vai jūsu diskā",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Palūdziet veikala īpašniekam izrakstīties vienā no šīm ierīcēm.",
     "Sign out on this device": "Izrakstīties šajā ierīcē",
     "This device was signed out from another device. Your shop data is still here.": "Šī ierīce tika izrakstīta no citas ierīces. Jūsu veikala dati joprojām ir šeit.",
-    "The shop data stays on the device.": "Veikala dati paliek ierīcē."
+    "The shop data stays on the device.": "Veikala dati paliek ierīcē.",
+    "Rs 9,900 one time": "Rs 9 900 vienu reizi",
+    "Rs 11,500 per year": "Rs 11 500 gadā",
+    "Rs 29,900 per year": "Rs 29 900 gadā"
   }
 }

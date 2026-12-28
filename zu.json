@@ -924,9 +924,9 @@
     "Plans": "Izinhlelo",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Mahhala, Offline Pro, Cloud Pro kanye Cloud Team",
     "Free": "Mahhala",
-    "Rs 10,000 one time": "Rs 10,000 kanye",
-    "Rs 10,000 per year": "Rs 10,000 ngonyaka",
-    "Rs 30,000 per year": "Rs 30,000 ngonyaka",
+    "Rs 10,000 one time": "Rs 9,900 kanye",
+    "Rs 10,000 per year": "Rs 11,500 ngonyaka",
+    "Rs 30,000 per year": "Rs 29,900 ngonyaka",
     "Up to 100 products": "Kufika kumikhiqizo eyi-100",
     "Unlimited sales": "Ukuthengisa okungenamkhawulo",
     "Backup to a file or your Drive": "Yenza isipele kufayela noma kuDrayivu yakho",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Cela umnikazi wesitolo aphume kwenye yala madivayisi.",
     "Sign out on this device": "Phuma kule divayisi",
     "This device was signed out from another device. Your shop data is still here.": "Le divayisi ikhishwe isuka kwenye idivayisi. Idatha yesitolo sakho isekhona lapha.",
-    "The shop data stays on the device.": "Idatha yesitolo ihlala kudivayisi."
+    "The shop data stays on the device.": "Idatha yesitolo ihlala kudivayisi.",
+    "Rs 9,900 one time": "Rs 9,900 kanye",
+    "Rs 11,500 per year": "Rs 11,500 ngonyaka",
+    "Rs 29,900 per year": "Rs 29,900 ngonyaka"
   }
 }

@@ -924,9 +924,9 @@
     "Plans": "Pläng",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro a Cloud Team",
     "Free": "fräi",
-    "Rs 10,000 one time": "Rs 10.000 eng Kéier",
-    "Rs 10,000 per year": "Rs 10.000 pro Joer",
-    "Rs 30,000 per year": "Rs 30.000 pro Joer",
+    "Rs 10,000 one time": "Rs 9.900 eng Kéier",
+    "Rs 10,000 per year": "Rs 11.500 pro Joer",
+    "Rs 30,000 per year": "Rs 29.900 pro Joer",
     "Up to 100 products": "Bis zu 100 Produkter",
     "Unlimited sales": "Onlimitéiert Ofsaz",
     "Backup to a file or your Drive": "Backup op eng Datei oder Ären Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Frot de Geschäftsbesëtzer, ee vun dësen Apparater ofzemellen.",
     "Sign out on this device": "Op dësem Apparat ofmellen",
     "This device was signed out from another device. Your shop data is still here.": "Dësen Apparat gouf vun engem aneren Apparat aus ofgemellt. Är Geschäftsdate sinn nach hei.",
-    "The shop data stays on the device.": "D'Geschäftsdate bleiwen um Apparat."
+    "The shop data stays on the device.": "D'Geschäftsdate bleiwen um Apparat.",
+    "Rs 9,900 one time": "Rs 9.900 eng Kéier",
+    "Rs 11,500 per year": "Rs 11.500 pro Joer",
+    "Rs 29,900 per year": "Rs 29.900 pro Joer"
   }
 }

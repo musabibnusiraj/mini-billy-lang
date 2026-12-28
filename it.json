@@ -924,9 +924,9 @@
     "Plans": "Piani",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratuito, Offline Pro, Cloud Pro e Cloud Team",
     "Free": "Gratuito",
-    "Rs 10,000 one time": "Rs 10,000 una tantum",
-    "Rs 10,000 per year": "Rs 10.000 all'anno",
-    "Rs 30,000 per year": "Rs 30.000 all'anno",
+    "Rs 10,000 one time": "Rs 9,900 una tantum",
+    "Rs 10,000 per year": "Rs 11.500 all'anno",
+    "Rs 30,000 per year": "Rs 29.900 all'anno",
     "Up to 100 products": "Fino a 100 prodotti",
     "Unlimited sales": "Vendite illimitate",
     "Backup to a file or your Drive": "Esegui il backup su un file o sul tuo Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Chiedi al proprietario del negozio di uscire da uno di questi dispositivi.",
     "Sign out on this device": "Esci su questo dispositivo",
     "This device was signed out from another device. Your shop data is still here.": "Questo dispositivo è stato disconnesso da un altro dispositivo. I dati del tuo negozio sono ancora qui.",
-    "The shop data stays on the device.": "I dati del negozio restano sul dispositivo."
+    "The shop data stays on the device.": "I dati del negozio restano sul dispositivo.",
+    "Rs 9,900 one time": "Rs 9,900 una tantum",
+    "Rs 11,500 per year": "Rs 11.500 all'anno",
+    "Rs 29,900 per year": "Rs 29.900 all'anno"
   }
 }

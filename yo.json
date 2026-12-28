@@ -924,9 +924,9 @@
     "Plans": "Awọn eto",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Ọfẹ, Aisinipo Pro, Awọsanma Pro ati Ẹgbẹ Awọsanma",
     "Free": "Ọfẹ",
-    "Rs 10,000 one time": "Rs 10,000 ni akoko kan",
-    "Rs 10,000 per year": "Rs 10,000 fun ọdun kan",
-    "Rs 30,000 per year": "Rs 30,000 fun ọdun kan",
+    "Rs 10,000 one time": "Rs 9,900 ni akoko kan",
+    "Rs 10,000 per year": "Rs 11,500 fun ọdun kan",
+    "Rs 30,000 per year": "Rs 29,900 fun ọdun kan",
     "Up to 100 products": "Titi di awọn ọja 100",
     "Unlimited sales": "Unlimited tita",
     "Backup to a file or your Drive": "Afẹyinti si faili tabi Drive rẹ",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Sọ fún oní ṣọ́ọ̀bù kí ó jáde kúrò lórí ọ̀kan nínú àwọn ẹrọ wọ̀nyí.",
     "Sign out on this device": "Jáde lórí ẹrọ yìí",
     "This device was signed out from another device. Your shop data is still here.": "A ti yọ ẹrọ yìí jáde láti orí ẹrọ mìíràn. Dátà ṣọ́ọ̀bù rẹ ṣì wà níbí.",
-    "The shop data stays on the device.": "Dátà ṣọ́ọ̀bù máa ń wà lórí ẹrọ náà."
+    "The shop data stays on the device.": "Dátà ṣọ́ọ̀bù máa ń wà lórí ẹrọ náà.",
+    "Rs 9,900 one time": "Rs 9,900 ni akoko kan",
+    "Rs 11,500 per year": "Rs 11,500 fun ọdun kan",
+    "Rs 29,900 per year": "Rs 29,900 fun ọdun kan"
   }
 }

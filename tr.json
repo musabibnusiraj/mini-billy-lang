@@ -924,9 +924,9 @@
     "Plans": "Planlar",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Ücretsiz, Çevrimdışı Pro, Cloud Pro ve Bulut Ekibi",
     "Free": "Ücretsiz",
-    "Rs 10,000 one time": "Bir defaya mahsus 10.000 rupi",
-    "Rs 10,000 per year": "Yıllık 10.000 Rupi",
-    "Rs 30,000 per year": "Yıllık 30.000 Rupi",
+    "Rs 10,000 one time": "Bir defaya mahsus 9.900 rupi",
+    "Rs 10,000 per year": "Yıllık 11.500 Rupi",
+    "Rs 30,000 per year": "Yıllık 29.900 Rupi",
     "Up to 100 products": "100'e kadar ürün",
     "Unlimited sales": "Sınırsız satış",
     "Backup to a file or your Drive": "Bir dosyaya veya Drive'ınıza yedekleme",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "Mağaza sahibinden bu cihazlardan birinin oturumunu kapatmasını isteyin.",
     "Sign out on this device": "Bu cihazda oturumu kapat",
     "This device was signed out from another device. Your shop data is still here.": "Bu cihazın oturumu başka bir cihazdan kapatıldı. Mağaza verileriniz hâlâ burada.",
-    "The shop data stays on the device.": "Mağaza verileri cihazda kalır."
+    "The shop data stays on the device.": "Mağaza verileri cihazda kalır.",
+    "Rs 9,900 one time": "Bir defaya mahsus 9.900 rupi",
+    "Rs 11,500 per year": "Yıllık 11.500 Rupi",
+    "Rs 29,900 per year": "Yıllık 29.900 Rupi"
   }
 }

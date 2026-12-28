@@ -924,9 +924,9 @@
     "Plans": "요금제",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "무료, 오프라인 Pro, Cloud Pro 및 클라우드 팀",
     "Free": "무료",
-    "Rs 10,000 one time": "1회 10,000원",
-    "Rs 10,000 per year": "연간 Rs 10,000",
-    "Rs 30,000 per year": "연간 Rs 30,000",
+    "Rs 10,000 one time": "1회 9,900루피",
+    "Rs 10,000 per year": "연간 Rs 11,500",
+    "Rs 30,000 per year": "연간 Rs 29,900",
     "Up to 100 products": "최대 100개 상품",
     "Unlimited sales": "무제한 판매",
     "Backup to a file or your Drive": "파일이나 드라이브에 백업",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "매장 주인에게 이 기기 중 하나를 로그아웃해 달라고 요청하세요.",
     "Sign out on this device": "이 기기에서 로그아웃",
     "This device was signed out from another device. Your shop data is still here.": "다른 기기에서 이 기기를 로그아웃했습니다. 매장 데이터는 여기에 그대로 있습니다.",
-    "The shop data stays on the device.": "매장 데이터는 기기에 남습니다."
+    "The shop data stays on the device.": "매장 데이터는 기기에 남습니다.",
+    "Rs 9,900 one time": "1회 9,900루피",
+    "Rs 11,500 per year": "연간 Rs 11,500",
+    "Rs 29,900 per year": "연간 Rs 29,900"
   }
 }

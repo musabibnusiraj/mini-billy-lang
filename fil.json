@@ -924,9 +924,9 @@
     "Plans": "Mga plano",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Libre, Offline Pro, Cloud Pro at Cloud Team",
     "Free": "Libre",
-    "Rs 10,000 one time": "Rs 10,000 isang beses",
-    "Rs 10,000 per year": "Rs 10,000 bawat taon",
-    "Rs 30,000 per year": "Rs 30,000 bawat taon",
+    "Rs 10,000 one time": "Rs 9,900 isang beses",
+    "Rs 10,000 per year": "Rs 11,500 bawat taon",
+    "Rs 30,000 per year": "Rs 29,900 bawat taon",
     "Up to 100 products": "Hanggang sa 100 mga produkto",
     "Unlimited sales": "Walang limitasyong benta",
     "Backup to a file or your Drive": "Mag-backup sa isang file o sa iyong Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Hilingin sa may-ari ng tindahan na mag-sign out sa isa sa mga device na ito.",
     "Sign out on this device": "Mag-sign out sa device na ito",
     "This device was signed out from another device. Your shop data is still here.": "Na-sign out ang device na ito mula sa ibang device. Narito pa rin ang data ng iyong tindahan.",
-    "The shop data stays on the device.": "Mananatili sa device ang data ng tindahan."
+    "The shop data stays on the device.": "Mananatili sa device ang data ng tindahan.",
+    "Rs 9,900 one time": "Rs 9,900 isang beses",
+    "Rs 11,500 per year": "Rs 11,500 bawat taon",
+    "Rs 29,900 per year": "Rs 29,900 bawat taon"
   }
 }

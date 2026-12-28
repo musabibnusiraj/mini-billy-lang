@@ -924,9 +924,9 @@
     "Plans": "পৰিকল্পনা",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "বিনামূলীয়া, অফলাইন প্ৰ', ক্লাউড প্ৰ' আৰু ক্লাউড টিম",
     "Free": "বিনামূলীয়া",
-    "Rs 10,000 one time": "১০ হাজাৰ টকা এবাৰ",
-    "Rs 10,000 per year": "বছৰি ১০ হাজাৰ টকা",
-    "Rs 30,000 per year": "বছৰি ৩০ হাজাৰ টকা",
+    "Rs 10,000 one time": "৯,৯০০ টকা এবাৰ",
+    "Rs 10,000 per year": "বছৰি ১১,৫০০ টকা",
+    "Rs 30,000 per year": "বছৰি ২৯,৯০০ টকা",
     "Up to 100 products": "১০০ টালৈকে সামগ্ৰী",
     "Unlimited sales": "সীমাহীন বিক্ৰী",
     "Backup to a file or your Drive": "এটা ফাইল বা আপোনাৰ ড্ৰাইভলৈ বেকআপ লওক",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "এই ডিভাইচবোৰৰ এটা চাইন আউট কৰিবলৈ দোকানৰ মালিকক কওক।",
     "Sign out on this device": "এই ডিভাইচত চাইন আউট কৰক",
     "This device was signed out from another device. Your shop data is still here.": "এই ডিভাইচটো আন এটা ডিভাইচৰ পৰা চাইন আউট কৰা হৈছে। আপোনাৰ দোকানৰ তথ্য এতিয়াও ইয়াত আছে।",
-    "The shop data stays on the device.": "দোকানৰ তথ্য ডিভাইচত থাকে।"
+    "The shop data stays on the device.": "দোকানৰ তথ্য ডিভাইচত থাকে।",
+    "Rs 9,900 one time": "৯,৯০০ টকা এবাৰ",
+    "Rs 11,500 per year": "বছৰি ১১,৫০০ টকা",
+    "Rs 29,900 per year": "বছৰি ২৯,৯০০ টকা"
   }
 }

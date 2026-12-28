@@ -924,9 +924,9 @@
     "Plans": "येवजण्यो आसात",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "फुकट, ऑफलायन प्रो, मेघ प्रो आनी मेघ पंगड",
     "Free": "फुकट",
-    "Rs 10,000 one time": "एक फावट 10 हजार रुपया",
-    "Rs 10,000 per year": "वर्साक 10 हजार रुपया मेळटात",
-    "Rs 30,000 per year": "वर्साक 30 हजार रुपया मेळटात",
+    "Rs 10,000 one time": "एक फावट 9,900 रुपया",
+    "Rs 10,000 per year": "वर्साक 11,500 रुपया मेळटात",
+    "Rs 30,000 per year": "वर्साक 29,900 रुपया मेळटात",
     "Up to 100 products": "100 उत्पादनां मेरेन",
     "Unlimited sales": "अमर्यादीत विक्री",
     "Backup to a file or your Drive": "फायल वा तुमच्या ड्रायव्हचेर बॅकअप घेयात",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "ह्या साधनां मदलें एक सायन आउट करपाक दुकानाच्या मालकाक सांगात.",
     "Sign out on this device": "ह्या साधनाचेर सायन आउट करात",
     "This device was signed out from another device. Your shop data is still here.": "हें साधन दुसऱ्या साधनावयल्यान सायन आउट केलां. तुमच्या दुकानाचो डेटा अजून हांगाच आसा.",
-    "The shop data stays on the device.": "दुकानाचो डेटा साधनाचेर उरता."
+    "The shop data stays on the device.": "दुकानाचो डेटा साधनाचेर उरता.",
+    "Rs 9,900 one time": "एक फावट 9,900 रुपया",
+    "Rs 11,500 per year": "वर्साक 11,500 रुपया मेळटात",
+    "Rs 29,900 per year": "वर्साक 29,900 रुपया मेळटात"
   }
 }

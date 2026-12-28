@@ -924,9 +924,9 @@
     "Plans": "Paket",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Pro Offline, Cloud Pro, dan Tim Cloud",
     "Free": "Gratis",
-    "Rs 10,000 one time": "Rp 10.000 satu kali",
-    "Rs 10,000 per year": "Rp 10.000 per tahun",
-    "Rs 30,000 per year": "Rp 30.000 per tahun",
+    "Rs 10,000 one time": "Rs 9.900 satu kali",
+    "Rs 10,000 per year": "Rs 11.500 per tahun",
+    "Rs 30,000 per year": "Rs 29.900 per tahun",
     "Up to 100 products": "Hingga 100 produk",
     "Unlimited sales": "Penjualan tanpa batas",
     "Backup to a file or your Drive": "Cadangkan ke file atau Drive Anda",
@@ -2610,6 +2610,9 @@
     "Ask the shop owner to sign out one of these devices.": "Minta pemilik toko untuk mengeluarkan salah satu perangkat ini.",
     "Sign out on this device": "Keluar di perangkat ini",
     "This device was signed out from another device. Your shop data is still here.": "Perangkat ini dikeluarkan dari perangkat lain. Data toko Anda masih ada di sini.",
-    "The shop data stays on the device.": "Data toko tetap ada di perangkat."
+    "The shop data stays on the device.": "Data toko tetap ada di perangkat.",
+    "Rs 9,900 one time": "Rs 9.900 satu kali",
+    "Rs 11,500 per year": "Rs 11.500 per tahun",
+    "Rs 29,900 per year": "Rs 29.900 per tahun"
   }
 }

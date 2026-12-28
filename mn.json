@@ -924,9 +924,9 @@
     "Plans": "Төлөвлөгөө",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Үнэгүй, офлайн Pro, Cloud Pro болон Cloud Team",
     "Free": "Үнэгүй",
-    "Rs 10,000 one time": "Нэг удаа 10,000 рубль",
-    "Rs 10,000 per year": "Жилд 10,000 рубль",
-    "Rs 30,000 per year": "Жилд 30,000 рупий",
+    "Rs 10,000 one time": "Нэг удаа 9,900 рупи",
+    "Rs 10,000 per year": "Жилд 11,500 рупи",
+    "Rs 30,000 per year": "Жилд 29,900 рупи",
     "Up to 100 products": "100 хүртэлх бүтээгдэхүүн",
     "Unlimited sales": "Хязгааргүй борлуулалт",
     "Backup to a file or your Drive": "Файл эсвэл өөрийн Драйв руу нөөцлөөрэй",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Дэлгүүрийн эзнээс эдгээр төхөөрөмжийн нэгээс гарахыг хүснэ үү.",
     "Sign out on this device": "Энэ төхөөрөмжөөс гарах",
     "This device was signed out from another device. Your shop data is still here.": "Энэ төхөөрөмжийг өөр төхөөрөмжөөс гаргасан. Таны дэлгүүрийн мэдээлэл энд хэвээр байна.",
-    "The shop data stays on the device.": "Дэлгүүрийн мэдээлэл төхөөрөмж дээр үлдэнэ."
+    "The shop data stays on the device.": "Дэлгүүрийн мэдээлэл төхөөрөмж дээр үлдэнэ.",
+    "Rs 9,900 one time": "Нэг удаа 9,900 рупи",
+    "Rs 11,500 per year": "Жилд 11,500 рупи",
+    "Rs 29,900 per year": "Жилд 29,900 рупи"
   }
 }

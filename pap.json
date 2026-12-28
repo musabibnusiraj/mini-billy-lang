@@ -924,9 +924,9 @@
     "Plans": "Plannan",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro i Cloud Team",
     "Free": "Gratis",
-    "Rs 10,000 one time": "Rs 10.000 un biaha",
-    "Rs 10,000 per year": "Rs 10.000 pa aña",
-    "Rs 30,000 per year": "Rs 30.000 pa aña",
+    "Rs 10,000 one time": "Rs 9.900 un biaha",
+    "Rs 10,000 per year": "Rs 11.500 pa aña",
+    "Rs 30,000 per year": "Rs 29.900 pa aña",
     "Up to 100 products": "Te ku 100 produkto",
     "Unlimited sales": "Benta ilimitá",
     "Backup to a file or your Drive": "Backup na un archivo òf bo Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Pidi doño di e tienda pa sali pafó na un di e aparatonan aki.",
     "Sign out on this device": "Sali pafó riba e aparato aki",
     "This device was signed out from another device. Your shop data is still here.": "A sera e seshon di e aparato aki for di un otro aparato. E datonan di bo tienda ta aki ainda.",
-    "The shop data stays on the device.": "E datonan di e tienda ta keda riba e aparato."
+    "The shop data stays on the device.": "E datonan di e tienda ta keda riba e aparato.",
+    "Rs 9,900 one time": "Rs 9.900 un biaha",
+    "Rs 11,500 per year": "Rs 11.500 pa aña",
+    "Rs 29,900 per year": "Rs 29.900 pa aña"
   }
 }

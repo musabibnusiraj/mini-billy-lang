@@ -924,9 +924,9 @@
     "Plans": "Planer",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, Offline Pro, Cloud Pro och Cloud Team",
     "Free": "Gratis",
-    "Rs 10,000 one time": "10 000 Rs en gång",
-    "Rs 10,000 per year": "10 000 Rs per år",
-    "Rs 30,000 per year": "30 000 Rs per år",
+    "Rs 10,000 one time": "9 900 Rs en gång",
+    "Rs 10,000 per year": "11 500 Rs per år",
+    "Rs 30,000 per year": "29 900 Rs per år",
     "Up to 100 products": "Upp till 100 produkter",
     "Unlimited sales": "Obegränsad försäljning",
     "Backup to a file or your Drive": "Säkerhetskopiera till en fil eller din Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Be butiksägaren att logga ut en av de här enheterna.",
     "Sign out on this device": "Logga ut på den här enheten",
     "This device was signed out from another device. Your shop data is still here.": "Den här enheten loggades ut från en annan enhet. Dina butiksdata finns kvar här.",
-    "The shop data stays on the device.": "Butiksdata stannar på enheten."
+    "The shop data stays on the device.": "Butiksdata stannar på enheten.",
+    "Rs 9,900 one time": "9 900 Rs en gång",
+    "Rs 11,500 per year": "11 500 Rs per år",
+    "Rs 29,900 per year": "29 900 Rs per år"
   }
 }

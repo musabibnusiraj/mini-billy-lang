@@ -924,9 +924,9 @@
     "Plans": "Ki jingthmu",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Laitluid, Pro ba khlem internet, Pro lyer bad ka kynhun lyer",
     "Free": "Laitluid",
-    "Rs 10,000 one time": "10,000 tyngka shisien",
-    "Rs 10,000 per year": "10,000 tyngka shisnem .",
-    "Rs 30,000 per year": "30,000 tyngka shisnem .",
+    "Rs 10,000 one time": "9,900 tyngka shisien",
+    "Rs 10,000 per year": "11,500 tyngka shisnem .",
+    "Rs 30,000 per year": "29,900 tyngka shisnem .",
     "Up to 100 products": "Haduh 100 tylli ki mar .",
     "Unlimited sales": "Ka jingdie khlem pud",
     "Backup to a file or your Drive": "Backup ia ka file lane ka Drive jong ngi .",
@@ -1733,6 +1733,9 @@
     "Document scanning": "Ka scan dulir",
     "Laminating & binding": "Ka laminate bad binding",
     "Typing & design": "Ka type bad design",
-    "Phone top-ups": "Ka recharge phone"
+    "Phone top-ups": "Ka recharge phone",
+    "Rs 9,900 one time": "9,900 tyngka shisien",
+    "Rs 11,500 per year": "11,500 tyngka shisnem .",
+    "Rs 29,900 per year": "29,900 tyngka shisnem ."
   }
 }

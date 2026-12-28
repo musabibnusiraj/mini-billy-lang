@@ -924,9 +924,9 @@
     "Plans": "Planne",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratis, vanlyn Pro, Wolk Pro en Wolkspan",
     "Free": "Gratis",
-    "Rs 10,000 one time": "Rs 10 000 een keer",
-    "Rs 10,000 per year": "Rs 10 000 per jaar",
-    "Rs 30,000 per year": "Rs 30 000 per jaar",
+    "Rs 10,000 one time": "Rs 9 900 een keer",
+    "Rs 10,000 per year": "Rs 11 500 per jaar",
+    "Rs 30,000 per year": "Rs 29 900 per jaar",
     "Up to 100 products": "Tot 100 produkte",
     "Unlimited sales": "Onbeperkte verkope",
     "Backup to a file or your Drive": "Rugsteun na 'n lêer of jou Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Vra die winkeleienaar om een van hierdie toestelle af te meld.",
     "Sign out on this device": "Meld af op hierdie toestel",
     "This device was signed out from another device. Your shop data is still here.": "Hierdie toestel is vanaf 'n ander toestel afgemeld. Jou winkeldata is steeds hier.",
-    "The shop data stays on the device.": "Die winkeldata bly op die toestel."
+    "The shop data stays on the device.": "Die winkeldata bly op die toestel.",
+    "Rs 9,900 one time": "Rs 9 900 een keer",
+    "Rs 11,500 per year": "Rs 11 500 per jaar",
+    "Rs 29,900 per year": "Rs 29 900 per jaar"
   }
 }

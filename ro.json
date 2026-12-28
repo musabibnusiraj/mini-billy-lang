@@ -924,9 +924,9 @@
     "Plans": "Planuri",
     "Free, Offline Pro, Cloud Pro and Cloud Team": "Gratuit, Offline Pro, Cloud Pro și Cloud Team",
     "Free": "Gratuit",
-    "Rs 10,000 one time": "10.000 Rs o dată",
-    "Rs 10,000 per year": "10.000 Rs pe an",
-    "Rs 30,000 per year": "30.000 Rs pe an",
+    "Rs 10,000 one time": "9.900 Rs o dată",
+    "Rs 10,000 per year": "11.500 Rs pe an",
+    "Rs 30,000 per year": "29.900 Rs pe an",
     "Up to 100 products": "Până la 100 de produse",
     "Unlimited sales": "Vânzări nelimitate",
     "Backup to a file or your Drive": "Faceți backup într-un fișier sau pe Drive",
@@ -1996,6 +1996,9 @@
     "Ask the shop owner to sign out one of these devices.": "Rugați proprietarul magazinului să deconecteze unul dintre aceste dispozitive.",
     "Sign out on this device": "Deconectare pe acest dispozitiv",
     "This device was signed out from another device. Your shop data is still here.": "Acest dispozitiv a fost deconectat de pe alt dispozitiv. Datele magazinului dvs. sunt încă aici.",
-    "The shop data stays on the device.": "Datele magazinului rămân pe dispozitiv."
+    "The shop data stays on the device.": "Datele magazinului rămân pe dispozitiv.",
+    "Rs 9,900 one time": "9.900 Rs o dată",
+    "Rs 11,500 per year": "11.500 Rs pe an",
+    "Rs 29,900 per year": "29.900 Rs pe an"
   }
 }
