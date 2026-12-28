@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN সরানো হয়েছে। সেটিংস › PIN ও লক থেকে নতুন একটি সেট করুন।",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "দোকানের নামের পাশে ধীরে জ্বলা-নেভা সবুজ বিন্দু মানে ক্যাশিয়ার মোড চালু আছে।",
     "Anyone using this device gets full access.": "এই ডিভাইস যে ব্যবহার করবে, সে সম্পূর্ণ অ্যাক্সেস পাবে।",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "পণ্য যোগ করতে ও বিক্রি করতে আপনার ইমেইল দিয়ে সাইন ইন করুন। এটি বিনামূল্যে; ফ্রি ট্রায়ালে {p}টি পণ্য ও {s}টি বিক্রি আছে।",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "পণ্য যোগ করতে ও বিক্রি করতে আপনার ইমেইল দিয়ে সাইন ইন করুন। এটি বিনামূল্যে; Free Trial-এ {p}টি পণ্য ও {s}টি বিক্রি আছে।",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "দশমিক ঘর বদলালে বর্তমান অঙ্কগুলো বদলে যাবে। এই মুদ্রার জন্য একটি নতুন দোকান তৈরি করুন।",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "উপরে ক্যাশিয়ার মোড বেছে নিন। কর্মীরা বিক্রি করতে পারবে, কিন্তু খরচ, লাভ, স্টক ও সেটিংসের জন্য আপনার PIN লাগবে। কর্মীরা আর কী করতে পারবে তা সেটিংস › PIN ও লক থেকে বেছে নিন। রিকভারি কোডটি লিখে রাখুন।",
     "You can change it later in Settings.": "পরে সেটিংস থেকে এটি বদলাতে পারবেন।",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "শুধু ১টি ডিভাইসের জন্য। এই ডিভাইস বদলালে বা হারালে একই ইমেইল হলেও আবার কিনতে হবে।",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "আপনার প্ল্যান অন্য ডিভাইসে ব্যবহৃত হচ্ছে এবং এটি শুধু ১টি ডিভাইসে চলে। এই ডিভাইসে ব্যবহার করতে আমাদের সাথে যোগাযোগ করুন।",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "আপনার প্ল্যান শুধু এই ডিভাইসে চলে। সাইন আউট করার পরে ব্যবহার করতে এই ডিভাইসেই আবার সাইন ইন করুন।",
-    "Run your shop on a big screen too. Contact us to know more.": "আপনার দোকান বড় স্ক্রিনেও চালান। আরও জানতে আমাদের সাথে যোগাযোগ করুন।"
+    "Run your shop on a big screen too. Contact us to know more.": "আপনার দোকান বড় স্ক্রিনেও চালান। আরও জানতে আমাদের সাথে যোগাযোগ করুন।",
+    "USB printer": "USB প্রিন্টার",
+    "Bluetooth printer": "Bluetooth প্রিন্টার",
+    "This browser cannot use the printer. Use Chrome or Edge.": "এই ব্রাউজার প্রিন্টারটি ব্যবহার করতে পারে না। Chrome বা Edge ব্যবহার করুন।",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "ব্রাউজার প্রিন্টিং এই ডিভাইসের সব প্রিন্টারের সঙ্গে কাজ করে। ব্রাউজার নিজে নেটওয়ার্ক প্রিন্টারে পৌঁছাতে পারে না।",
+    "The till is installed on this device. It also opens without internet.": "বিক্রয় স্ক্রিন এই ডিভাইসে ইনস্টল করা আছে। এটি ইন্টারনেট ছাড়াও খোলে।",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "এই ডিভাইসে বিক্রয় স্ক্রিন ইনস্টল করুন: এটি নিজের উইন্ডো ও আইকন পাবে, আর ইন্টারনেট ছাড়াও খুলবে।",
+    "Install the app": "অ্যাপ ইনস্টল করুন",
+    "Open the browser's menu and choose Install app or Add to home screen.": "ব্রাউজারের মেনু খুলে ‘অ্যাপ ইনস্টল করুন’ বা ‘হোম স্ক্রিনে যোগ করুন’ বেছে নিন।",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "ব্রাউজার নেটওয়ার্ক প্রিন্টারে পৌঁছাতে পারে না। ব্রাউজার প্রিন্টিং, অথবা USB বা Bluetooth প্রিন্টার ব্যবহার করুন।",
+    "The printer did not accept the receipt": "প্রিন্টার রসিদটি গ্রহণ করেনি",
+    "The USB printer is not connected": "USB প্রিন্টার সংযুক্ত নেই",
+    "This USB device is not a receipt printer": "এই USB ডিভাইসটি রসিদ প্রিন্টার নয়"
   }
 }

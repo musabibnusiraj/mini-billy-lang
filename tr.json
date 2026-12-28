@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN kaldırıldı. Ayarlar › PIN ve kilit bölümünden yenisini belirleyin.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Mağaza adının yanında yavaşça yanıp sönen yeşil nokta, kasiyer modunun açık olduğunu gösterir.",
     "Anyone using this device gets full access.": "Bu cihazı kullanan herkes tam erişim elde eder.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ürün eklemek ve satış yapmak için e-postanızla giriş yapın. Ücretsizdir; Ücretsiz Deneme {p} ürün ve {s} satış içerir.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ürün eklemek ve satış yapmak için e-postanızla giriş yapın. Ücretsizdir; Free Trial {p} ürün ve {s} satış içerir.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Ondalık basamakları değiştirmek mevcut tutarları değiştirir. Bu para birimi için yeni bir mağaza oluşturun.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Üstten Kasiyer modunu seçin. Personel satış yapabilir, ancak maliyetler, kâr, stok ve ayarlar için PIN'iniz gerekir. Personelin başka neler yapabileceğini Ayarlar › PIN ve kilit bölümünde seçersiniz. Kurtarma kodunu yazın.",
     "You can change it later in Settings.": "Daha sonra Ayarlar'dan değiştirebilirsiniz.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Yalnızca 1 cihaz için. Bu cihazı değiştirir veya kaybederseniz, aynı e-posta ile bile yeniden satın almanız gerekir.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Planınız başka bir cihazda kullanılıyor ve yalnızca 1 cihazda çalışır. Burada kullanmak için bize ulaşın.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Planınız yalnızca bu cihazda çalışır. Çıkış yaptıktan sonra kullanmak için bu cihazda yeniden giriş yapın.",
-    "Run your shop on a big screen too. Contact us to know more.": "Mağazanızı büyük ekranda da yönetin. Daha fazla bilgi için bize ulaşın."
+    "Run your shop on a big screen too. Contact us to know more.": "Mağazanızı büyük ekranda da yönetin. Daha fazla bilgi için bize ulaşın.",
+    "USB printer": "USB yazıcı",
+    "Bluetooth printer": "Bluetooth yazıcı",
+    "This browser cannot use the printer. Use Chrome or Edge.": "Bu tarayıcı yazıcıyı kullanamıyor. Chrome veya Edge kullanın.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "Tarayıcıdan yazdırma bu cihazın tüm yazıcılarıyla çalışır. Tarayıcı ağ yazıcılarına kendisi ulaşamaz.",
+    "The till is installed on this device. It also opens without internet.": "Kasa bu cihazda yüklü. İnternet olmadan da açılır.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "Kasayı bu cihaza yükleyin: kendi penceresi ve simgesi olur, internet olmadan da açılır.",
+    "Install the app": "Uygulamayı yükle",
+    "Open the browser's menu and choose Install app or Add to home screen.": "Tarayıcının menüsünü açıp Uygulamayı yükle’yi veya Ana ekrana ekle’yi seçin.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Tarayıcı ağ yazıcılarına ulaşamaz. Tarayıcıdan yazdırmayı ya da bir USB veya Bluetooth yazıcı kullanın.",
+    "The printer did not accept the receipt": "Yazıcı fişi kabul etmedi",
+    "The USB printer is not connected": "USB yazıcı bağlı değil",
+    "This USB device is not a receipt printer": "Bu USB cihazı bir fiş yazıcısı değil"
   }
 }

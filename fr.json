@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN supprimé. Définissez-en un nouveau dans Réglages › PIN et verrouillage.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Un point vert qui clignote lentement à côté du nom de la boutique indique que le mode caissier est activé.",
     "Anyone using this device gets full access.": "Toute personne utilisant cet appareil aura un accès complet.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Connectez-vous avec votre e-mail pour ajouter des produits et vendre. C'est gratuit ; l'essai gratuit comprend {p} produits et {s} ventes.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Connectez-vous avec votre e-mail pour ajouter des produits et vendre. C'est gratuit ; Free Trial comprend {p} produits et {s} ventes.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Changer le nombre de décimales modifierait les montants existants. Créez une nouvelle boutique pour cette devise.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Choisissez Mode caissier en haut. Le personnel peut vendre, mais les coûts, le bénéfice, le stock et les réglages demandent votre PIN. Dans Réglages › PIN et verrouillage, vous choisissez ce que le personnel peut faire d'autre. Notez le code de récupération.",
     "You can change it later in Settings.": "Vous pourrez la changer plus tard dans Réglages.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Pour 1 seul appareil. Si vous changez ou perdez cet appareil, vous devrez racheter, même avec le même e-mail.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Votre forfait est utilisé sur un autre appareil et ne fonctionne que sur 1 appareil. Pour l’utiliser ici, contactez-nous.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Votre forfait ne fonctionne que sur cet appareil. Après vous être déconnecté, reconnectez-vous sur cet appareil pour l’utiliser.",
-    "Run your shop on a big screen too. Contact us to know more.": "Gérez aussi votre boutique sur grand écran. Contactez-nous pour en savoir plus."
+    "Run your shop on a big screen too. Contact us to know more.": "Gérez aussi votre boutique sur grand écran. Contactez-nous pour en savoir plus.",
+    "USB printer": "Imprimante USB",
+    "Bluetooth printer": "Imprimante Bluetooth",
+    "This browser cannot use the printer. Use Chrome or Edge.": "Ce navigateur ne peut pas utiliser l’imprimante. Utilisez Chrome ou Edge.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "L’impression du navigateur fonctionne avec toutes les imprimantes de cet appareil. Un navigateur ne peut pas atteindre lui-même les imprimantes réseau.",
+    "The till is installed on this device. It also opens without internet.": "La caisse est installée sur cet appareil. Elle s’ouvre aussi sans internet.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "Installez la caisse sur cet appareil : elle aura sa propre fenêtre et son icône, et s’ouvrira aussi sans internet.",
+    "Install the app": "Installer l’application",
+    "Open the browser's menu and choose Install app or Add to home screen.": "Ouvrez le menu du navigateur et choisissez Installer l’application ou Ajouter à l’écran d’accueil.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Un navigateur ne peut pas atteindre les imprimantes réseau. Utilisez l’impression du navigateur, ou une imprimante USB ou Bluetooth.",
+    "The printer did not accept the receipt": "L’imprimante n’a pas accepté le reçu",
+    "The USB printer is not connected": "L’imprimante USB n’est pas connectée",
+    "This USB device is not a receipt printer": "Cet appareil USB n’est pas une imprimante de reçus"
   }
 }

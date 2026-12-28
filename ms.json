@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN dibuang. Tetapkan yang baharu di Tetapan › PIN dan kunci.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Titik hijau yang berkelip perlahan di sebelah nama kedai bermaksud mod juruwang dihidupkan.",
     "Anyone using this device gets full access.": "Sesiapa yang menggunakan peranti ini mendapat akses penuh.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Log masuk dengan e-mel anda untuk menambah produk dan menjual. Ia percuma; Percubaan Percuma merangkumi {p} produk dan {s} jualan.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Log masuk dengan e-mel anda untuk menambah produk dan menjual. Ia percuma; Free Trial merangkumi {p} produk dan {s} jualan.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Menukar tempat perpuluhan akan mengubah jumlah sedia ada. Cipta kedai baharu untuk mata wang ini.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Pilih Mod juruwang di atas. Kakitangan boleh menjual, tetapi kos, untung, stok dan tetapan memerlukan PIN anda. Di Tetapan › PIN dan kunci anda memilih perkara lain yang boleh dilakukan kakitangan. Catat kod pemulihan.",
     "You can change it later in Settings.": "Anda boleh menukarnya kemudian di Tetapan.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Untuk 1 peranti sahaja. Jika anda menukar atau kehilangan peranti ini, anda perlu membeli semula, walaupun dengan e-mel yang sama.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Pelan anda digunakan pada peranti lain dan hanya berfungsi pada 1 peranti. Untuk menggunakannya di sini, hubungi kami.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Pelan anda hanya berfungsi pada peranti ini. Selepas log keluar, log masuk semula pada peranti ini untuk menggunakannya.",
-    "Run your shop on a big screen too. Contact us to know more.": "Kendalikan kedai anda pada skrin besar juga. Hubungi kami untuk mengetahui lebih lanjut."
+    "Run your shop on a big screen too. Contact us to know more.": "Kendalikan kedai anda pada skrin besar juga. Hubungi kami untuk mengetahui lebih lanjut.",
+    "USB printer": "Pencetak USB",
+    "Bluetooth printer": "Pencetak Bluetooth",
+    "This browser cannot use the printer. Use Chrome or Edge.": "Pelayar ini tidak dapat menggunakan pencetak. Gunakan Chrome atau Edge.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "Cetakan pelayar berfungsi dengan semua pencetak peranti ini. Pelayar tidak dapat mencapai pencetak rangkaian sendiri.",
+    "The till is installed on this device. It also opens without internet.": "Kaunter jualan dipasang pada peranti ini. Ia juga terbuka tanpa internet.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "Pasang kaunter jualan pada peranti ini: ia mendapat tetingkap dan ikon sendiri, dan juga terbuka tanpa internet.",
+    "Install the app": "Pasang aplikasi",
+    "Open the browser's menu and choose Install app or Add to home screen.": "Buka menu pelayar dan pilih Pasang aplikasi atau Tambah ke skrin utama.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Pelayar tidak dapat mencapai pencetak rangkaian. Gunakan cetakan pelayar, atau pencetak USB atau Bluetooth.",
+    "The printer did not accept the receipt": "Pencetak tidak menerima resit",
+    "The USB printer is not connected": "Pencetak USB tidak disambungkan",
+    "This USB device is not a receipt printer": "Peranti USB ini bukan pencetak resit"
   }
 }

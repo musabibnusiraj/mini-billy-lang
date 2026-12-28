@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN dihapus. Atur yang baru di Pengaturan › PIN dan kunci.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Titik hijau yang berkedip pelan di samping nama toko berarti mode kasir aktif.",
     "Anyone using this device gets full access.": "Siapa pun yang memakai perangkat ini mendapat akses penuh.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Masuk dengan email Anda untuk menambah produk dan berjualan. Gratis; Uji Coba Gratis mencakup {p} produk dan {s} penjualan.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Masuk dengan email Anda untuk menambah produk dan berjualan. Gratis; Free Trial mencakup {p} produk dan {s} penjualan.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Mengubah jumlah desimal akan mengubah nilai yang sudah ada. Buat toko baru untuk mata uang ini.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Pilih Mode kasir di atas. Staf bisa berjualan, tetapi biaya, laba, stok, dan pengaturan memerlukan PIN Anda. Di Pengaturan › PIN dan kunci Anda memilih apa lagi yang boleh dilakukan staf. Catat kode pemulihan.",
     "You can change it later in Settings.": "Anda bisa mengubahnya nanti di Pengaturan.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Hanya untuk 1 perangkat. Jika Anda mengganti atau kehilangan perangkat ini, Anda harus membeli lagi, meskipun dengan email yang sama.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Paket Anda digunakan di perangkat lain dan hanya berfungsi di 1 perangkat. Untuk menggunakannya di sini, hubungi kami.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Paket Anda hanya berfungsi di perangkat ini. Setelah keluar, masuk lagi di perangkat ini untuk menggunakannya.",
-    "Run your shop on a big screen too. Contact us to know more.": "Jalankan toko Anda di layar besar juga. Hubungi kami untuk tahu lebih lanjut."
+    "Run your shop on a big screen too. Contact us to know more.": "Jalankan toko Anda di layar besar juga. Hubungi kami untuk tahu lebih lanjut.",
+    "USB printer": "Printer USB",
+    "Bluetooth printer": "Printer Bluetooth",
+    "This browser cannot use the printer. Use Chrome or Edge.": "Browser ini tidak dapat memakai printer. Gunakan Chrome atau Edge.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "Pencetakan browser bekerja dengan semua printer di perangkat ini. Browser tidak dapat menjangkau printer jaringan sendiri.",
+    "The till is installed on this device. It also opens without internet.": "Kasir terpasang di perangkat ini. Kasir juga terbuka tanpa internet.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "Pasang kasir di perangkat ini: kasir punya jendela dan ikon sendiri, dan juga terbuka tanpa internet.",
+    "Install the app": "Pasang aplikasi",
+    "Open the browser's menu and choose Install app or Add to home screen.": "Buka menu browser, lalu pilih Instal aplikasi atau Tambahkan ke layar utama.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Browser tidak dapat menjangkau printer jaringan. Gunakan pencetakan browser, atau printer USB atau Bluetooth.",
+    "The printer did not accept the receipt": "Printer tidak menerima struk",
+    "The USB printer is not connected": "Printer USB tidak terhubung",
+    "This USB device is not a receipt printer": "Perangkat USB ini bukan printer struk"
   }
 }

@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN imeondolewa. Weka mpya katika Mipangilio › PIN na kufunga.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Nukta ya kijani inayowaka polepole kando ya jina la duka inamaanisha hali ya keshia imewashwa.",
     "Anyone using this device gets full access.": "Yeyote anayetumia kifaa hiki atapata ufikiaji kamili.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ingia kwa barua pepe yako ili kuongeza bidhaa na kuuza. Ni bure; Jaribio la Bure lina bidhaa {p} na mauzo {s}.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Ingia kwa barua pepe yako ili kuongeza bidhaa na kuuza. Ni bure; Free Trial lina bidhaa {p} na mauzo {s}.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Kubadilisha nafasi za desimali kutabadilisha kiasi kilichopo. Unda duka jipya kwa sarafu hii.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Chagua Hali ya keshia juu. Wafanyakazi wanaweza kuuza, lakini gharama, faida, bidhaa zilizopo na mipangilio vinahitaji PIN yako. Katika Mipangilio › PIN na kufunga unachagua mengine wanayoweza kufanya wafanyakazi. Andika msimbo wa urejeshaji.",
     "You can change it later in Settings.": "Unaweza kuibadilisha baadaye katika Mipangilio.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Kwa kifaa 1 tu. Ukibadilisha au kupoteza kifaa hiki, utahitaji kununua tena, hata kwa barua pepe ileile.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Mpango wako unatumika kwenye kifaa kingine na hufanya kazi kwenye kifaa 1 tu. Ili kuutumia hapa, wasiliana nasi.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Mpango wako hufanya kazi kwenye kifaa hiki tu. Baada ya kutoka, ingia tena kwenye kifaa hiki ili kuutumia.",
-    "Run your shop on a big screen too. Contact us to know more.": "Endesha duka lako kwenye skrini kubwa pia. Wasiliana nasi kujua zaidi."
+    "Run your shop on a big screen too. Contact us to know more.": "Endesha duka lako kwenye skrini kubwa pia. Wasiliana nasi kujua zaidi.",
+    "USB printer": "Printa ya USB",
+    "Bluetooth printer": "Printa ya Bluetooth",
+    "This browser cannot use the printer. Use Chrome or Edge.": "Kivinjari hiki hakiwezi kutumia printa. Tumia Chrome au Edge.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "Uchapishaji wa kivinjari hufanya kazi na printa zote za kifaa hiki. Kivinjari chenyewe hakiwezi kufikia printa za mtandao.",
+    "The till is installed on this device. It also opens without internet.": "Skrini ya mauzo imesakinishwa kwenye kifaa hiki. Pia hufunguka bila intaneti.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "Sakinisha skrini ya mauzo kwenye kifaa hiki: itapata dirisha na ikoni yake, na pia itafunguka bila intaneti.",
+    "Install the app": "Sakinisha programu",
+    "Open the browser's menu and choose Install app or Add to home screen.": "Fungua menyu ya kivinjari kisha uchague Sakinisha programu au Ongeza kwenye skrini ya kwanza.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "Kivinjari hakiwezi kufikia printa za mtandao. Tumia uchapishaji wa kivinjari, au printa ya USB au Bluetooth.",
+    "The printer did not accept the receipt": "Printa haikukubali risiti",
+    "The USB printer is not connected": "Printa ya USB haijaunganishwa",
+    "This USB device is not a receipt printer": "Kifaa hiki cha USB si printa ya risiti"
   }
 }

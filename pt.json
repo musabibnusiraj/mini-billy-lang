@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN removido. Defina um novo em Configurações › PINs e bloqueio.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "Um ponto verde que pisca lentamente ao lado do nome da loja indica que o modo caixa está ligado.",
     "Anyone using this device gets full access.": "Qualquer pessoa que use este dispositivo terá acesso total.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Entre com o seu e-mail para adicionar produtos e vender. É grátis; o teste grátis inclui {p} produtos e {s} vendas.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "Entre com o seu e-mail para adicionar produtos e vender. É grátis; o Free Trial inclui {p} produtos e {s} vendas.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "Mudar as casas decimais alteraria os valores existentes. Crie uma nova loja para esta moeda.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "Escolha Modo caixa no topo. A equipe pode vender, mas custos, lucro, estoque e configurações precisam do seu PIN. Em Configurações › PINs e bloqueio você escolhe o que mais a equipe pode fazer. Anote o código de recuperação.",
     "You can change it later in Settings.": "Você pode mudar isso depois em Configurações.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "Apenas para 1 dispositivo. Se você trocar ou perder este dispositivo, precisará comprar novamente, mesmo com o mesmo e-mail.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "Seu plano está em uso em outro dispositivo e só funciona em 1 dispositivo. Para usá-lo aqui, fale conosco.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "Seu plano só funciona neste dispositivo. Depois de sair, entre novamente neste dispositivo para usá-lo.",
-    "Run your shop on a big screen too. Contact us to know more.": "Gerencie sua loja também em uma tela grande. Fale conosco para saber mais."
+    "Run your shop on a big screen too. Contact us to know more.": "Gerencie sua loja também em uma tela grande. Fale conosco para saber mais.",
+    "USB printer": "Impressora USB",
+    "Bluetooth printer": "Impressora Bluetooth",
+    "This browser cannot use the printer. Use Chrome or Edge.": "Este navegador não consegue usar a impressora. Use o Chrome ou o Edge.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "A impressão do navegador funciona com todas as impressoras deste aparelho. O navegador não alcança sozinho as impressoras de rede.",
+    "The till is installed on this device. It also opens without internet.": "O caixa está instalado neste aparelho. Ele também abre sem internet.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "Instale o caixa neste aparelho: ele ganha janela e ícone próprios e também abre sem internet.",
+    "Install the app": "Instalar o app",
+    "Open the browser's menu and choose Install app or Add to home screen.": "Abra o menu do navegador e escolha Instalar app ou Adicionar à tela inicial.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "O navegador não alcança impressoras de rede. Use a impressão do navegador, ou uma impressora USB ou Bluetooth.",
+    "The printer did not accept the receipt": "A impressora não aceitou o recibo",
+    "The USB printer is not connected": "A impressora USB não está conectada",
+    "This USB device is not a receipt printer": "Este dispositivo USB não é uma impressora de recibos"
   }
 }

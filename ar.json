@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "تمت إزالة رمز PIN. عيّن رمزًا جديدًا من الإعدادات › رموز PIN والقفل.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "النقطة الخضراء التي تومض ببطء بجانب اسم المتجر تعني أن وضع الكاشير قيد التشغيل.",
     "Anyone using this device gets full access.": "سيحصل أي شخص يستخدم هذا الجهاز على وصول كامل.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "سجّل الدخول ببريدك الإلكتروني لإضافة المنتجات والبيع. هذا مجاني؛ تشمل النسخة التجريبية المجانية {p} منتجًا و{s} عملية بيع.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "سجّل الدخول ببريدك الإلكتروني لإضافة المنتجات والبيع. هذا مجاني؛ تشمل Free Trial {p} منتجًا و{s} عملية بيع.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "تغيير عدد المنازل العشرية سيغيّر المبالغ الحالية. أنشئ متجرًا جديدًا لهذه العملة.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "اختر وضع الكاشير من الأعلى. يمكن للموظفين البيع، لكن التكاليف والأرباح والمخزون والإعدادات تحتاج إلى رمز PIN الخاص بك. من الإعدادات › رموز PIN والقفل تختار ما يمكن للموظفين فعله أيضًا. اكتب رمز الاسترداد واحتفظ به.",
     "You can change it later in Settings.": "يمكنك تغييرها لاحقًا من الإعدادات.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "لجهاز واحد فقط. إذا غيّرت هذا الجهاز أو فقدته، فعليك الشراء من جديد، حتى بالبريد الإلكتروني نفسه.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "خطتك مستخدمة على جهاز آخر وتعمل على جهاز واحد فقط. لاستخدامها على هذا الجهاز، تواصل معنا.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "تعمل خطتك على هذا الجهاز فقط. بعد تسجيل الخروج، سجّل الدخول مرة أخرى على هذا الجهاز لاستخدامها.",
-    "Run your shop on a big screen too. Contact us to know more.": "أدِر متجرك على شاشة كبيرة أيضًا. تواصل معنا لمعرفة المزيد."
+    "Run your shop on a big screen too. Contact us to know more.": "أدِر متجرك على شاشة كبيرة أيضًا. تواصل معنا لمعرفة المزيد.",
+    "USB printer": "طابعة USB",
+    "Bluetooth printer": "طابعة Bluetooth",
+    "This browser cannot use the printer. Use Chrome or Edge.": "لا يستطيع هذا المتصفح استخدام الطابعة. استخدم Chrome أو Edge.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "تعمل الطباعة من المتصفح مع كل طابعات هذا الجهاز. لا يستطيع المتصفح الوصول إلى طابعات الشبكة مباشرة.",
+    "The till is installed on this device. It also opens without internet.": "نظام البيع مثبت على هذا الجهاز، ويفتح أيضًا دون إنترنت.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "ثبّت نظام البيع على هذا الجهاز: يحصل على نافذة وأيقونة خاصتين به، ويفتح أيضًا دون إنترنت.",
+    "Install the app": "تثبيت التطبيق",
+    "Open the browser's menu and choose Install app or Add to home screen.": "افتح قائمة المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "لا يستطيع المتصفح الوصول إلى طابعات الشبكة. استخدم الطباعة من المتصفح، أو طابعة USB أو Bluetooth.",
+    "The printer did not accept the receipt": "لم تقبل الطابعة الإيصال",
+    "The USB printer is not connected": "طابعة USB غير متصلة",
+    "This USB device is not a receipt printer": "جهاز USB هذا ليس طابعة إيصالات"
   }
 }

@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN 已移除。请在“设置 › PIN 与锁定”中设置新的 PIN。",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "店铺名称旁缓慢闪烁的绿点表示收银员模式已开启。",
     "Anyone using this device gets full access.": "任何使用此设备的人都将获得完全访问权限。",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "使用您的电子邮箱登录即可添加商品和销售。免费；免费试用包含 {p} 个商品和 {s} 笔销售。",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "使用您的电子邮箱登录即可添加商品和销售。免费；Free Trial 包含 {p} 个商品和 {s} 笔销售。",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "更改小数位数会改变现有金额。请为此货币创建新店铺。",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "在顶部选择“收银员模式”。员工可以销售，但成本、利润、库存和设置需要您的 PIN。在“设置 › PIN 与锁定”中选择员工还能做什么。请记下恢复代码。",
     "You can change it later in Settings.": "您以后可以在“设置”中更改。",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "仅限 1 台设备。如果您更换或丢失此设备,即使使用同一邮箱也需要重新购买。",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "您的套餐正在另一台设备上使用,且只能在 1 台设备上使用。如需在此使用,请联系我们。",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "您的套餐只能在此设备上使用。退出登录后,请在此设备上重新登录以继续使用。",
-    "Run your shop on a big screen too. Contact us to know more.": "在大屏幕上也能经营您的店铺。联系我们了解更多。"
+    "Run your shop on a big screen too. Contact us to know more.": "在大屏幕上也能经营您的店铺。联系我们了解更多。",
+    "USB printer": "USB 打印机",
+    "Bluetooth printer": "蓝牙打印机",
+    "This browser cannot use the printer. Use Chrome or Edge.": "此浏览器无法使用打印机。请使用 Chrome 或 Edge。",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "浏览器打印适用于此设备的所有打印机。浏览器本身无法连接网络打印机。",
+    "The till is installed on this device. It also opens without internet.": "收银台已安装在此设备上，没有网络也能打开。",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "将收银台安装到此设备：它会有自己的窗口和图标，没有网络也能打开。",
+    "Install the app": "安装应用",
+    "Open the browser's menu and choose Install app or Add to home screen.": "打开浏览器菜单，选择“安装应用”或“添加到主屏幕”。",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "浏览器无法连接网络打印机。请使用浏览器打印，或使用 USB 或蓝牙打印机。",
+    "The printer did not accept the receipt": "打印机没有接受小票",
+    "The USB printer is not connected": "USB 打印机未连接",
+    "This USB device is not a receipt printer": "此 USB 设备不是小票打印机"
   }
 }

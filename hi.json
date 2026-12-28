@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN हटा दिया गया। सेटिंग्स › PIN और लॉक में नया सेट करें।",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "दुकान के नाम के पास धीरे-धीरे टिमटिमाता हरा बिंदु बताता है कि कैशियर मोड चालू है।",
     "Anyone using this device gets full access.": "इस डिवाइस का उपयोग करने वाले किसी भी व्यक्ति को पूरी पहुँच मिलेगी।",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "उत्पाद जोड़ने और बेचने के लिए अपने ईमेल से साइन इन करें। यह मुफ़्त है; मुफ़्त ट्रायल में {p} उत्पाद और {s} बिक्री शामिल हैं।",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "उत्पाद जोड़ने और बेचने के लिए अपने ईमेल से साइन इन करें। यह मुफ़्त है; Free Trial में {p} उत्पाद और {s} बिक्री शामिल हैं।",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "दशमलव स्थान बदलने से मौजूदा राशियाँ बदल जाएँगी। इस मुद्रा के लिए नई दुकान बनाएँ।",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "ऊपर कैशियर मोड चुनें। कर्मचारी बेच सकते हैं, लेकिन लागत, लाभ, स्टॉक और सेटिंग्स के लिए आपका PIN चाहिए। कर्मचारी और क्या कर सकते हैं, यह सेटिंग्स › PIN और लॉक में चुनें। रिकवरी कोड लिखकर रखें।",
     "You can change it later in Settings.": "इसे बाद में सेटिंग्स में बदल सकते हैं।",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "केवल 1 डिवाइस के लिए। यह डिवाइस बदलने या खोने पर, उसी ईमेल से भी दोबारा खरीदना होगा।",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "आपका प्लान दूसरे डिवाइस पर चल रहा है और केवल 1 डिवाइस पर काम करता है। इसे यहाँ इस्तेमाल करने के लिए हमसे संपर्क करें।",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "आपका प्लान केवल इसी डिवाइस पर काम करता है। साइन आउट करने के बाद, इसे इस्तेमाल करने के लिए इसी डिवाइस पर फिर से साइन इन करें।",
-    "Run your shop on a big screen too. Contact us to know more.": "अपनी दुकान बड़ी स्क्रीन पर भी चलाएँ। अधिक जानने के लिए हमसे संपर्क करें।"
+    "Run your shop on a big screen too. Contact us to know more.": "अपनी दुकान बड़ी स्क्रीन पर भी चलाएँ। अधिक जानने के लिए हमसे संपर्क करें।",
+    "USB printer": "USB प्रिंटर",
+    "Bluetooth printer": "Bluetooth प्रिंटर",
+    "This browser cannot use the printer. Use Chrome or Edge.": "यह ब्राउज़र प्रिंटर इस्तेमाल नहीं कर सकता। Chrome या Edge इस्तेमाल करें।",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "ब्राउज़र प्रिंटिंग इस डिवाइस के हर प्रिंटर के साथ काम करती है। ब्राउज़र खुद नेटवर्क प्रिंटर तक नहीं पहुँच सकता।",
+    "The till is installed on this device. It also opens without internet.": "बिक्री स्क्रीन इस डिवाइस पर इंस्टॉल है। यह इंटरनेट के बिना भी खुलती है।",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "बिक्री स्क्रीन को इस डिवाइस पर इंस्टॉल करें: इसे अपनी विंडो और आइकन मिलेगा, और यह इंटरनेट के बिना भी खुलेगी।",
+    "Install the app": "ऐप इंस्टॉल करें",
+    "Open the browser's menu and choose Install app or Add to home screen.": "ब्राउज़र का मेन्यू खोलें और ‘ऐप इंस्टॉल करें’ या ‘होम स्क्रीन पर जोड़ें’ चुनें।",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "ब्राउज़र नेटवर्क प्रिंटर तक नहीं पहुँच सकता। ब्राउज़र प्रिंटिंग, या USB या Bluetooth प्रिंटर इस्तेमाल करें।",
+    "The printer did not accept the receipt": "प्रिंटर ने रसीद स्वीकार नहीं की",
+    "The USB printer is not connected": "USB प्रिंटर जुड़ा नहीं है",
+    "This USB device is not a receipt printer": "यह USB डिवाइस रसीद प्रिंटर नहीं है"
   }
 }

@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN அகற்றப்பட்டது. அமைப்புகள் › PIN மற்றும் பூட்டு என்பதில் புதியதை அமைக்கவும்.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "கடைப் பெயருக்கு அருகில் மெதுவாக மின்னும் பச்சைப் புள்ளி, காசாளர் முறை இயக்கத்தில் உள்ளதைக் காட்டுகிறது.",
     "Anyone using this device gets full access.": "இந்தச் சாதனத்தைப் பயன்படுத்தும் எவரும் முழு அணுகலைப் பெறுவர்.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "பொருட்களைச் சேர்க்கவும் விற்கவும் உங்கள் மின்னஞ்சலால் உள்நுழையவும். இது இலவசம்; இலவசச் சோதனையில் {p} பொருட்களும் {s} விற்பனைகளும் அடங்கும்.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "பொருட்களைச் சேர்க்கவும் விற்கவும் உங்கள் மின்னஞ்சலால் உள்நுழையவும். இது இலவசம்; Free Trial-இல் {p} பொருட்களும் {s} விற்பனைகளும் அடங்கும்.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "தசம இடங்களை மாற்றினால் ஏற்கனவே உள்ள தொகைகள் மாறிவிடும். இந்த நாணயத்திற்குப் புதிய கடையை உருவாக்கவும்.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "மேலே காசாளர் முறையைத் தேர்ந்தெடுக்கவும். ஊழியர்கள் விற்கலாம்; ஆனால் அடக்கவிலை, லாபம், இருப்பு, அமைப்புகளுக்கு உங்கள் PIN தேவை. ஊழியர்கள் வேறு என்ன செய்யலாம் என்பதை அமைப்புகள் › PIN மற்றும் பூட்டு என்பதில் தேர்ந்தெடுக்கவும். மீட்புக் குறியீட்டை எழுதி வைக்கவும்.",
     "You can change it later in Settings.": "இதைப் பிறகு அமைப்புகளில் மாற்றலாம்.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "1 சாதனத்திற்கு மட்டும். இந்தச் சாதனத்தை மாற்றினாலோ தொலைத்தாலோ, அதே மின்னஞ்சலாக இருந்தாலும் மீண்டும் வாங்க வேண்டும்.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "உங்கள் திட்டம் வேறொரு சாதனத்தில் பயன்பாட்டில் உள்ளது; இது 1 சாதனத்தில் மட்டுமே இயங்கும். இங்கே பயன்படுத்த எங்களைத் தொடர்பு கொள்ளுங்கள்.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "உங்கள் திட்டம் இந்தச் சாதனத்தில் மட்டுமே இயங்கும். வெளியேறிய பின், பயன்படுத்த இதே சாதனத்தில் மீண்டும் உள்நுழையவும்.",
-    "Run your shop on a big screen too. Contact us to know more.": "உங்கள் கடையைப் பெரிய திரையிலும் நடத்துங்கள். மேலும் அறிய எங்களைத் தொடர்பு கொள்ளுங்கள்."
+    "Run your shop on a big screen too. Contact us to know more.": "உங்கள் கடையைப் பெரிய திரையிலும் நடத்துங்கள். மேலும் அறிய எங்களைத் தொடர்பு கொள்ளுங்கள்.",
+    "USB printer": "USB அச்சுப்பொறி",
+    "Bluetooth printer": "Bluetooth அச்சுப்பொறி",
+    "This browser cannot use the printer. Use Chrome or Edge.": "இந்த உலாவியால் அச்சுப்பொறியைப் பயன்படுத்த முடியாது. Chrome அல்லது Edge பயன்படுத்துங்கள்.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "உலாவி அச்சிடல் இந்தச் சாதனத்தின் எல்லா அச்சுப்பொறிகளுடனும் வேலை செய்யும். உலாவியால் நெட்வொர்க் அச்சுப்பொறிகளை நேரடியாக அணுக முடியாது.",
+    "The till is installed on this device. It also opens without internet.": "விற்பனைத் திரை இந்தச் சாதனத்தில் நிறுவப்பட்டுள்ளது. இணையம் இல்லாமலும் திறக்கும்.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "விற்பனைத் திரையை இந்தச் சாதனத்தில் நிறுவுங்கள்: அதற்குத் தனிச் சாளரமும் ஐகானும் கிடைக்கும், இணையம் இல்லாமலும் திறக்கும்.",
+    "Install the app": "செயலியை நிறுவு",
+    "Open the browser's menu and choose Install app or Add to home screen.": "உலாவியின் மெனுவைத் திறந்து, ‘செயலியை நிறுவு’ அல்லது ‘முகப்புத் திரையில் சேர்’ என்பதைத் தேர்ந்தெடுங்கள்.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "உலாவியால் நெட்வொர்க் அச்சுப்பொறிகளை அணுக முடியாது. உலாவி அச்சிடலை, அல்லது USB அல்லது Bluetooth அச்சுப்பொறியைப் பயன்படுத்துங்கள்.",
+    "The printer did not accept the receipt": "அச்சுப்பொறி ரசீதை ஏற்கவில்லை",
+    "The USB printer is not connected": "USB அச்சுப்பொறி இணைக்கப்படவில்லை",
+    "This USB device is not a receipt printer": "இந்த USB சாதனம் ரசீது அச்சுப்பொறி அல்ல"
   }
 }

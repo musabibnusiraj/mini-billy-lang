@@ -2567,7 +2567,7 @@
     "PIN removed. Set a new one in Settings › PINs and lock.": "PIN එක ඉවත් කළා. සැකසුම් › PIN සහ අගුල යටතේ අලුත් එකක් සකසන්න.",
     "A slowly blinking green dot beside the shop name means that cashier mode is on.": "සාප්පුවේ නම අසල සෙමින් නිවී දැල්වෙන කොළ තිත, අයකැමි ප්‍රකාරය සක්‍රිය බව පෙන්වයි.",
     "Anyone using this device gets full access.": "මෙම උපාංගය භාවිත කරන ඕනෑම කෙනෙකුට සම්පූර්ණ ප්‍රවේශය ලැබේ.",
-    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "භාණ්ඩ එක් කිරීමට සහ විකිණීමට ඔබේ ඊමේල් එකෙන් පුරන්න. මෙය නොමිලේ; නොමිලේ අත්හදා බැලීමට භාණ්ඩ {p}ක් සහ විකුණුම් {s}ක් ඇතුළත් වේ.",
+    "Sign in with your email to add products and sell. It is free; the Free Trial includes {p} products and {s} sales.": "භාණ්ඩ එක් කිරීමට සහ විකිණීමට ඔබේ ඊමේල් එකෙන් පුරන්න. මෙය නොමිලේ; Free Trial සඳහා භාණ්ඩ {p}ක් සහ විකුණුම් {s}ක් ඇතුළත් වේ.",
     "Changing decimal places would change existing amounts. Create a new shop for this currency.": "දශම ස්ථාන වෙනස් කළහොත් දැනට ඇති මුදල් අගයන් වෙනස් වේ. මෙම මුදල් ඒකකය සඳහා අලුත් සාප්පුවක් සාදන්න.",
     "Choose Cashier mode at the top. Staff can sell, but costs, profit, stock and settings need your PIN. In Settings › PINs and lock you choose what else staff can do. Write down the recovery code.": "ඉහළින් අයකැමි ප්‍රකාරය තෝරන්න. සේවකයින්ට විකිණිය හැක; නමුත් පිරිවැය, ලාභය, තොග සහ සැකසුම් සඳහා ඔබේ PIN එක අවශ්‍යයි. සේවකයින්ට තවත් කළ හැකි දේ සැකසුම් › PIN සහ අගුල යටතේ තෝරන්න. ප්‍රතිසාධන කේතය ලියා තබන්න.",
     "You can change it later in Settings.": "පසුව සැකසුම් තුළින් මෙය වෙනස් කළ හැක.",
@@ -2592,6 +2592,18 @@
     "For 1 device only. If you change or lose this device, you need to buy it again, even with the same email.": "උපාංග 1කට පමණි. මෙම උපාංගය මාරු කළහොත් හෝ නැති වුවහොත්, එකම ඊමේල් එකෙන් වුවද නැවත මිලදී ගත යුතුය.",
     "Your plan is in use on another device and works on 1 device only. To use it on this one, contact us.": "ඔබේ සැලැස්ම වෙනත් උපාංගයක භාවිතයේ ඇති අතර එය ක්‍රියා කරන්නේ උපාංග 1ක පමණි. මෙහි භාවිත කිරීමට අප හා සම්බන්ධ වන්න.",
     "Your plan works on this device only. After signing out, sign in again on this device to use it.": "ඔබේ සැලැස්ම ක්‍රියා කරන්නේ මෙම උපාංගයේ පමණි. වරනය වූ පසු, එය භාවිත කිරීමට මෙම උපාංගයෙන්ම නැවත පුරනය වන්න.",
-    "Run your shop on a big screen too. Contact us to know more.": "ඔබේ වෙළඳසැල විශාල තිරයකින්ද පවත්වාගෙන යන්න. වැඩි විස්තර දැනගැනීමට අප හා සම්බන්ධ වන්න."
+    "Run your shop on a big screen too. Contact us to know more.": "ඔබේ වෙළඳසැල විශාල තිරයකින්ද පවත්වාගෙන යන්න. වැඩි විස්තර දැනගැනීමට අප හා සම්බන්ධ වන්න.",
+    "USB printer": "USB මුද්‍රකය",
+    "Bluetooth printer": "Bluetooth මුද්‍රකය",
+    "This browser cannot use the printer. Use Chrome or Edge.": "මෙම බ්‍රව්සරයට මුද්‍රකය භාවිත කළ නොහැක. Chrome හෝ Edge භාවිත කරන්න.",
+    "Browser printing works with every printer of this device. A browser cannot reach network printers by itself.": "බ්‍රව්සර මුද්‍රණය මෙම උපාංගයේ සියලු මුද්‍රක සමඟ ක්‍රියා කරයි. බ්‍රව්සරයකට ජාල මුද්‍රක වෙත කෙලින්ම ළඟා විය නොහැක.",
+    "The till is installed on this device. It also opens without internet.": "විකුණුම් තිරය මෙම උපාංගයේ ස්ථාපනය කර ඇත. එය අන්තර්ජාලය නැතිවද විවෘත වේ.",
+    "Install the till on this device: it gets its own window and icon, and also opens without internet.": "විකුණුම් තිරය මෙම උපාංගයේ ස්ථාපනය කරන්න: එයට වෙනම කවුළුවක් සහ අයිකනයක් ලැබෙන අතර අන්තර්ජාලය නැතිවද විවෘත වේ.",
+    "Install the app": "යෙදුම ස්ථාපනය කරන්න",
+    "Open the browser's menu and choose Install app or Add to home screen.": "බ්‍රව්සරයේ මෙනුව විවෘත කර ‘යෙදුම ස්ථාපනය කරන්න’ හෝ ‘මුල් තිරයට එක් කරන්න’ තෝරන්න.",
+    "A browser cannot reach network printers. Use browser printing, or a USB or Bluetooth printer.": "බ්‍රව්සරයකට ජාල මුද්‍රක වෙත ළඟා විය නොහැක. බ්‍රව්සර මුද්‍රණය, නැතහොත් USB හෝ Bluetooth මුද්‍රකයක් භාවිත කරන්න.",
+    "The printer did not accept the receipt": "මුද්‍රකය රිසිට්පත පිළිගත්තේ නැත",
+    "The USB printer is not connected": "USB මුද්‍රකය සම්බන්ධ වී නැත",
+    "This USB device is not a receipt printer": "මෙම USB උපාංගය රිසිට්පත් මුද්‍රකයක් නොවේ"
   }
 }
