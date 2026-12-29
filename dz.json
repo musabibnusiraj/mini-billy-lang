@@ -1736,6 +1736,10 @@
     "Phone top-ups": "འགྲུལ་འཕྲིན་རི་ཅཱརཇ་",
     "Rs 9,900 one time": "ཐེངས་གཅིག་ལུ་ དངུལ་ཀྲམ་༩༩༠༠།",
     "Rs 11,500 per year": "ལོ་རེར་དངུལ་ཀྲམ་༡༡༥༠༠།",
-    "Rs 29,900 per year": "ལོ་རེར་ཧིན་སྒོར་ ༢༩༩༠༠།"
+    "Rs 29,900 per year": "ལོ་རེར་ཧིན་སྒོར་ ༢༩༩༠༠།",
+    "Lowest price (optional)": "གོང་ཚད་དམའ་ཤོས། (གདམ་ཁ་ཅན་)",
+    "Below the lowest price": "གོང་ཚད་དམའ་ཤོས་ལས་དམའ་བ།",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "ཁྱོད་ཀྱི་འཆར་གཞི་འདི་ ཁ་པར་གཞན་ཅིག་ནང་ ལག་ལེན་འཐབ་དོ། ཁ་པར་དེ་ ཨོན་ལའིན་ཡོད་པའི་སྐབས་ དེ་ནང་ལས་ ཕྱིར་འཐོན་འབད་ཞིནམ་ལས་ ནཱ་ལུ་ ནང་བསྐྱོད་འབད། ཁ་པར་དེ་ བརླག་སྟོར་ ཡང་ན་ མེདཔ་ཐལ་བ་ཅིན་ འབྲེལ་བ་འཐབ།",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "ཁྱོད་ཀྱི་འཆར་གཞི་འདི་ ཁ་པར་འདི་ནང་རྐྱངམ་ཅིག་ ལཱ་འབདཝ་ཨིན། ཁ་པར་གཞན་ཅིག་ལུ་ སྤོ་ནིའི་དོན་ལུ་ ཨོན་ལའིན་ཡོད་པའི་སྐབས་ ནཱ་ལས་ ཕྱིར་འཐོན་འབད།"
   }
 }

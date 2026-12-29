@@ -1736,6 +1736,10 @@
     "Phone top-ups": "Kugura amayinite ya telefone",
     "Rs 9,900 one time": "9.900 igihe kimwe",
     "Rs 11,500 per year": "11.500 ku mwaka",
-    "Rs 29,900 per year": "29.900 ku mwaka"
+    "Rs 29,900 per year": "29.900 ku mwaka",
+    "Lowest price (optional)": "Igiciro co hasi (ubusabe)",
+    "Below the lowest price": "Munsi y'igiciro co hasi",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "Umugambi wawe uriko ukoreshwa ku yindi telefone. Sohoka kuri iyo telefone iri ku ngurukanabumenyi, maze winjire hano. Niba iyo telefone yatakaye canke yononekaye, twandikire.",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "Umugambi wawe ukora kuri iyi telefone gusa. Kuwimurira ku yindi telefone, sohoka hano uri ku ngurukanabumenyi."
   }
 }

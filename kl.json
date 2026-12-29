@@ -1736,6 +1736,10 @@
     "Phone top-ups": "Oqarasuaammut immiineq",
     "Rs 9,900 one time": "Rs 9.900 ataasiaannarluni",
     "Rs 11,500 per year": "Ukiumut 11.500 Rs",
-    "Rs 29,900 per year": "Ukiumut 29.900 Rs"
+    "Rs 29,900 per year": "Ukiumut 29.900 Rs",
+    "Lowest price (optional)": "Aki appasinneq (toqqarneqarsinnaavoq)",
+    "Below the lowest price": "Akimit appasinnermit appasinneruvoq",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "Pilersaarutit telefonimi allami atorneqarpoq. Telefoni taanna internetimut atatillugu anigit, tamatuma kingorna maani isigit. Telefoni taanna tammarsimappat aserorsimappalluunniit attaveqarfigisigut.",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "Pilersaarutit telefonimi matumani taamaallaat atorsinnaavoq. Telefonimut allamut nuukkukku maani anigit internetimut atatillutit."
   }
 }

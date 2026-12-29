@@ -1736,6 +1736,10 @@
     "Phone top-ups": "Teléfono recarga",
     "Rs 9,900 one time": "Rs 9.900 huk kuti",
     "Rs 11,500 per year": "11.500 rupias watapi",
-    "Rs 29,900 per year": "29.900 rupias watapi"
+    "Rs 29,900 per year": "29.900 rupias watapi",
+    "Lowest price (optional)": "Aswan pisi chanin (munasqa)",
+    "Below the lowest price": "Aswan pisi chaninmanta uraypi",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "Planniykiqa huk telefonopi llamk'achkan. Chay telefonopi lloqsikuy internetpi kachkaptin, chaymanta kaypi yaykuy. Chay telefono chinkasqa utaq p'akisqa kaptinqa, ñoqaykuwan rimanakuy.",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "Planniykiqa kay telefonollapim llamk'an. Huk telefonoman apanaykipaq, internetpi kachkaspa kaypi lloqsikuy."
   }
 }

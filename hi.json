@@ -2613,6 +2613,9 @@
     "The shop data stays on the device.": "दुकान का डेटा डिवाइस पर ही रहता है।",
     "Rs 9,900 one time": "एक बार में 9,900 रु",
     "Rs 11,500 per year": "प्रति वर्ष 11,500 रुपये",
-    "Rs 29,900 per year": "29,900 रुपये प्रति वर्ष"
+    "Rs 29,900 per year": "29,900 रुपये प्रति वर्ष",
+    "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android पूछेगा कि कौन सा होम ऐप इस्तेमाल करना है। Mini Billy Desk चुनें, फिर ‘हमेशा’ चुनें।",
+    "Contact us for more devices": "ज़्यादा डिवाइस के लिए हमसे संपर्क करें",
+    "Keep at least {n} sections on.": "कम से कम {n} अनुभाग चालू रखें।"
   }
 }

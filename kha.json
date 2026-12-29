@@ -1736,6 +1736,10 @@
     "Phone top-ups": "Ka recharge phone",
     "Rs 9,900 one time": "9,900 tyngka shisien",
     "Rs 11,500 per year": "11,500 tyngka shisnem .",
-    "Rs 29,900 per year": "29,900 tyngka shisnem ."
+    "Rs 29,900 per year": "29,900 tyngka shisnem .",
+    "Lowest price (optional)": "Ka dor kaba duna tam (da jied)",
+    "Below the lowest price": "Hapoh ka dor kaba duna tam",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "Ka plan jong phi ka dang pyndonkam ha kawei pat ka phone. Sain noh na kata ka phone katba ka dang online, nangta sign in hangne. Lada kata ka phone ka la jah ne ka la pra, pyntip sha ngi.",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "Ka plan jong phi ka trei tang ha kane ka phone. Ban pynkynriah sha kawei pat ka phone, sain noh hangne katba phi dang online."
   }
 }

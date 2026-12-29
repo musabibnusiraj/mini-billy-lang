@@ -2613,6 +2613,9 @@
     "The shop data stays on the device.": "店铺数据保留在设备上。",
     "Rs 9,900 one time": "9,900卢比一次",
     "Rs 11,500 per year": "每年 11,500 卢比",
-    "Rs 29,900 per year": "每年 29,900 卢比"
+    "Rs 29,900 per year": "每年 29,900 卢比",
+    "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android 会询问使用哪个主屏幕应用。请选择 Mini Billy Desk，然后选择“始终”。",
+    "Contact us for more devices": "如需更多设备，请联系我们",
+    "Keep at least {n} sections on.": "请至少保留 {n} 个部分开启。"
   }
 }

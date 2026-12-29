@@ -1736,6 +1736,10 @@
     "Phone top-ups": "Te utu waea",
     "Rs 9,900 one time": "Rs 9,900 kotahi te wa",
     "Rs 11,500 per year": "Rs 11,500 ia tau",
-    "Rs 29,900 per year": "Rs 29,900 ia tau"
+    "Rs 29,900 per year": "Rs 29,900 ia tau",
+    "Lowest price (optional)": "Utu iti rawa (he kōwhiringa)",
+    "Below the lowest price": "Kei raro i te utu iti rawa",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "Kei te whakamahia to mahere i tetahi atu waea. Waitohu atu i taua waea i a ia e tuihono ana, katahi ka waitohu mai ki konei. Mehemea kua ngaro, kua pakaru ranei taua waea, whakapā mai.",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "Ka mahi to mahere i tenei waea anake. Hei neke ki tetahi atu waea, waitohu atu i konei i a koe e tuihono ana."
   }
 }

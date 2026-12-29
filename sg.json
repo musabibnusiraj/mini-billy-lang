@@ -1733,6 +1733,10 @@
     "Document scanning": "Scan ti ambeti",
     "Laminating & binding": "Plastification na reliure",
     "Typing & design": "Saisie na design",
-    "Phone top-ups": "Recharge ti singa"
+    "Phone top-ups": "Recharge ti singa",
+    "Lowest price (optional)": "Kete ngere (mo soro)",
+    "Below the lowest price": "Na gbe ti kete ngere",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "A yeke sara kua na plan ti mo na yâ ti mbeni téléphone nde. Zia iri ti mo na ndo ti téléphone ni so na ngoi so a yeke na internet, na pekoni lï ge. Tongana téléphone ni agirisa wala abuba, sara lisoro na e.",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "Plan ti mo ayeke sara kua gi na téléphone so. Ti gue na ni na mbeni téléphone nde, zia iri ti mo ge na ngoi so mo yeke na internet."
   }
 }

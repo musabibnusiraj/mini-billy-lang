@@ -1736,6 +1736,10 @@
     "Phone top-ups": "दूरभाषपुनर्भरणम्",
     "Rs 9,900 one time": "एकवारं ९,९०० रुप्यकाणि",
     "Rs 11,500 per year": "प्रतिवर्षं ११,५०० रुप्यकाणि",
-    "Rs 29,900 per year": "प्रतिवर्षं २९,९०० रुप्यकाणि"
+    "Rs 29,900 per year": "प्रतिवर्षं २९,९०० रुप्यकाणि",
+    "Lowest price (optional)": "न्यूनतमं मूल्यम् (वैकल्पिकः)",
+    "Below the lowest price": "न्यूनतममूल्यात् न्यूनम्",
+    "Your plan is in use on another phone. Sign out on that phone while it is online, then sign in here. If that phone is lost or broken, contact us.": "भवतः योजना अन्यस्मिन् दूरभाषे उपयुज्यते। सः दूरभाषः यदा अन्तर्जालेन संयुक्तः अस्ति तदा तस्मिन् साइन आउट् कुर्वन्तु, ततः अत्र साइन इन् कुर्वन्तु। यदि सः दूरभाषः नष्टः भग्नः वा, तर्हि अस्माभिः सह सम्पर्कं कुर्वन्तु।",
+    "Your plan works on this phone only. To move it to another phone, sign out here while online.": "भवतः योजना केवलम् अस्मिन् दूरभाषे कार्यं करोति। अन्यं दूरभाषं प्रति नेतुम् अन्तर्जालेन संयुक्ताः सन्तः अत्र साइन आउट् कुर्वन्तु।"
   }
 }

@@ -2613,6 +2613,9 @@
     "The shop data stays on the device.": "Mağaza verileri cihazda kalır.",
     "Rs 9,900 one time": "Bir defaya mahsus 9.900 rupi",
     "Rs 11,500 per year": "Yıllık 11.500 Rupi",
-    "Rs 29,900 per year": "Yıllık 29.900 Rupi"
+    "Rs 29,900 per year": "Yıllık 29.900 Rupi",
+    "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android hangi ana ekran uygulamasının kullanılacağını sorar. Mini Billy Desk’i, ardından Her zaman’ı seçin.",
+    "Contact us for more devices": "Daha fazla cihaz için bize ulaşın",
+    "Keep at least {n} sections on.": "En az {n} bölümü açık bırakın."
   }
 }

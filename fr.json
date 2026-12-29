@@ -2613,6 +2613,9 @@
     "The shop data stays on the device.": "Les données de la boutique restent sur l’appareil.",
     "Rs 9,900 one time": "Rs 9 900 une fois",
     "Rs 11,500 per year": "Rs 11 500 par an",
-    "Rs 29,900 per year": "Rs 29 900 par an"
+    "Rs 29,900 per year": "Rs 29 900 par an",
+    "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android demande quelle application d’accueil utiliser. Choisissez Mini Billy Desk, puis Toujours.",
+    "Contact us for more devices": "Contactez-nous pour plus d’appareils",
+    "Keep at least {n} sections on.": "Gardez au moins {n} sections activées."
   }
 }
