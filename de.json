@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11.500 Rupien pro Jahr",
     "Rs 29,900 per year": "29.900 Rupien pro Jahr",
     "Contact us for more devices": "Kontaktieren Sie uns für weitere Geräte",
-    "Keep at least {n} sections on.": "Lassen Sie mindestens {n} Abschnitte eingeschaltet."
+    "Keep at least {n} sections on.": "Lassen Sie mindestens {n} Abschnitte eingeschaltet.",
+    "Total discount": "Rabatt gesamt",
+    "Complete": "Abschließen",
+    "Short: {amount}": "Es fehlen {amount}",
+    "Sound": "Ton",
+    "Vibration": "Vibration",
+    "Calculator": "Taschenrechner",
+    "Free logo maker": "Kostenloser Logo-Ersteller"
   }
 }

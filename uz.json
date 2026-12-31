@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Yiliga 11 500 rupiy",
     "Rs 29,900 per year": "Yiliga 29 900 rupiy",
     "Contact us for more devices": "Ko'proq qurilma uchun biz bilan bog'laning",
-    "Keep at least {n} sections on.": "Kamida {n} ta bo'limni yoqilgan holda qoldiring."
+    "Keep at least {n} sections on.": "Kamida {n} ta bo'limni yoqilgan holda qoldiring.",
+    "Total discount": "Jami chegirma",
+    "Complete": "Yakunlash",
+    "Short: {amount}": "{amount} kam",
+    "Sound": "Ovoz",
+    "Vibration": "Tebranish",
+    "Calculator": "Kalkulyator",
+    "Free logo maker": "Bepul logotip yaratuvchi"
   }
 }

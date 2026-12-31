@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11.500 rupia urtean",
     "Rs 29,900 per year": "29.900 rupia urtean",
     "Contact us for more devices": "Jarri gurekin harremanetan gailu gehiagorako",
-    "Keep at least {n} sections on.": "Utzi gutxienez {n} atal aktibatuta."
+    "Keep at least {n} sections on.": "Utzi gutxienez {n} atal aktibatuta.",
+    "Total discount": "Deskontua guztira",
+    "Complete": "Osatu",
+    "Short: {amount}": "{amount} falta dira",
+    "Sound": "Soinua",
+    "Vibration": "Bibrazioa",
+    "Calculator": "Kalkulagailua",
+    "Free logo maker": "Doako logo-sortzailea"
   }
 }

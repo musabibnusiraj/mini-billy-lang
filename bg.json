@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11 500 рупии на година",
     "Rs 29,900 per year": "29 900 рупии на година",
     "Contact us for more devices": "Свържете се с нас за повече устройства",
-    "Keep at least {n} sections on.": "Оставете включени поне {n} секции."
+    "Keep at least {n} sections on.": "Оставете включени поне {n} секции.",
+    "Total discount": "Обща отстъпка",
+    "Complete": "Завърши",
+    "Short: {amount}": "Не достигат {amount}",
+    "Sound": "Звук",
+    "Vibration": "Вибрация",
+    "Calculator": "Калкулатор",
+    "Free logo maker": "Безплатен създател на лога"
   }
 }

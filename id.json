@@ -2616,6 +2616,12 @@
     "Rs 29,900 per year": "Rs 29.900 per tahun",
     "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android menanyakan aplikasi layar utama yang dipakai. Pilih Mini Billy Desk, lalu Selalu.",
     "Contact us for more devices": "Hubungi kami untuk perangkat tambahan",
-    "Keep at least {n} sections on.": "Biarkan minimal {n} bagian tetap aktif."
+    "Keep at least {n} sections on.": "Biarkan minimal {n} bagian tetap aktif.",
+    "Total discount": "Total diskon",
+    "Short: {amount}": "Kurang {amount}",
+    "Sound": "Suara",
+    "Vibration": "Getaran",
+    "Calculator": "Kalkulator",
+    "Free logo maker": "Pembuat logo gratis"
   }
 }

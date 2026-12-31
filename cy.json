@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11,500 y flwyddyn",
     "Rs 29,900 per year": "Rs 29,900 y flwyddyn",
     "Contact us for more devices": "Cysylltwch â ni am fwy o ddyfeisiau",
-    "Keep at least {n} sections on.": "Cadwch o leiaf {n} adran ymlaen."
+    "Keep at least {n} sections on.": "Cadwch o leiaf {n} adran ymlaen.",
+    "Total discount": "Cyfanswm gostyngiad",
+    "Complete": "Cwblhau",
+    "Short: {amount}": "{amount} yn brin",
+    "Sound": "Sain",
+    "Vibration": "Dirgryniad",
+    "Calculator": "Cyfrifiannell",
+    "Free logo maker": "Gwneuthurwr logo am ddim"
   }
 }

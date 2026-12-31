@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11,500 gach bliadhna",
     "Rs 29,900 per year": "Rs 29,900 gach bliadhna",
     "Contact us for more devices": "Cuir fios thugainn airson barrachd innealan",
-    "Keep at least {n} sections on.": "Cùm co-dhiù {n} earrannan air."
+    "Keep at least {n} sections on.": "Cùm co-dhiù {n} earrannan air.",
+    "Total discount": "Lasachadh iomlan",
+    "Complete": "Crìochnaich",
+    "Short: {amount}": "{amount} a dhìth",
+    "Sound": "Fuaim",
+    "Vibration": "Crith",
+    "Calculator": "Àireamhair",
+    "Free logo maker": "Dèanadair suaicheantais an-asgaidh"
   }
 }

@@ -2616,6 +2616,12 @@
     "Rs 29,900 per year": "Yıllık 29.900 Rupi",
     "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android hangi ana ekran uygulamasının kullanılacağını sorar. Mini Billy Desk’i, ardından Her zaman’ı seçin.",
     "Contact us for more devices": "Daha fazla cihaz için bize ulaşın",
-    "Keep at least {n} sections on.": "En az {n} bölümü açık bırakın."
+    "Keep at least {n} sections on.": "En az {n} bölümü açık bırakın.",
+    "Total discount": "Toplam indirim",
+    "Short: {amount}": "{amount} eksik",
+    "Sound": "Ses",
+    "Vibration": "Titreşim",
+    "Calculator": "Hesap makinesi",
+    "Free logo maker": "Ücretsiz logo oluşturucu"
   }
 }

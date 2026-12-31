@@ -2616,6 +2616,12 @@
     "Rs 29,900 per year": "প্রতি বছর 29,900 টাকা",
     "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "কোন হোম অ্যাপ ব্যবহার করবেন Android তা জিজ্ঞাসা করবে। Mini Billy Desk বেছে নিয়ে তারপর ‘সবসময়’ বেছে নিন।",
     "Contact us for more devices": "আরও ডিভাইসের জন্য আমাদের সাথে যোগাযোগ করুন",
-    "Keep at least {n} sections on.": "অন্তত {n}টি বিভাগ চালু রাখুন।"
+    "Keep at least {n} sections on.": "অন্তত {n}টি বিভাগ চালু রাখুন।",
+    "Total discount": "মোট ছাড়",
+    "Short: {amount}": "{amount} কম",
+    "Sound": "শব্দ",
+    "Vibration": "কম্পন",
+    "Calculator": "ক্যালকুলেটর",
+    "Free logo maker": "বিনামূল্যে লোগো মেকার"
   }
 }

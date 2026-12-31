@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11,500 रुपैया प्रति वर्ष",
     "Rs 29,900 per year": "29,900 रुपैया प्रति वर्ष",
     "Contact us for more devices": "बेसी डिवाइसक लेल हमसे संपर्क करें",
-    "Keep at least {n} sections on.": "कम सँ कम {n} खंड चालू राखू।"
+    "Keep at least {n} sections on.": "कम सँ कम {n} खंड चालू राखू।",
+    "Total discount": "कुल छूट",
+    "Complete": "पूरा करू",
+    "Short: {amount}": "{amount} कम",
+    "Sound": "आवाज",
+    "Vibration": "कंपन",
+    "Calculator": "कैलकुलेटर",
+    "Free logo maker": "मुफ्त लोगो मेकर"
   }
 }

@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11,500 ngonyaka",
     "Rs 29,900 per year": "Rs 29,900 ngonyaka",
     "Contact us for more devices": "Qhagamshelana nathi ukuze ufumane izixhobo ezongezelelweyo",
-    "Keep at least {n} sections on.": "Gcina ubuncinane amacandelo ama-{n} evuliwe."
+    "Keep at least {n} sections on.": "Gcina ubuncinane amacandelo ama-{n} evuliwe.",
+    "Total discount": "Isaphulelo sisonke",
+    "Complete": "Gqibezela",
+    "Short: {amount}": "Kushota {amount}",
+    "Sound": "Isandi",
+    "Vibration": "Ukungcangcazela",
+    "Calculator": "Ikhaltyhuleyitha",
+    "Free logo maker": "Umenzi welogo wasimahla"
   }
 }

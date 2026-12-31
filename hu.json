@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11,500 rúpia évente",
     "Rs 29,900 per year": "29,900 rúpia évente",
     "Contact us for more devices": "További eszközökhöz vegye fel velünk a kapcsolatot",
-    "Keep at least {n} sections on.": "Hagyjon bekapcsolva legalább {n} részt."
+    "Keep at least {n} sections on.": "Hagyjon bekapcsolva legalább {n} részt.",
+    "Total discount": "Összes kedvezmény",
+    "Complete": "Befejezés",
+    "Short: {amount}": "Hiányzik {amount}",
+    "Sound": "Hang",
+    "Vibration": "Rezgés",
+    "Calculator": "Számológép",
+    "Free logo maker": "Ingyenes logókészítő"
   }
 }

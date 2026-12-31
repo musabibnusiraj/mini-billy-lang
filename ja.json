@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "年間11,500ルピー",
     "Rs 29,900 per year": "年間 29,900 ルピー",
     "Contact us for more devices": "デバイスを増やしたい場合はお問い合わせください",
-    "Keep at least {n} sections on.": "少なくとも{n}つのセクションをオンにしておいてください。"
+    "Keep at least {n} sections on.": "少なくとも{n}つのセクションをオンにしておいてください。",
+    "Total discount": "割引合計",
+    "Complete": "完了",
+    "Short: {amount}": "{amount} 不足",
+    "Sound": "サウンド",
+    "Vibration": "振動",
+    "Calculator": "電卓",
+    "Free logo maker": "無料ロゴ作成"
   }
 }

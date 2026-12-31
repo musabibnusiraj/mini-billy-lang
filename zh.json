@@ -2616,6 +2616,12 @@
     "Rs 29,900 per year": "每年 29,900 卢比",
     "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android 会询问使用哪个主屏幕应用。请选择 Mini Billy Desk，然后选择“始终”。",
     "Contact us for more devices": "如需更多设备，请联系我们",
-    "Keep at least {n} sections on.": "请至少保留 {n} 个部分开启。"
+    "Keep at least {n} sections on.": "请至少保留 {n} 个部分开启。",
+    "Total discount": "总折扣",
+    "Short: {amount}": "少 {amount}",
+    "Sound": "声音",
+    "Vibration": "振动",
+    "Calculator": "计算器",
+    "Free logo maker": "免费标志制作工具"
   }
 }

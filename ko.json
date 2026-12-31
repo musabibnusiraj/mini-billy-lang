@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "연간 Rs 11,500",
     "Rs 29,900 per year": "연간 Rs 29,900",
     "Contact us for more devices": "기기를 더 사용하려면 문의하세요",
-    "Keep at least {n} sections on.": "섹션을 {n}개 이상 켜 두세요."
+    "Keep at least {n} sections on.": "섹션을 {n}개 이상 켜 두세요.",
+    "Total discount": "총 할인",
+    "Complete": "완료",
+    "Short: {amount}": "{amount} 부족",
+    "Sound": "소리",
+    "Vibration": "진동",
+    "Calculator": "계산기",
+    "Free logo maker": "무료 로고 만들기"
   }
 }

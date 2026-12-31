@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11,500 รูปีต่อปี",
     "Rs 29,900 per year": "29,900 รูปีต่อปี",
     "Contact us for more devices": "ติดต่อเราเพื่อเพิ่มอุปกรณ์",
-    "Keep at least {n} sections on.": "เปิดไว้อย่างน้อย {n} ส่วน"
+    "Keep at least {n} sections on.": "เปิดไว้อย่างน้อย {n} ส่วน",
+    "Total discount": "ส่วนลดรวม",
+    "Complete": "เสร็จสิ้น",
+    "Short: {amount}": "ขาด {amount}",
+    "Sound": "เสียง",
+    "Vibration": "การสั่น",
+    "Calculator": "เครื่องคิดเลข",
+    "Free logo maker": "เครื่องมือสร้างโลโก้ฟรี"
   }
 }

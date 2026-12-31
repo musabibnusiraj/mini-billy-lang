@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11.500 ao ano",
     "Rs 29,900 per year": "Rs 29.900 ao ano",
     "Contact us for more devices": "Contacta connosco para máis dispositivos",
-    "Keep at least {n} sections on.": "Manteña activadas polo menos {n} seccións."
+    "Keep at least {n} sections on.": "Manteña activadas polo menos {n} seccións.",
+    "Total discount": "Desconto total",
+    "Complete": "Completar",
+    "Short: {amount}": "Faltan {amount}",
+    "Sound": "Son",
+    "Vibration": "Vibración",
+    "Calculator": "Calculadora",
+    "Free logo maker": "Creador de logotipos de balde"
   }
 }

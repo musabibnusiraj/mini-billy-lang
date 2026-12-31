@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11 500 gadā",
     "Rs 29,900 per year": "Rs 29 900 gadā",
     "Contact us for more devices": "Sazinieties ar mums, ja vajag vairāk ierīču",
-    "Keep at least {n} sections on.": "Atstājiet ieslēgtas vismaz {n} sadaļas."
+    "Keep at least {n} sections on.": "Atstājiet ieslēgtas vismaz {n} sadaļas.",
+    "Total discount": "Kopējā atlaide",
+    "Complete": "Pabeigt",
+    "Short: {amount}": "Trūkst {amount}",
+    "Sound": "Skaņa",
+    "Vibration": "Vibrācija",
+    "Calculator": "Kalkulators",
+    "Free logo maker": "Bezmaksas logotipu veidotājs"
   }
 }

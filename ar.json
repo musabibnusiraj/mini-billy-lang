@@ -2709,6 +2709,12 @@
     "{n} cheques ready to import": "{n} شيكات جاهزة للاستيراد",
     "{n} products added": "تمت إضافة {n} منتجات",
     "{n} rows do not say if the cheque was received or given. They are:": "{n} صفوف لا تذكر إن كان الشيك مستلماً أم مُسلَّماً. هي:",
-    "yard": "ياردة"
+    "yard": "ياردة",
+    "Total discount": "إجمالي الخصم",
+    "Short: {amount}": "ناقص بمقدار {amount}",
+    "Sound": "الصوت",
+    "Vibration": "الاهتزاز",
+    "Calculator": "الآلة الحاسبة",
+    "Free logo maker": "صانع شعارات مجاني"
   }
 }

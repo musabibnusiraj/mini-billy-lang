@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11.500 Рс годишње",
     "Rs 29,900 per year": "29.900 Рс годишње",
     "Contact us for more devices": "Контактирајте нас за више уређаја",
-    "Keep at least {n} sections on.": "Оставите укључена најмање {n} дела."
+    "Keep at least {n} sections on.": "Оставите укључена најмање {n} дела.",
+    "Total discount": "Укупан попуст",
+    "Complete": "Заврши",
+    "Short: {amount}": "Недостаје {amount}",
+    "Sound": "Звук",
+    "Vibration": "Вибрација",
+    "Calculator": "Калкулатор",
+    "Free logo maker": "Бесплатна израда логотипа"
   }
 }

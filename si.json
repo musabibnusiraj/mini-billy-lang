@@ -2709,6 +2709,12 @@
     "{n} cheques ready to import": "චෙක්පත් {n}ක් ආනයනයට සූදානම්",
     "{n} products added": "භාණ්ඩ {n}ක් එක් කළා",
     "{n} rows do not say if the cheque was received or given. They are:": "පේළි {n}ක චෙක්පත ලැබුණාද දුන්නාද යන්න සඳහන් නැත. ඒවා:",
-    "yard": "යාරය"
+    "yard": "යාරය",
+    "Total discount": "මුළු වට්ටම",
+    "Short: {amount}": "{amount}ක් අඩුයි",
+    "Sound": "ශබ්දය",
+    "Vibration": "කම්පනය",
+    "Calculator": "ගණක යන්ත්‍රය",
+    "Free logo maker": "නොමිලේ ලාංඡන සාදන්නා"
   }
 }

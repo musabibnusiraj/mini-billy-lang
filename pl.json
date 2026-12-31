@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11 500 rupii rocznie",
     "Rs 29,900 per year": "29 900 rupii rocznie",
     "Contact us for more devices": "Skontaktuj się z nami, aby dodać więcej urządzeń",
-    "Keep at least {n} sections on.": "Pozostaw włączone co najmniej {n} sekcje."
+    "Keep at least {n} sections on.": "Pozostaw włączone co najmniej {n} sekcje.",
+    "Total discount": "Rabat łącznie",
+    "Complete": "Zakończ",
+    "Short: {amount}": "Brakuje {amount}",
+    "Sound": "Dźwięk",
+    "Vibration": "Wibracje",
+    "Calculator": "Kalkulator",
+    "Free logo maker": "Darmowy kreator logo"
   }
 }

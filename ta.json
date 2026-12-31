@@ -2709,6 +2709,12 @@
     "{n} cheques ready to import": "{n} காசோலைகள் இறக்குமதிக்குத் தயார்",
     "{n} products added": "{n} பொருட்கள் சேர்க்கப்பட்டன",
     "{n} rows do not say if the cheque was received or given. They are:": "{n} வரிசைகளில் காசோலை பெற்றதா கொடுத்ததா எனக் குறிப்பிடவில்லை. அவை:",
-    "yard": "யார்டு"
+    "yard": "யார்டு",
+    "Total discount": "மொத்த தள்ளுபடி",
+    "Short: {amount}": "{amount} குறைவு",
+    "Sound": "ஒலி",
+    "Vibration": "அதிர்வு",
+    "Calculator": "கால்குலேட்டர்",
+    "Free logo maker": "இலவச லோகோ உருவாக்கி"
   }
 }

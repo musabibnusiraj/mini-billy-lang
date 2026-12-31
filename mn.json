@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Жилд 11,500 рупи",
     "Rs 29,900 per year": "Жилд 29,900 рупи",
     "Contact us for more devices": "Илүү олон төхөөрөмж хэрэгтэй бол бидэнтэй холбоо барина уу",
-    "Keep at least {n} sections on.": "Дор хаяж {n} хэсгийг асаалттай үлдээнэ үү."
+    "Keep at least {n} sections on.": "Дор хаяж {n} хэсгийг асаалттай үлдээнэ үү.",
+    "Total discount": "Нийт хөнгөлөлт",
+    "Complete": "Дуусгах",
+    "Short: {amount}": "{amount} дутуу",
+    "Sound": "Дуу",
+    "Vibration": "Чичиргээ",
+    "Calculator": "Тооны машин",
+    "Free logo maker": "Үнэгүй лого бүтээгч"
   }
 }

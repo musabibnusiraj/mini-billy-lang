@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11.500 á ári",
     "Rs 29,900 per year": "Rs 29.900 á ári",
     "Contact us for more devices": "Hafðu samband við okkur fyrir fleiri tæki",
-    "Keep at least {n} sections on.": "Hafðu að minnsta kosti {n} hluta kveikta."
+    "Keep at least {n} sections on.": "Hafðu að minnsta kosti {n} hluta kveikta.",
+    "Total discount": "Heildarafsláttur",
+    "Complete": "Ljúka",
+    "Short: {amount}": "Vantar {amount}",
+    "Sound": "Hljóð",
+    "Vibration": "Titringur",
+    "Calculator": "Reiknivél",
+    "Free logo maker": "Ókeypis lógógerð"
   }
 }

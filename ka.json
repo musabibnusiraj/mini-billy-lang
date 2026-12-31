@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "წელიწადში 11500 რუპია",
     "Rs 29,900 per year": "წელიწადში 29900 რუპია",
     "Contact us for more devices": "მეტი მოწყობილობისთვის დაგვიკავშირდით",
-    "Keep at least {n} sections on.": "ჩართული დატოვეთ მინიმუმ {n} სექცია."
+    "Keep at least {n} sections on.": "ჩართული დატოვეთ მინიმუმ {n} სექცია.",
+    "Total discount": "სულ ფასდაკლება",
+    "Complete": "დასრულება",
+    "Short: {amount}": "აკლია {amount}",
+    "Sound": "ხმა",
+    "Vibration": "ვიბრაცია",
+    "Calculator": "კალკულატორი",
+    "Free logo maker": "ლოგოს უფასო შემქმნელი"
   }
 }

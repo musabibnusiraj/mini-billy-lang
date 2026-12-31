@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11500 روپیه در سال",
     "Rs 29,900 per year": "29900 روپیه در سال",
     "Contact us for more devices": "برای دستگاه‌های بیشتر با ما تماس بگیرید",
-    "Keep at least {n} sections on.": "حداقل {n} بخش را روشن نگه دارید."
+    "Keep at least {n} sections on.": "حداقل {n} بخش را روشن نگه دارید.",
+    "Total discount": "کل تخفیف",
+    "Complete": "تکمیل",
+    "Short: {amount}": "{amount} کم است",
+    "Sound": "صدا",
+    "Vibration": "لرزش",
+    "Calculator": "ماشین حساب",
+    "Free logo maker": "سازنده رایگان لوگو"
   }
 }

@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11,500 ຕໍ່ປີ",
     "Rs 29,900 per year": "Rs 29,900 ຕໍ່ປີ",
     "Contact us for more devices": "ຕິດຕໍ່ພວກເຮົາ ສຳລັບອຸປະກອນເພີ່ມເຕີມ",
-    "Keep at least {n} sections on.": "ເປີດໄວ້ຢ່າງໜ້ອຍ {n} ພາກສ່ວນ."
+    "Keep at least {n} sections on.": "ເປີດໄວ້ຢ່າງໜ້ອຍ {n} ພາກສ່ວນ.",
+    "Total discount": "ສ່ວນຫຼຸດລວມ",
+    "Complete": "ສຳເລັດ",
+    "Short: {amount}": "ຂາດ {amount}",
+    "Sound": "ສຽງ",
+    "Vibration": "ການສັ່ນ",
+    "Calculator": "ເຄື່ອງຄິດເລກ",
+    "Free logo maker": "ເຄື່ອງສ້າງໂລໂກ້ຟຣີ"
   }
 }

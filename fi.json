@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11 500 ruplaa vuodessa",
     "Rs 29,900 per year": "29 900 ruplaa vuodessa",
     "Contact us for more devices": "Ota yhteyttä, jos tarvitset lisää laitteita",
-    "Keep at least {n} sections on.": "Pidä vähintään {n} osaa käytössä."
+    "Keep at least {n} sections on.": "Pidä vähintään {n} osaa käytössä.",
+    "Total discount": "Alennus yhteensä",
+    "Complete": "Viimeistele",
+    "Short: {amount}": "Puuttuu {amount}",
+    "Sound": "Ääni",
+    "Vibration": "Värinä",
+    "Calculator": "Laskin",
+    "Free logo maker": "Ilmainen logontekijä"
   }
 }

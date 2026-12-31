@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Rs 11,500 ka selemo",
     "Rs 29,900 per year": "Rs 29,900 ka selemo",
     "Contact us for more devices": "Ikopanye le rona bakeng sa lisebelisoa tse ling",
-    "Keep at least {n} sections on.": "Siea bonyane likarolo tse {n} li butsoe."
+    "Keep at least {n} sections on.": "Siea bonyane likarolo tse {n} li butsoe.",
+    "Total discount": "Theolelo eohle",
+    "Complete": "Qeta",
+    "Short: {amount}": "Ho haella {amount}",
+    "Sound": "Molumo",
+    "Vibration": "Ho thothomela",
+    "Calculator": "Khalkhuleita",
+    "Free logo maker": "Moetsi wa logo wa mahala"
   }
 }

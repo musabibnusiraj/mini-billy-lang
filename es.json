@@ -2616,6 +2616,12 @@
     "Rs 29,900 per year": "29.900 rupias al año",
     "Android asks which home app to use. Choose Mini Billy Desk, then Always.": "Android pregunta qué app de inicio usar. Elige Mini Billy Desk y luego Siempre.",
     "Contact us for more devices": "Contáctenos para usar más dispositivos",
-    "Keep at least {n} sections on.": "Deje activadas al menos {n} secciones."
+    "Keep at least {n} sections on.": "Deje activadas al menos {n} secciones.",
+    "Total discount": "Descuento total",
+    "Short: {amount}": "Faltan {amount}",
+    "Sound": "Sonido",
+    "Vibration": "Vibración",
+    "Calculator": "Calculadora",
+    "Free logo maker": "Creador de logotipos gratis"
   }
 }

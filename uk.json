@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11 500 рупій на рік",
     "Rs 29,900 per year": "29 900 рупій на рік",
     "Contact us for more devices": "Щоб додати більше пристроїв, зв'яжіться з нами",
-    "Keep at least {n} sections on.": "Залиште увімкненими щонайменше {n} розділи."
+    "Keep at least {n} sections on.": "Залиште увімкненими щонайменше {n} розділи.",
+    "Total discount": "Загальна знижка",
+    "Complete": "Завершити",
+    "Short: {amount}": "Не вистачає {amount}",
+    "Sound": "Звук",
+    "Vibration": "Вібрація",
+    "Calculator": "Калькулятор",
+    "Free logo maker": "Безкоштовний конструктор логотипів"
   }
 }

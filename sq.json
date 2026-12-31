@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "11,500 Rs në vit",
     "Rs 29,900 per year": "29,900 Rs në vit",
     "Contact us for more devices": "Na kontaktoni për më shumë pajisje",
-    "Keep at least {n} sections on.": "Mbani të ndezura të paktën {n} seksione."
+    "Keep at least {n} sections on.": "Mbani të ndezura të paktën {n} seksione.",
+    "Total discount": "Zbritja gjithsej",
+    "Complete": "Përfundo",
+    "Short: {amount}": "Mungojnë {amount}",
+    "Sound": "Tingulli",
+    "Vibration": "Dridhja",
+    "Calculator": "Makinë llogaritëse",
+    "Free logo maker": "Krijues logoje falas"
   }
 }

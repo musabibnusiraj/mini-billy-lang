@@ -2001,6 +2001,13 @@
     "Rs 11,500 per year": "Жылына 11 500 рупий",
     "Rs 29,900 per year": "Жылына 29 900 рупий",
     "Contact us for more devices": "Көбүрөөк түзмөк үчүн биз менен байланышыңыз",
-    "Keep at least {n} sections on.": "Кеминде {n} бөлүмдү күйгүзүп коюңуз."
+    "Keep at least {n} sections on.": "Кеминде {n} бөлүмдү күйгүзүп коюңуз.",
+    "Total discount": "Жалпы арзандатуу",
+    "Complete": "Бүтүрүү",
+    "Short: {amount}": "{amount} жетпейт",
+    "Sound": "Үн",
+    "Vibration": "Титирөө",
+    "Calculator": "Калькулятор",
+    "Free logo maker": "Акысыз логотип жасагыч"
   }
 }
